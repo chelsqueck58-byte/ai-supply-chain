@@ -9,23 +9,23 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-11-27T02:31:33+08:00",
+  "generated": "2026-12-06T02:31:07+08:00",
   "refreshed": {
     "META": "2026-11-27",
-    "INTC": "2026-11-27",
-    "TSM": "2026-11-27",
+    "INTC": "2026-12-06",
+    "TSM": "2026-12-06",
     "ASML": "2026-11-27",
-    "MU": "2026-11-26",
+    "MU": "2026-12-06",
     "0700": "2026-10-13",
-    "3690": "2026-11-26",
-    "NVDA": "2026-11-27",
+    "3690": "2026-12-06",
+    "NVDA": "2026-12-06",
     "AMZN": "2026-11-27",
     "AAPL": "2026-10-31",
-    "AMD": "2026-11-26",
+    "AMD": "2026-12-06",
     "MSFT": "2026-10-31",
     "GOOGL": "2026-11-27",
-    "AVGO": "2026-11-26",
-    "MRVL": "2026-11-26",
+    "AVGO": "2026-12-06",
+    "MRVL": "2026-12-06",
     "9988": "2026-11-24",
     "9618": "2026-11-27",
     "6181": "2026-11-24"
@@ -37,6 +37,20 @@
         "headline": "Meta and Amazon reportedly in talks to restore Muse AI shopping agent's access to Amazon's store",
         "why": "Amazon blocked Muse in September. Fortune's report says the sticking points are ad and search presentation, a deal needs both CEOs' approval, and none has been announced.",
         "src": "Fortune (via Neowin, Stocktwits, Yahoo Finance)"
+      }
+    ],
+    "NVDA": [
+      {
+        "date": "2026-12-04",
+        "headline": "Nvidia delays fiscal Q3 10-Q and discloses material weaknesses in internal controls",
+        "why": "24/7 Wall St. reports Nvidia said past internal-control sign-offs \"should no longer be relied upon\". Filing is delayed, with one source citing a Dec 9 target, and GuruFocus reports the stock fell about 8% the same day.",
+        "src": "Bloomberg; 24/7 Wall St."
+      },
+      {
+        "date": "2026-12-04",
+        "headline": "NVDA falls about 8% as AI stocks sell off on report that OpenAI missed Q4 revenue targets",
+        "why": "Yahoo Finance links the drop to the broader AI trade, not to Nvidia-specific news. Weekly close was about $138.81, down from $150.49 a week earlier.",
+        "src": "Yahoo Finance"
       }
     ],
     "AAPL": [
@@ -101,32 +115,58 @@
     ],
     "AMD": [
       {
-        "date": "2026-11-19",
-        "headline": "Hunterbrook Capital discloses AMD short, alleging AMD firmware appears in servers from blacklisted Chinese maker IEIT",
-        "why": "Raises US export-control risk on China revenue (22.4% of 2025 revenue billed to China/HK per Hunterbrook); shares fell roughly 9% intraday, and the report is from a fund that holds a short position.",
-        "src": "Motley Fool; IBTimes"
+        "date": "2026-12-04",
+        "headline": "AMD falls as WSJ reports OpenAI is running well behind its revenue target",
+        "why": "OpenAI is one of AMD's largest AI chip customers, and the report raised doubts about funding for planned infrastructure spend, including its 6GW AMD agreement.",
+        "src": "Motley Fool"
+      },
+      {
+        "date": "2026-12-02",
+        "headline": "AMD and HPE expand partnership; HPE to ship AMD Helios rackscale AI systems",
+        "why": "A major OEM adds distribution for Helios, AMD's rack-scale AI platform, widening its enterprise and cloud channel.",
+        "src": "GlobeNewswire (AMD press release)"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "Waymo signs multiyear deal to use AMD x86 embedded processors in its robotaxi onboard compute",
+        "why": "This is a new automotive/embedded design win. Reports give no deal value or volumes and describe AMD as one of several suppliers.",
+        "src": "Bloomberg"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "AMD CFO tells UBS conference she expects 2027 revenue growth above 80%, with server revenue doubling",
+        "why": "It reaffirms the 2027 growth outlook first given on the Nov 3 earnings call. The reporting is secondary and the exact wording was not checked against a transcript.",
+        "src": "FourWeekMBA (UBS Global Technology and AI Conference)"
       }
     ],
     "AVGO": [
       {
-        "date": "2026-11-22",
-        "headline": "Analyst Ming-Chi Kuo says Google cut 2027 TPU 8i orders by about 1M units; AVGO falls about 11-12%",
-        "why": "Kuo's survey-based claim (mostly 8i Max) is unconfirmed by Google or Broadcom, and Google reportedly shifts some volume to MediaTek's TPU 8t. Broadcom's fiscal Q4 report is due Dec 9. Sources conflict on the day (Sunday post vs Friday Nov 20 drop).",
-        "src": "Yahoo Finance; MLQ.ai; StockAnalysis"
+        "date": "2026-12-04",
+        "headline": "Broadcom falls roughly 8% on reports of OpenAI revenue concerns, ahead of Dec 9 earnings",
+        "why": "OpenAI is a key custom-chip customer, so its revenue pace bears on AVGO's AI demand. Benzinga links the move to reports on OpenAI's Q4 revenue. Moves of 7.8% to 9.3% were reported, and I could not confirm the underlying report itself.",
+        "src": "Benzinga; GuruFocus"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "Mizuho cuts Broadcom price target to $475 from $530 ahead of earnings, keeps Outperform",
+        "why": "Large-cap analyst target cut a week before the Dec 9 FQ4 report; TIKR reports Mizuho cited falling chip-stock multiples. The $475 figure is confirmed by Investing.com's headline, and the rating and prior target by secondary sources.",
+        "src": "Investing.com; TIKR"
+      }
+    ],
+    "INTC": [
+      {
+        "date": "2026-12-03",
+        "headline": "The Information: Tesla discussed making AI chips on Intel's 14A process as a fallback if its Terafab plant slips",
+        "why": "A possible marquee external customer for 14A. It is a report of talks only, and no agreement or volume has been announced.",
+        "src": "Yahoo Finance (citing The Information)"
       }
     ],
     "TSM": [
       {
-        "date": "2026-11-25",
-        "headline": "Trump to attend TSMC's Arizona fab groundbreaking on Dec 4, per White House and TSMC",
-        "why": "The event starts construction of a new phase of the Phoenix expansion. It falls under the $265B total US investment TSMC has pledged, per AP's report.",
-        "src": "Bloomberg; AP"
-      },
-      {
-        "date": "2026-11-20",
-        "headline": "TSMC reportedly tells some China-linked chip designers to halt 16nm-and-below orders unless they hold a US export licence",
-        "why": "Reuters-sourced reports say a US rule effective Nov 19 prompted the halt. TSMC said it would comply with US export controls but did not confirm customer-level details.",
-        "src": "TrendForce / 24/7 Wall St. (citing Reuters)"
+        "date": "2026-12-04",
+        "headline": "TSMC breaks ground on Arizona phase five; announces another $100B for Phoenix campus, with CEOs of Apple, AMD, Broadcom and Qualcomm present",
+        "why": "Confirms more US capacity for key customers, but TSMC later said total US investment is still $265B and the $100B was already part of that, so no net new capex.",
+        "src": "TechCrunch; Taipei Times"
       }
     ],
     "ASML": [
@@ -145,16 +185,36 @@
     ],
     "MU": [
       {
-        "date": "2026-11-24",
-        "headline": "BNP Paribas downgrades Micron to Neutral from Outperform, cuts price target to $775 from $1,700",
-        "why": "The note warns DRAM/NAND supply and demand could balance as early as mid-2027, and flags 2028 hyperscaler capacity risk and less HBM content in Nvidia's Vera Rubin Ultra; the stock reportedly fell about 11% that day.",
-        "src": "Benzinga"
+        "date": "2026-12-03",
+        "headline": "Goldman Sachs upgrades Micron to Buy from Neutral, cuts price target to $1,100 from $1,250",
+        "why": "A major-bank upgrade with a lower target. Goldman sees DRAM supply tight into 2027 and calls 2028 demand a meaningful risk.",
+        "src": "Benzinga / TheStreet"
       },
       {
-        "date": "2026-11-24",
-        "headline": "UBS keeps Buy on Micron but cuts price target to $1,100 from $1,625",
-        "why": "A large target cut from a bullish house, reported alongside the BNP downgrade; $1,100 is about 75% above the Nov 24 close of $629.79.",
-        "src": "Benzinga"
+        "date": "2026-12-01",
+        "headline": "Micron starts sampling the first 1-gamma 64GB DDR5 CSODIMM and CUDIMM modules (8,000 MT/s) to OEMs",
+        "why": "Extends its AI-PC memory line. Micron's own testing shows over 20% lower power than its prior 64GB DDR5-7200, and there is no pricing or production timing yet.",
+        "src": "Micron press release"
+      }
+    ],
+    "MRVL": [
+      {
+        "date": "2026-12-02",
+        "headline": "Analysts cut MRVL targets after Q3: Jefferies $450 to $250, Needham $300 to $215, KeyBanc $400 to $350, BofA $225 to $180",
+        "why": "Most targets were lowered, though Morgan Stanley raised its target to $210 from $196 (equal-weight). The consensus target of about $256-264 is still well above the share price of roughly $145-152.",
+        "src": "Benzinga; MarketBeat"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "Marvell Q3 FY27 revenue $3.155B, up 52% y/y; non-GAAP EPS $1.11; Q4 guided to $3.9B ±5%",
+        "why": "Release says Data Center revenue grew 75% and is expected to more than double y/y in Q4. Q4 non-GAAP gross margin is guided to 59-60%, and revenue was about $5M above the Q3 guidance midpoint.",
+        "src": "Marvell Technology Q3 FY2027 earnings release (SEC 8-K Ex. 99.1)"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "Marvell gives Lumentum deal update with Q3 results; Form S-4 filed, all-stock deal targeted to close by end of 2027",
+        "why": "The all-stock Lumentum combination is a key focus alongside the earnings. Marvell says the combined company should reach non-GAAP EPS above $35 by FY2031, versus over $30 standalone.",
+        "src": "Marvell Technology earnings release (SEC 8-K Ex. 99.1); CEO Economy; Kalkine"
       }
     ],
     "9988": [
