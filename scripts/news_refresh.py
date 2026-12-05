@@ -109,6 +109,33 @@ Output a JSON array and nothing else - no prose, no markdown fence:
 LIMIT_RE = re.compile(r"hit your (?:session|weekly|monthly|usage)|spend limit|usage limit", re.I)
 LIMIT_HIT = threading.Event()   # set once the subscription window is exhausted
 
+# Shared with stock-monitor/scripts/orchestrate.py's identical sentinel - both
+# jobs hit the same underlying claude CLI, so one flag avoids double-alerting
+# when this 02:30 run and orchestrate's 07:30 run both find it broken the same day.
+TELEGRAM_SEND = pathlib.Path.home() / ".claude" / "skills" / "telegram-sender" / "send.sh"
+CLAUDE_BLOCKED_FLAG = pathlib.Path.home() / "stock-monitor" / "logs" / "llm-blocked.flag"
+REALERT_AFTER_HOURS = 20
+
+
+def notify_claude_blocked(reason: str) -> None:
+    """Every ticker failed on the subscription limit (or similar) - this ran
+    silently for weeks (Oct 24-Nov 6) before anyone noticed. Alert once a day
+    until it clears."""
+    had_flag = CLAUDE_BLOCKED_FLAG.exists()
+    if had_flag:
+        age_hours = (dt.datetime.now().timestamp() - CLAUDE_BLOCKED_FLAG.stat().st_mtime) / 3600
+        if age_hours < REALERT_AFTER_HOURS:
+            return
+    msg = (f"⚠ <b>ai-supply-chain news_refresh</b>\n"
+           f"every ticker failed: <code>{reason[:300]}</code>\n"
+           f"weekly-news.json left untouched.")
+    try:
+        subprocess.run([str(TELEGRAM_SEND), msg], timeout=30)
+    except Exception:
+        pass
+    CLAUDE_BLOCKED_FLAG.parent.mkdir(parents=True, exist_ok=True)
+    CLAUDE_BLOCKED_FLAG.write_text(f"{dt.datetime.now().isoformat()}\t{reason}\n")
+
 
 class LimitHit(RuntimeError):
     """The subscription's session/weekly limit is used up - stop, do not retry."""
@@ -320,7 +347,16 @@ def refresh(only: list[str] | None, dry_run: bool, jobs: int, max_tickers: int) 
         log("subscription limit hit - remaining tickers left for the next run")
     if not ok:
         log("every ticker failed - leaving weekly-news.json untouched")
+        reason = "subscription limit hit" if LIMIT_HIT.is_set() else "claude unavailable (see log)"
+        notify_claude_blocked(reason)
         return 1
+
+    if CLAUDE_BLOCKED_FLAG.exists():
+        try:
+            subprocess.run([str(TELEGRAM_SEND), "✅ <b>ai-supply-chain news_refresh</b>: claude is working again."], timeout=30)
+        except Exception:
+            pass
+        CLAUDE_BLOCKED_FLAG.unlink(missing_ok=True)
 
     doc = {
         "_schema": SCHEMA_BLOCK,
