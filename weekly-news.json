@@ -9,23 +9,23 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-07T02:31:06+08:00",
+  "generated": "2026-12-08T02:31:06+08:00",
   "refreshed": {
     "META": "2026-11-27",
-    "INTC": "2026-12-07",
-    "TSM": "2026-12-07",
-    "ASML": "2026-12-07",
+    "INTC": "2026-12-08",
+    "TSM": "2026-12-08",
+    "ASML": "2026-12-08",
     "MU": "2026-12-07",
     "0700": "2026-10-13",
     "3690": "2026-12-06",
-    "NVDA": "2026-12-07",
+    "NVDA": "2026-12-08",
     "AMZN": "2026-11-27",
     "AAPL": "2026-10-31",
-    "AMD": "2026-12-07",
-    "MSFT": "2026-12-07",
+    "AMD": "2026-12-08",
+    "MSFT": "2026-12-08",
     "GOOGL": "2026-11-27",
-    "AVGO": "2026-12-07",
-    "MRVL": "2026-12-06",
+    "AVGO": "2026-12-08",
+    "MRVL": "2026-12-08",
     "9988": "2026-11-24",
     "9618": "2026-11-27",
     "6181": "2026-11-24"
@@ -41,15 +41,21 @@
     ],
     "NVDA": [
       {
-        "date": "2026-12-04",
-        "headline": "Nvidia misses 10-Q deadline; discloses material weaknesses and board probe into Huang and export-control compliance",
-        "why": "Its first late quarterly filing since 2006. The filing says the board is investigating Huang's relationships and whether export-control rules were violated. It also reports material weaknesses in financial-reporting controls, and Nvidia expects to file by Wednesday.",
-        "src": "CNBC (citing Nvidia Form NT 10-Q, SEC)"
+        "date": "2026-12-06",
+        "headline": "AG Blanche: no evidence Nvidia or Huang broke the law, but the DOJ investigation continues",
+        "why": "The DOJ export-practices probe remains open, and Nvidia is cooperating, per Blanche.",
+        "src": "CNBC"
       },
       {
-        "date": "2026-12-03",
-        "headline": "Huang testifies to Senate Banking Committee on export controls; about 15 hours of congressional questioning this week",
-        "why": "Huang said he had affairs with a senior Nvidia employee and with a former Megaspeed executive who was allegedly a Chinese spy. Lawmakers of both parties plan to widen the probe, and Commerce Secretary Lutnick is due to testify Dec 17.",
+        "date": "2026-12-04",
+        "headline": "Nvidia delays its 10-Q filing, citing internal-control weaknesses and an internal probe of a former sales executive",
+        "why": "Late periodic filing with disclosed material weaknesses in financial-reporting controls; Nvidia also cited the investigation involving CEO Huang and his Washington testimony.",
+        "src": "CNBC"
+      },
+      {
+        "date": "2026-12-02",
+        "headline": "Lawmakers say Huang admitted in closed-door testimony that some Nvidia chips were diverted to China",
+        "why": "Congressional scrutiny of export-control compliance; the questioning centered on Singapore-based Megaspeed, which is suspected of diverting advanced chips to China.",
         "src": "CNBC"
       }
     ],
@@ -81,10 +87,22 @@
     ],
     "MSFT": [
       {
-        "date": "2026-12-03",
-        "headline": "WSJ: OpenAI annualized revenue stuck near $50B, almost 20% below its own quarterly target; MSFT fell about 3.7% on Dec 4",
-        "why": "Benzinga reports the WSJ piece raised questions about AI spending forecasts and OpenAI's $750B of compute commitments, and linked it to MSFT's Friday drop alongside AI stocks.",
-        "src": "Benzinga (citing Wall Street Journal)"
+        "date": "2026-12-07",
+        "headline": "Stifel's Reback links MSFT's ~19% one-month slide to slower OpenAI growth, keeps Buy",
+        "why": "Stifel estimates OpenAI's slowdown could trim Azure's December-quarter growth by about $500M, up to two points, but still expects the 49%-50% Azure growth target to be met.",
+        "src": "DigestAI (citing Stifel)"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "WSJ report: OpenAI ended November at ~$50B annualized revenue, ~20% below its internal Q4 outlook",
+        "why": "Microsoft holds a stake in OpenAI (sources cite roughly 24% to 27%). The report was followed by a roughly 2.9% share drop and MSFT's worst week since March 2020.",
+        "src": "GuruFocus / WSJ (as reported)"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "Outlook outage could cost Microsoft nearly $500M in lost revenue, CNBC reports",
+        "why": "A large outage in a core Microsoft 365 product raises reliability and SLA-credit questions.",
+        "src": "CNBC"
       }
     ],
     "AMZN": [
@@ -97,95 +115,71 @@
     ],
     "AMD": [
       {
-        "date": "2026-12-03",
-        "headline": "WSJ: OpenAI ended November about 20% below its internal annualized revenue target (~$50B); AMD fell ~8% on Dec 4",
-        "why": "OpenAI is a major AMD customer under the 6GW deal signed in Oct 2025, and analysts flagged that 2027 growth guidance may depend heavily on it. AMD had not responded in the sources found.",
-        "src": "Wall Street Journal; Motley Fool"
+        "date": "2026-12-02",
+        "headline": "AMD and HPE extend Helios AI Rack collaboration; four ProLiant Gen13 servers use 6th Gen EPYC",
+        "why": "Adds an OEM channel for Helios rack-scale AI systems and for EPYC server CPUs.",
+        "src": "GlobeNewswire (AMD/HPE press release)"
       },
       {
         "date": "2026-12-02",
         "headline": "AMD names Jeff Wittich SVP and GM of its Data Center GPU business",
-        "why": "Leadership change at the head of the Instinct GPU business, the main driver of AMD's 2027 growth targets.",
+        "why": "Leadership appointment for the Instinct GPU business, which is central to the AI growth story.",
         "src": "AMD Newsroom"
       },
       {
         "date": "2026-12-01",
-        "headline": "AMD and Waymo announce multiyear deal for AMD embedded x86 processors in Waymo's autonomous driving compute",
-        "why": "Design win for AMD's embedded segment (about $1.1B last quarter, up about 29% y/y). Financial terms undisclosed, and AMD is one of several Waymo silicon suppliers, not exclusive.",
-        "src": "Waymo blog / AMD announcement; Bloomberg"
-      },
-      {
-        "date": "2026-12-01",
-        "headline": "AMD CFO Jean Hu reaffirms 2027 revenue growth of more than 80% at UBS conference",
-        "why": "Repeats the Q3-call 2027 target; reportedly said server revenue should double and demand still exceeds supply. The wording rests on secondary reports, not a transcript.",
-        "src": "FourWeekMBA (citing Wall St Engine)"
+        "headline": "AMD CFO Jean Hu reiterates 2027 revenue growth of more than 80% at UBS conference",
+        "why": "Reaffirms the 2027 growth outlook (reportedly server revenue doubling, AI GPUs faster); secondhand, no official transcript found, and Tikr says consensus is already ~84%.",
+        "src": "Tikr / FourWeekMBA (secondhand)"
       }
     ],
     "AVGO": [
       {
-        "date": "2026-12-04",
-        "headline": "AVGO falls 7.8% to $317.18 after a WSJ report that OpenAI revenue growth stalled",
-        "why": "OpenAI is a Broadcom custom-accelerator customer. The report revived doubts about AI infrastructure demand five days before Q4 earnings on Dec 9.",
-        "src": "Benzinga; Wall Street Journal (as cited)"
+        "date": "2026-12-02",
+        "headline": "BofA's Vivek Arya cuts Broadcom price target to $460 from $530, keeps Buy",
+        "why": "A second large-broker target cut in the week before FQ4 earnings (Dec 9, after close). The $460 target is below Mizuho's $475. The Dec 2 date comes from a 'Wednesday' reference in one report, so it is not independently confirmed.",
+        "src": "TipRanks"
       },
       {
-        "date": "2026-11-30",
-        "headline": "Morgan Stanley names Broadcom its top semiconductor pick over Nvidia, with a $505 price target",
-        "why": "A large analyst rotation into AVGO before the Dec 9 print. The $505 target is about 62% above the Nov 27 close of $312.34, and Morgan Stanley cites low China exposure.",
-        "src": "MarketWatch (via Morningstar)"
+        "date": "2026-12-01",
+        "headline": "Mizuho cuts Broadcom price target to $475 from $530, keeps Outperform",
+        "why": "Per the note, the cut reflects declining industry multiples, not the order book. Mizuho still expects strong customer ramps in 2027-28, ahead of the Dec 9 FQ4 report.",
+        "src": "price-target.com (Mizuho note, Vijay Rakesh)"
       }
     ],
     "INTC": [
       {
         "date": "2026-12-02",
-        "headline": "Report: Tesla has discussed having Intel foundry make its AI chips if the Musk-linked Terafab venture falls behind schedule",
-        "why": "A backup-manufacturer role would add foundry volume beyond the existing 14A licensing. Neither company has confirmed the talks, and it depends on Terafab's timeline.",
-        "src": "The Information (as reported by JournalArta, Dec 2)"
+        "headline": "Tesla reportedly held preliminary talks with Intel to make its AI chips as a backup if the Terafab project slips",
+        "why": "Would be a high-profile foundry customer, but no deal, volumes, pricing or timeline are disclosed and neither company has confirmed it.",
+        "src": "The Information, via Roic.ai and TeslaNorth"
       },
       {
         "date": "2026-12-01",
-        "headline": "Intel CFO Zinsner: some foundry customers interested in prepayments or equity investment; 'we do not need to raise money'",
-        "why": "Signals possible customer-funded foundry capacity and a potential equity issuance, though no customer, amount or deal was named.",
-        "src": "Tom's Hardware (UBS Global Technology and AI Conference remarks)"
+        "headline": "Intel says custom chip business now runs above a $5B annual rate, up from about $200M when Lip-Bu Tan became CEO",
+        "why": "Comments at the UBS conference, mostly networking chips. It is a management run-rate claim, not reported revenue, and the speaker is attributed to different Intel executives across outlets.",
+        "src": "UBS Global Technology and AI Conference, via Stocktwits and Mitrade"
       }
     ],
     "TSM": [
       {
         "date": "2026-12-04",
-        "headline": "TSMC breaks ground on fifth Arizona phase at Trump event; CEO Wei announces extra US$100B Arizona commitment",
-        "why": "Reports split on the total: Trump said US$365B, while TSMC and the Arizona Commerce Authority put it at US$265B with the US$100B included. Capex scale and US policy alignment are both in play.",
-        "src": "Al Jazeera; Fox Business; TechCrunch"
-      },
-      {
-        "date": "2026-12-04",
-        "headline": "Apple's Tim Cook says TSMC Arizona fab is supplying over 100 million chips to Apple in a year",
-        "why": "Shows Arizona is producing at commercial volume for TSMC's largest customer. The reporting does not make clear which 12-month period Cook meant.",
-        "src": "AppleInsider"
+        "headline": "TSMC breaks ground on fifth Phoenix fab phase with Trump present, pledges $100B more for Arizona",
+        "why": "Taipei Times and Crypto Briefing report TSMC's stated US commitment stays at $265B, with the $100B already counted. Trump's $365B figure is not TSMC's.",
+        "src": "Taipei Times"
       }
     ],
     "ASML": [
       {
         "date": "2026-12-04",
-        "headline": "Congress moves to attach MATCH Act, curbing ASML China tool sales, to must-pass defense bill",
-        "why": "Tighter US-aligned export controls on lithography sales to China; the measures are still proposals, not enacted, and final scope depends on the adopted text.",
-        "src": "Bloomberg"
-      },
-      {
-        "date": "2026-12-04",
-        "headline": "Deutsche Bank cuts ASML target to EUR 1,750 from EUR 2,150, keeps Buy",
-        "why": "Part of a cut across eight European chip stocks; the bank frames it as the sector returning to its cyclical pattern after a strong year.",
-        "src": "GuruFocus"
+        "headline": "ASML to cut 441 jobs at its Dutch tech unit, down from about 1,300-1,400 first announced",
+        "why": "This scales back part of the roughly 1,700-job restructuring announced 28 Jan 2026, so the expected savings from it may be smaller. About 110 staff took voluntary exit.",
+        "src": "Reuters via The Star"
       },
       {
         "date": "2026-12-03",
-        "headline": "Dutch lawmakers urge US to stop bill curbing ASML China exports",
-        "why": "Dutch parliament is pushing back on the MATCH Act the day before Congress advanced it.",
-        "src": "Bloomberg"
-      },
-      {
-        "date": "2026-12-02",
-        "headline": "Dutch PM Jetten calls proposed US export curbs on ASML China sales 'extremely unwise'",
-        "why": "Dutch government opposes the MATCH Act, so the proposal is now a government-level dispute between the Netherlands and the US.",
+        "headline": "Dutch lawmakers urge US to drop MATCH Act bill that would curb ASML's China exports",
+        "why": "The bill would force the Netherlands and Japan to tighten export rules or face US restrictions on their equipment, including ASML's immersion DUV tools sold to China.",
         "src": "Bloomberg"
       }
     ],
@@ -212,21 +206,21 @@
     "MRVL": [
       {
         "date": "2026-12-02",
-        "headline": "Analysts cut MRVL targets after Q3: Jefferies $450 to $250, Needham $300 to $215, KeyBanc $400 to $350, BofA $225 to $180",
-        "why": "Most targets were lowered, though Morgan Stanley raised its target to $210 from $196 (equal-weight). The consensus target of about $256-264 is still well above the share price of roughly $145-152.",
-        "src": "Benzinga; MarketBeat"
+        "headline": "Analysts cut Marvell price targets after Q3 results",
+        "why": "Targets were lowered despite the beat and raise. The Benzinga page could not be opened to confirm firms, levels or the exact date. The date is inferred from the URL and is the day after the Dec 1 after-close report.",
+        "src": "Benzinga"
       },
       {
         "date": "2026-12-01",
-        "headline": "Marvell Q3 FY27 revenue $3.155B, up 52% y/y; non-GAAP EPS $1.11; Q4 guided to $3.9B ±5%",
-        "why": "Release says Data Center revenue grew 75% and is expected to more than double y/y in Q4. Q4 non-GAAP gross margin is guided to 59-60%, and revenue was about $5M above the Q3 guidance midpoint.",
-        "src": "Marvell Technology Q3 FY2027 earnings release (SEC 8-K Ex. 99.1)"
+        "headline": "Marvell Q3 FY27: revenue ~$3.16B (+52% y/y), non-GAAP EPS $1.11, data center revenue $2.65B (+75%)",
+        "why": "Record quarter driven by data center, but the stock fell 6.6% after the print, so the market wanted more than the $0.01 EPS beat.",
+        "src": "Zacks / MarketBeat (Marvell Q3 FY27 earnings release, 8-K)"
       },
       {
         "date": "2026-12-01",
-        "headline": "Marvell gives Lumentum deal update with Q3 results; Form S-4 filed, all-stock deal targeted to close by end of 2027",
-        "why": "The all-stock Lumentum combination is a key focus alongside the earnings. Marvell says the combined company should reach non-GAAP EPS above $35 by FY2031, versus over $30 standalone.",
-        "src": "Marvell Technology earnings release (SEC 8-K Ex. 99.1); CEO Economy; Kalkine"
+        "headline": "Marvell guides Q4 FY27 revenue to $3.90B ±5% and non-GAAP EPS to $1.47 ±$0.09, above the $1.36 consensus",
+        "why": "The EPS guide sits well above consensus; the revenue midpoint implies roughly 23% sequential growth from Q3.",
+        "src": "Zacks / MarketBeat (Marvell Q3 FY27 earnings release, 8-K)"
       }
     ],
     "9988": [
