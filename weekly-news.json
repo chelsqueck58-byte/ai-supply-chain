@@ -9,22 +9,22 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-08T02:31:06+08:00",
+  "generated": "2026-12-09T02:31:19+08:00",
   "refreshed": {
     "META": "2026-11-27",
-    "INTC": "2026-12-08",
-    "TSM": "2026-12-08",
-    "ASML": "2026-12-08",
-    "MU": "2026-12-07",
+    "INTC": "2026-12-09",
+    "TSM": "2026-12-09",
+    "ASML": "2026-12-09",
+    "MU": "2026-12-09",
     "0700": "2026-10-13",
     "3690": "2026-12-06",
-    "NVDA": "2026-12-08",
+    "NVDA": "2026-12-09",
     "AMZN": "2026-11-27",
     "AAPL": "2026-10-31",
-    "AMD": "2026-12-08",
-    "MSFT": "2026-12-08",
+    "AMD": "2026-12-09",
+    "MSFT": "2026-12-09",
     "GOOGL": "2026-11-27",
-    "AVGO": "2026-12-08",
+    "AVGO": "2026-12-09",
     "MRVL": "2026-12-08",
     "9988": "2026-11-24",
     "9618": "2026-11-27",
@@ -41,22 +41,22 @@
     ],
     "NVDA": [
       {
-        "date": "2026-12-06",
-        "headline": "AG Blanche: no evidence Nvidia or Huang broke the law, but the DOJ investigation continues",
-        "why": "The DOJ export-practices probe remains open, and Nvidia is cooperating, per Blanche.",
-        "src": "CNBC"
+        "date": "2026-12-07",
+        "headline": "Citi's Atif Malik cuts NVDA price target to $190 from $240, keeps Buy, citing governance",
+        "why": "The cut comes mainly from a lower multiple (12x 2027E EPS vs 15x). Citi also trimmed 2028 estimates and flagged the delayed 10-Q and possible tighter export controls.",
+        "src": "TheStreet / Yahoo Finance"
       },
       {
         "date": "2026-12-04",
-        "headline": "Nvidia delays its 10-Q filing, citing internal-control weaknesses and an internal probe of a former sales executive",
-        "why": "Late periodic filing with disclosed material weaknesses in financial-reporting controls; Nvidia also cited the investigation involving CEO Huang and his Washington testimony.",
-        "src": "CNBC"
+        "headline": "Nvidia files NT 10-Q: quarterly report late, material weaknesses in internal controls disclosed",
+        "why": "First late quarterly report reported since 2006. Per the notice, weaknesses stem from the board probe into CEO Huang; Nvidia says no misstatement of prior results. New deadline is Dec 9, and I found no confirmation it was filed.",
+        "src": "SEC Form NT 10-Q (via Dealroom, Yahoo Finance, StockAnalysis)"
       },
       {
-        "date": "2026-12-02",
-        "headline": "Lawmakers say Huang admitted in closed-door testimony that some Nvidia chips were diverted to China",
-        "why": "Congressional scrutiny of export-control compliance; the questioning centered on Singapore-based Megaspeed, which is suspected of diverting advanced chips to China.",
-        "src": "CNBC"
+        "date": "2026-12-03",
+        "headline": "Huang testifies to Senate Banking Committee on China chip diversion and Megaspeed",
+        "why": "NPR reports Huang publicly acknowledged for the first time that Nvidia chips have been smuggled into China. Senators pressed him on Megaspeed, and the hearing adds export-control and governance risk.",
+        "src": "NPR / CNBC"
       }
     ],
     "AAPL": [
@@ -87,22 +87,22 @@
     ],
     "MSFT": [
       {
-        "date": "2026-12-07",
-        "headline": "Stifel's Reback links MSFT's ~19% one-month slide to slower OpenAI growth, keeps Buy",
-        "why": "Stifel estimates OpenAI's slowdown could trim Azure's December-quarter growth by about $500M, up to two points, but still expects the 49%-50% Azure growth target to be met.",
-        "src": "DigestAI (citing Stifel)"
+        "date": "2026-12-08",
+        "headline": "Brad Smith urges Congress to pass AI safety law in H1 2027, letting regulators test and block release of 'dangerous' models",
+        "why": "Microsoft is asking for pre-release government testing of frontier models, which would affect its own and OpenAI's release timelines. Smith also called for tighter KYC rules on cloud providers.",
+        "src": "Yahoo Finance; Microsoft blog 'AI safety can't wait'"
       },
       {
-        "date": "2026-12-07",
-        "headline": "WSJ report: OpenAI ended November at ~$50B annualized revenue, ~20% below its internal Q4 outlook",
-        "why": "Microsoft holds a stake in OpenAI (sources cite roughly 24% to 27%). The report was followed by a roughly 2.9% share drop and MSFT's worst week since March 2020.",
-        "src": "GuruFocus / WSJ (as reported)"
+        "date": "2026-12-06",
+        "headline": "Microsoft discloses Exchange Server OWA zero-day CVE-2026-145693; exploitation already detected",
+        "why": "It affects on-premises Exchange Server Subscription Edition only, not Exchange Online. Microsoft is re-enabling the mitigation used for the May 2026 CVE-2026-42897, which adds to the security-reputation overhang.",
+        "src": "Microsoft Exchange Team Blog (Tech Community)"
       },
       {
-        "date": "2026-12-01",
-        "headline": "Outlook outage could cost Microsoft nearly $500M in lost revenue, CNBC reports",
-        "why": "A large outage in a core Microsoft 365 product raises reliability and SLA-credit questions.",
-        "src": "CNBC"
+        "date": "2026-12-04",
+        "headline": "MSFT closes -3.66% to $450 on a report OpenAI ended Nov at ~$50B annualized revenue, ~20% below its internal target",
+        "why": "Microsoft holds ~27% of OpenAI, and OpenAI committed to buy $250B of Azure. 24/7 Wall St. says the selloff followed the report but doesn't state it as the cause. MSFT fell 8.69% on the week, its worst since March 2020.",
+        "src": "24/7 Wall St. (citing a report on OpenAI revenue)"
       }
     ],
     "AMZN": [
@@ -115,92 +115,84 @@
     ],
     "AMD": [
       {
-        "date": "2026-12-02",
-        "headline": "AMD and HPE extend Helios AI Rack collaboration; four ProLiant Gen13 servers use 6th Gen EPYC",
-        "why": "Adds an OEM channel for Helios rack-scale AI systems and for EPYC server CPUs.",
-        "src": "GlobeNewswire (AMD/HPE press release)"
+        "date": "2026-12-04",
+        "headline": "AMD falls about 9% after WSJ reports OpenAI's annualized revenue stalled near $50B, about 20% below its target",
+        "why": "OpenAI has signed for up to 6GW of AMD chips; TIKR says a slower build would pressure 2027 estimates of about 84% revenue growth.",
+        "src": "TIKR (citing Wall Street Journal)"
       },
       {
         "date": "2026-12-02",
-        "headline": "AMD names Jeff Wittich SVP and GM of its Data Center GPU business",
-        "why": "Leadership appointment for the Instinct GPU business, which is central to the AI growth story.",
-        "src": "AMD Newsroom"
+        "headline": "CFO Jean Hu repeats at UBS conference that 2027 revenue will grow more than 80%; server revenue to double",
+        "why": "Reaffirms the 2027 outlook Lisa Su gave with Q3 results. TIKR says it matches consensus of about 84%, so it confirms estimates rather than raising them.",
+        "src": "TIKR"
       },
-      {
-        "date": "2026-12-01",
-        "headline": "AMD CFO Jean Hu reiterates 2027 revenue growth of more than 80% at UBS conference",
-        "why": "Reaffirms the 2027 growth outlook (reportedly server revenue doubling, AI GPUs faster); secondhand, no official transcript found, and Tikr says consensus is already ~84%.",
-        "src": "Tikr / FourWeekMBA (secondhand)"
-      }
-    ],
-    "AVGO": [
       {
         "date": "2026-12-02",
-        "headline": "BofA's Vivek Arya cuts Broadcom price target to $460 from $530, keeps Buy",
-        "why": "A second large-broker target cut in the week before FQ4 earnings (Dec 9, after close). The $460 target is below Mizuho's $475. The Dec 2 date comes from a 'Wednesday' reference in one report, so it is not independently confirmed.",
-        "src": "TipRanks"
-      },
-      {
-        "date": "2026-12-01",
-        "headline": "Mizuho cuts Broadcom price target to $475 from $530, keeps Outperform",
-        "why": "Per the note, the cut reflects declining industry multiples, not the order book. Mizuho still expects strong customer ramps in 2027-28, ahead of the Dec 9 FQ4 report.",
-        "src": "price-target.com (Mizuho note, Vijay Rakesh)"
+        "headline": "AMD names ex-Ampere co-CEO Jeff Wittich SVP and GM of its Data Center GPU business",
+        "why": "Puts a new leader over the Instinct GPU line, reporting to Vamsi Boppana, at a point when AMD's 2027 growth depends on AI GPU racks.",
+        "src": "Fierce Network"
       }
     ],
     "INTC": [
       {
         "date": "2026-12-02",
-        "headline": "Tesla reportedly held preliminary talks with Intel to make its AI chips as a backup if the Terafab project slips",
-        "why": "Would be a high-profile foundry customer, but no deal, volumes, pricing or timeline are disclosed and neither company has confirmed it.",
-        "src": "The Information, via Roic.ai and TeslaNorth"
-      },
-      {
-        "date": "2026-12-01",
-        "headline": "Intel says custom chip business now runs above a $5B annual rate, up from about $200M when Lip-Bu Tan became CEO",
-        "why": "Comments at the UBS conference, mostly networking chips. It is a management run-rate claim, not reported revenue, and the speaker is attributed to different Intel executives across outlets.",
-        "src": "UBS Global Technology and AI Conference, via Stocktwits and Mitrade"
+        "headline": "The Information: Tesla held talks with Intel on making its AI chips if the Terafab venture slips",
+        "why": "Per TIKR's summary of the report, nothing is signed. A named 14A volume customer is what the foundry needs, and Intel Foundry lost $1.9B in Q3.",
+        "src": "The Information (via TIKR)"
       }
     ],
     "TSM": [
       {
-        "date": "2026-12-04",
-        "headline": "TSMC breaks ground on fifth Phoenix fab phase with Trump present, pledges $100B more for Arizona",
-        "why": "Taipei Times and Crypto Briefing report TSMC's stated US commitment stays at $265B, with the $100B already counted. Trump's $365B figure is not TSMC's.",
+        "date": "2026-12-05",
+        "headline": "TSMC says planned US investment remains US$265B after Trump cited US$365B at the Arizona ceremony",
+        "why": "Capex guidance is unchanged. The extra US$100B was announced in July, so the higher figure is not new spending.",
         "src": "Taipei Times"
+      },
+      {
+        "date": "2026-12-04",
+        "headline": "TSMC breaks ground on fifth Arizona fab; Wei says it will produce TSMC's first 1.4nm chips",
+        "why": "Sets the leading-edge node timeline for US capacity; CEO also said equipment vendors have not supplied enough tools, which limits wafer output.",
+        "src": "Focus Taiwan / Wccftech / PC Gamer"
       }
     ],
     "ASML": [
       {
+        "date": "2026-12-08",
+        "headline": "Senator Gallego says MATCH Act may miss the defense bill and slip to 2027",
+        "why": "A delay would postpone the China export risk. He said the bill is too broad and needs amendments, so passage this year is not certain.",
+        "src": "IO+ (citing Politico Europe)"
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "New Street Research upgrades ASML to Buy from Neutral",
+        "why": "Notable sell-side upgrade while the shares trade well below their 1-year high ($1,999.96). The report was published Monday 12/7 and MarketBeat's write-up is dated 12/8. The date is set to 12/8 because the report is only visible in that write-up.",
+        "src": "MarketBeat via Defense World"
+      },
+      {
         "date": "2026-12-04",
-        "headline": "ASML to cut 441 jobs at its Dutch tech unit, down from about 1,300-1,400 first announced",
-        "why": "This scales back part of the roughly 1,700-job restructuring announced 28 Jan 2026, so the expected savings from it may be smaller. About 110 staff took voluntary exit.",
-        "src": "Reuters via The Star"
+        "headline": "Deutsche Bank cuts ASML price target to EUR 1,750 from EUR 2,150, keeps Buy",
+        "why": "Cites AI investment returns and financing concerns, and flags possible semiconductor sector consolidation. Secondary-source report.",
+        "src": "ad-hoc-news.de"
       },
       {
         "date": "2026-12-03",
-        "headline": "Dutch lawmakers urge US to drop MATCH Act bill that would curb ASML's China exports",
-        "why": "The bill would force the Netherlands and Japan to tighten export rules or face US restrictions on their equipment, including ASML's immersion DUV tools sold to China.",
+        "headline": "Dutch lawmakers urge US Congress to stop MATCH Act bill curbing ASML China exports",
+        "why": "Bill could tighten curbs on ASML's China sales and service; Reuters, cited by ad-hoc-news, puts China at about 20% of revenue.",
         "src": "Bloomberg"
       }
     ],
     "MU": [
       {
+        "date": "2026-12-07",
+        "headline": "Bernstein downgrades Micron to Market Perform, cuts price target to $760 from $1,300",
+        "why": "Bernstein's Mark Li expects both DRAM and NAND pricing to peak within a year and then fall. This comes ahead of fiscal Q1 results on Dec 17, guided at about $61.5B revenue.",
+        "src": "Benzinga"
+      },
+      {
         "date": "2026-12-03",
-        "headline": "Goldman Sachs upgrades Micron to Buy from Neutral; target cut to $1,100 from $1,250",
-        "why": "Goldman sees the pullback as an entry point on tight DRAM supply through 2027 but expects new fab capacity in 2028 to weigh on pricing. Shares closed up 5.78% at $761.10.",
-        "src": "TheStreet (citing TheFly)"
-      },
-      {
-        "date": "2026-12-01",
-        "headline": "Micron CEO at UBS conference: supply deals now run past 2031; 2027-28 seen tighter than 2026",
-        "why": "Mehrotra said the first 26 supply agreements carry $32B in deposits and commitments. He said the price floors carry margins above past peaks and that take-or-pay terms apply.",
-        "src": "Stocktwits (via Yahoo Finance), covering the UBS Global Technology and AI Conference"
-      },
-      {
-        "date": "2026-12-01",
-        "headline": "Micron CFO: $35B buyback can start Dec 9; FY27 capex expected near $55B",
-        "why": "CFO Murphy said MU trades below 4x consensus earnings. Fab timing: ID1 and Tongluo mid-2027, Japan and ID2 mid-2028.",
-        "src": "Stocktwits (via Yahoo Finance), covering the UBS Global Technology and AI Conference"
+        "headline": "Goldman Sachs upgrades Micron to Buy from Neutral",
+        "why": "A large-broker upgrade; MU closed at $761.10 on Dec 3, up 5.8%, per the report. The stock had fallen about 24% over the prior three months.",
+        "src": "Benzinga"
       }
     ],
     "MRVL": [
