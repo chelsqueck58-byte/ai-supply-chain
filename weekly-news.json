@@ -9,23 +9,23 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-09T02:31:19+08:00",
+  "generated": "2026-12-10T02:31:07+08:00",
   "refreshed": {
-    "META": "2026-11-27",
-    "INTC": "2026-12-09",
-    "TSM": "2026-12-09",
+    "META": "2026-12-10",
+    "INTC": "2026-12-10",
+    "TSM": "2026-12-10",
     "ASML": "2026-12-09",
-    "MU": "2026-12-09",
+    "MU": "2026-12-10",
     "0700": "2026-10-13",
-    "3690": "2026-12-06",
-    "NVDA": "2026-12-09",
+    "3690": "2026-12-10",
+    "NVDA": "2026-12-10",
     "AMZN": "2026-11-27",
     "AAPL": "2026-10-31",
-    "AMD": "2026-12-09",
+    "AMD": "2026-12-10",
     "MSFT": "2026-12-09",
     "GOOGL": "2026-11-27",
     "AVGO": "2026-12-09",
-    "MRVL": "2026-12-08",
+    "MRVL": "2026-12-10",
     "9988": "2026-11-24",
     "9618": "2026-11-27",
     "6181": "2026-11-24"
@@ -33,30 +33,48 @@
   "tickers": {
     "META": [
       {
-        "date": "2026-11-25",
-        "headline": "Meta and Amazon reportedly in talks to restore Muse AI shopping agent's access to Amazon's store",
-        "why": "Amazon blocked Muse in September. Fortune's report says the sticking points are ad and search presentation, a deal needs both CEOs' approval, and none has been announced.",
-        "src": "Fortune (via Neowin, Stocktwits, Yahoo Finance)"
+        "date": "2026-12-09",
+        "headline": "EU General Court dismisses Meta's challenge to ban on using personal data for behavioral ads on Facebook and Instagram",
+        "why": "Upholds the EDPB-directed prohibition on Meta processing users' personal data for behavioral advertising in the EU. Meta says it is reviewing its appeal options, which could go to the EU's top court.",
+        "src": "Bloomberg"
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "Stifel initiates coverage of Meta at Buy with $765 price target",
+        "why": "Cites expected ad uplift from AI tools and monetization around the Muse shopping assistant. The initiation date is Dec 8 per one search summary. Defense World's report is dated Dec 9, so the exact day is not confirmed.",
+        "src": "Defense World / GuruFocus"
+      },
+      {
+        "date": "2026-12-03",
+        "headline": "EU Commission escalates Meta probe over AI-generated scam ads, preliminarily finding Digital Services Act breach",
+        "why": "The Commission found Meta exposed users to a risk of severe financial losses. DSA fines can reach 6% of annual global turnover, though no fine has been decided.",
+        "src": "Bloomberg"
       }
     ],
     "NVDA": [
       {
-        "date": "2026-12-07",
-        "headline": "Citi's Atif Malik cuts NVDA price target to $190 from $240, keeps Buy, citing governance",
-        "why": "The cut comes mainly from a lower multiple (12x 2027E EPS vs 15x). Citi also trimmed 2028 estimates and flagged the delayed 10-Q and possible tighter export controls.",
-        "src": "TheStreet / Yahoo Finance"
+        "date": "2026-12-09",
+        "headline": "Report: Nvidia raised White House ballroom donation to $25M before H200 China exports were allowed",
+        "why": "A Democratic lawmaker said it has the hallmarks of quid pro quo. Huang denies any link. This adds political risk around the H200 China licences.",
+        "src": "Seoul Economic Daily"
       },
       {
         "date": "2026-12-04",
-        "headline": "Nvidia files NT 10-Q: quarterly report late, material weaknesses in internal controls disclosed",
-        "why": "First late quarterly report reported since 2006. Per the notice, weaknesses stem from the board probe into CEO Huang; Nvidia says no misstatement of prior results. New deadline is Dec 9, and I found no confirmation it was filed.",
-        "src": "SEC Form NT 10-Q (via Dealroom, Yahoo Finance, StockAnalysis)"
+        "headline": "Nvidia misses 10-Q deadline, discloses material weaknesses in internal control over financial reporting",
+        "why": "First missed 10-Q deadline since 2006 per Business Today. Management's earlier ICFR-effective conclusion and PwC's report should no longer be relied on. Nvidia says no errors in published statements.",
+        "src": "CNBC"
+      },
+      {
+        "date": "2026-12-04",
+        "headline": "Board-led probe covers Huang's relationships and possible export-control violations; ex-field-ops chief Ajay Puri named",
+        "why": "The 10-Q delay is tied to the probe, opened Nov 8 under outside counsel and still ongoing. Disclosed control failures include earlier Speak Up Hotline reports on a former executive that were not escalated.",
+        "src": "The Next Web"
       },
       {
         "date": "2026-12-03",
-        "headline": "Huang testifies to Senate Banking Committee on China chip diversion and Megaspeed",
-        "why": "NPR reports Huang publicly acknowledged for the first time that Nvidia chips have been smuggled into China. Senators pressed him on Megaspeed, and the hearing adds export-control and governance risk.",
-        "src": "NPR / CNBC"
+        "headline": "Huang testifies to Senate Banking; acknowledges Nvidia-chip systems were smuggled into China, denies knowing violations",
+        "why": "Senators from both parties criticized him. The hearing raises the odds of further export-control scrutiny and legislation on Nvidia's China exposure.",
+        "src": "OPB"
       }
     ],
     "AAPL": [
@@ -113,46 +131,20 @@
         "src": "PR Newswire (CPSC release)"
       }
     ],
-    "AMD": [
-      {
-        "date": "2026-12-04",
-        "headline": "AMD falls about 9% after WSJ reports OpenAI's annualized revenue stalled near $50B, about 20% below its target",
-        "why": "OpenAI has signed for up to 6GW of AMD chips; TIKR says a slower build would pressure 2027 estimates of about 84% revenue growth.",
-        "src": "TIKR (citing Wall Street Journal)"
-      },
-      {
-        "date": "2026-12-02",
-        "headline": "CFO Jean Hu repeats at UBS conference that 2027 revenue will grow more than 80%; server revenue to double",
-        "why": "Reaffirms the 2027 outlook Lisa Su gave with Q3 results. TIKR says it matches consensus of about 84%, so it confirms estimates rather than raising them.",
-        "src": "TIKR"
-      },
-      {
-        "date": "2026-12-02",
-        "headline": "AMD names ex-Ampere co-CEO Jeff Wittich SVP and GM of its Data Center GPU business",
-        "why": "Puts a new leader over the Instinct GPU line, reporting to Vamsi Boppana, at a point when AMD's 2027 growth depends on AI GPU racks.",
-        "src": "Fierce Network"
-      }
-    ],
     "INTC": [
       {
-        "date": "2026-12-02",
-        "headline": "The Information: Tesla held talks with Intel on making its AI chips if the Terafab venture slips",
-        "why": "Per TIKR's summary of the report, nothing is signed. A named 14A volume customer is what the foundry needs, and Intel Foundry lost $1.9B in Q3.",
-        "src": "The Information (via TIKR)"
+        "date": "2026-12-08",
+        "headline": "Intel guides PC market down ~10% in 2027 after ~12% in 2026; says server CPU supply stays tight through 2027",
+        "why": "Management expects shipments below market consumption in 1H27 and says even doubled Granite Rapids capacity won't meet ~30% server unit growth, so the PC drag and supply cap on server upside are both in play.",
+        "src": "MarketBeat (event coverage, 2026-12-08); Yahoo Finance"
       }
     ],
     "TSM": [
       {
-        "date": "2026-12-05",
-        "headline": "TSMC says planned US investment remains US$265B after Trump cited US$365B at the Arizona ceremony",
-        "why": "Capex guidance is unchanged. The extra US$100B was announced in July, so the higher figure is not new spending.",
-        "src": "Taipei Times"
-      },
-      {
         "date": "2026-12-04",
-        "headline": "TSMC breaks ground on fifth Arizona fab; Wei says it will produce TSMC's first 1.4nm chips",
-        "why": "Sets the leading-edge node timeline for US capacity; CEO also said equipment vendors have not supplied enough tools, which limits wafer output.",
-        "src": "Focus Taiwan / Wccftech / PC Gamer"
+        "headline": "TSMC commits another US$100B to Arizona at fifth-fab groundbreaking attended by Trump",
+        "why": "TechCrunch and BNN Bloomberg report the added US$100B at the Arizona groundbreaking; total US commitment is reported as $365B by one outlet and $265B for Arizona by TSMC (via AFP), so the cumulative figure is unsettled.",
+        "src": "TechCrunch / BNN Bloomberg"
       }
     ],
     "ASML": [
@@ -184,35 +176,15 @@
     "MU": [
       {
         "date": "2026-12-07",
-        "headline": "Bernstein downgrades Micron to Market Perform, cuts price target to $760 from $1,300",
-        "why": "Bernstein's Mark Li expects both DRAM and NAND pricing to peak within a year and then fall. This comes ahead of fiscal Q1 results on Dec 17, guided at about $61.5B revenue.",
-        "src": "Benzinga"
+        "headline": "Bernstein downgrades Micron to Market Perform; target cut to $760 from $1,300",
+        "why": "Bernstein expects DRAM and NAND prices to peak within 12 and 6 months. Shares fell about 9-10% on the day, per TIKR, IBTimes and Motley Fool.",
+        "src": "TIKR; IBTimes; Motley Fool"
       },
       {
         "date": "2026-12-03",
-        "headline": "Goldman Sachs upgrades Micron to Buy from Neutral",
-        "why": "A large-broker upgrade; MU closed at $761.10 on Dec 3, up 5.8%, per the report. The stock had fallen about 24% over the prior three months.",
-        "src": "Benzinga"
-      }
-    ],
-    "MRVL": [
-      {
-        "date": "2026-12-02",
-        "headline": "Analysts cut Marvell price targets after Q3 results",
-        "why": "Targets were lowered despite the beat and raise. The Benzinga page could not be opened to confirm firms, levels or the exact date. The date is inferred from the URL and is the day after the Dec 1 after-close report.",
-        "src": "Benzinga"
-      },
-      {
-        "date": "2026-12-01",
-        "headline": "Marvell Q3 FY27: revenue ~$3.16B (+52% y/y), non-GAAP EPS $1.11, data center revenue $2.65B (+75%)",
-        "why": "Record quarter driven by data center, but the stock fell 6.6% after the print, so the market wanted more than the $0.01 EPS beat.",
-        "src": "Zacks / MarketBeat (Marvell Q3 FY27 earnings release, 8-K)"
-      },
-      {
-        "date": "2026-12-01",
-        "headline": "Marvell guides Q4 FY27 revenue to $3.90B ±5% and non-GAAP EPS to $1.47 ±$0.09, above the $1.36 consensus",
-        "why": "The EPS guide sits well above consensus; the revenue midpoint implies roughly 23% sequential growth from Q3.",
-        "src": "Zacks / MarketBeat (Marvell Q3 FY27 earnings release, 8-K)"
+        "headline": "Goldman Sachs upgrades Micron to Buy from Neutral; target cut to $1,100 from $1,250",
+        "why": "Goldman cites DRAM supply tight through 2027 and flags new fab capacity as a pricing risk from 2028.",
+        "src": "Motley Fool; Defense World; TIKR"
       }
     ],
     "9988": [
