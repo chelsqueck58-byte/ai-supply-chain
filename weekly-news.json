@@ -9,46 +9,52 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-10T02:31:07+08:00",
+  "generated": "2026-12-11T02:31:24+08:00",
   "refreshed": {
-    "META": "2026-12-10",
+    "META": "2026-12-11",
     "INTC": "2026-12-10",
     "TSM": "2026-12-10",
     "ASML": "2026-12-09",
-    "MU": "2026-12-10",
-    "0700": "2026-10-13",
+    "MU": "2026-12-11",
+    "0700": "2026-12-11",
     "3690": "2026-12-10",
     "NVDA": "2026-12-10",
     "AMZN": "2026-11-27",
-    "AAPL": "2026-10-31",
+    "AAPL": "2026-12-11",
     "AMD": "2026-12-10",
-    "MSFT": "2026-12-09",
-    "GOOGL": "2026-11-27",
+    "MSFT": "2026-12-11",
+    "GOOGL": "2026-12-11",
     "AVGO": "2026-12-09",
     "MRVL": "2026-12-10",
-    "9988": "2026-11-24",
+    "9988": "2026-12-11",
     "9618": "2026-11-27",
-    "6181": "2026-11-24"
+    "6181": "2026-12-11"
   },
   "tickers": {
     "META": [
       {
+        "date": "2026-12-10",
+        "headline": "EU top court rejects Meta's appeals over Commission demands for internal documents in two Facebook antitrust probes",
+        "why": "The ruling is final and cannot be appealed. The Commission can compel broad document disclosure, so both EU antitrust probes can continue.",
+        "src": "Reuters (via Business Recorder / Free Malaysia Today)"
+      },
+      {
         "date": "2026-12-09",
-        "headline": "EU General Court dismisses Meta's challenge to ban on using personal data for behavioral ads on Facebook and Instagram",
-        "why": "Upholds the EDPB-directed prohibition on Meta processing users' personal data for behavioral advertising in the EU. Meta says it is reviewing its appeal options, which could go to the EU's top court.",
+        "headline": "Meta loses EU General Court challenge over order limiting use of personal data for Facebook and Instagram ad targeting",
+        "why": "The court sided with regulators on a privacy order restricting Meta's use of certain personal data for behavioral ad targeting in the EU, a revenue-relevant constraint.",
+        "src": "Bloomberg"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "UK CMA opens investigation into Meta's limits on rival AI assistants using WhatsApp, says it is minded to impose measures",
+        "why": "Possible mandated WhatsApp access for third-party AI assistants could affect Meta's control over distribution of its own AI products.",
         "src": "Bloomberg"
       },
       {
         "date": "2026-12-08",
-        "headline": "Stifel initiates coverage of Meta at Buy with $765 price target",
-        "why": "Cites expected ad uplift from AI tools and monetization around the Muse shopping assistant. The initiation date is Dec 8 per one search summary. Defense World's report is dated Dec 9, so the exact day is not confirmed.",
-        "src": "Defense World / GuruFocus"
-      },
-      {
-        "date": "2026-12-03",
-        "headline": "EU Commission escalates Meta probe over AI-generated scam ads, preliminarily finding Digital Services Act breach",
-        "why": "The Commission found Meta exposed users to a risk of severe financial losses. DSA fines can reach 6% of annual global turnover, though no fine has been decided.",
-        "src": "Bloomberg"
+        "headline": "Stifel initiates Meta at Buy with $765 price target",
+        "why": "New sell-side coverage with a Buy and a target above the roughly $651 close on Dec 9. One aggregator dates it Dec 7, so the exact day is unconfirmed, but both dates fall in the window.",
+        "src": "GuruFocus"
       }
     ],
     "NVDA": [
@@ -79,48 +85,38 @@
     ],
     "AAPL": [
       {
-        "date": "2026-10-28",
-        "headline": "Apple unveils first touchscreen MacBook Pro (OLED) and new iMac with M6 chip",
-        "why": "Opens a new premium-priced Mac upgrade cycle, with 14\"/16\" MacBook Pro starting at $2,899",
-        "src": "Apple Newsroom"
+        "date": "2026-12-09",
+        "headline": "Apple argues at EU General Court that the €1.84bn Spotify-related antitrust fine should be annulled",
+        "why": "The five-judge panel (case T-260/24) has not ruled yet. The fine is about $2bn, and the outcome bears on App Store anti-steering rules in the EEA.",
+        "src": "Reuters (via MacTech / Yahoo Finance)"
       },
       {
-        "date": "2026-10-28",
-        "headline": "Evercore ISI reiterates Outperform, raises AAPL target to $380 after new Mac launch",
-        "why": "Sell-side target hike signals confidence in Mac refresh ahead of Nov 2 fiscal Q4 earnings",
-        "src": "24/7 Wall St."
-      },
-      {
-        "date": "2026-10-27",
-        "headline": "Counterpoint: iPhone 18 Pro global sales growth slows to 3.1% three weeks post-launch",
-        "why": "US sales down 4% offset by China growth, a demand signal ahead of Apple's Nov 2 earnings report",
-        "src": "9to5Mac (citing Counterpoint Research)"
-      },
-      {
-        "date": "2026-10-26",
-        "headline": "iPhone Duo resale premiums in China collapse days after launch, some orders canceled",
-        "why": "Fading scalper demand suggests cooling enthusiasm for Apple's first foldable in a key growth market",
-        "src": "Global Times"
+        "date": "2026-12-07",
+        "headline": "Morgan Stanley raises AAPL price target to $373 from $350, keeps Overweight",
+        "why": "The new target is about 7.8% above the roughly $346 recent trading level and above the ~$349 consensus target cited by S&P Global.",
+        "src": "MacDailyNews (citing Morgan Stanley's Erik Woodring)"
       }
     ],
     "MSFT": [
       {
         "date": "2026-12-08",
-        "headline": "Brad Smith urges Congress to pass AI safety law in H1 2027, letting regulators test and block release of 'dangerous' models",
-        "why": "Microsoft is asking for pre-release government testing of frontier models, which would affect its own and OpenAI's release timelines. Smith also called for tighter KYC rules on cloud providers.",
-        "src": "Yahoo Finance; Microsoft blog 'AI safety can't wait'"
+        "headline": "EU designates Microsoft Azure and AWS as DMA gatekeepers; six months to comply",
+        "why": "First cloud services designated under the DMA. Microsoft said the decision 'risks distorting competition' and, per Thurrott, has six months to make Azure compliant.",
+        "src": "Thurrott.com (citing European Commission, Bloomberg)"
       },
       {
-        "date": "2026-12-06",
-        "headline": "Microsoft discloses Exchange Server OWA zero-day CVE-2026-145693; exploitation already detected",
-        "why": "It affects on-premises Exchange Server Subscription Edition only, not Exchange Online. Microsoft is re-enabling the mitigation used for the May 2026 CVE-2026-42897, which adds to the security-reputation overhang.",
-        "src": "Microsoft Exchange Team Blog (Tech Community)"
-      },
+        "date": "2026-12-08",
+        "headline": "Microsoft's Brad Smith asks Congress for AI safety law letting government halt or delay dangerous frontier model releases",
+        "why": "Microsoft wants legislation passed in 1H 2027. It would put binding pre-release testing and delay powers on frontier AI developers, a category that includes its OpenAI partner and its own models. There is no bill text yet.",
+        "src": "GeekWire; Nextgov"
+      }
+    ],
+    "GOOGL": [
       {
-        "date": "2026-12-04",
-        "headline": "MSFT closes -3.66% to $450 on a report OpenAI ended Nov at ~$50B annualized revenue, ~20% below its internal target",
-        "why": "Microsoft holds ~27% of OpenAI, and OpenAI committed to buy $250B of Azure. 24/7 Wall St. says the selloff followed the report but doesn't state it as the cause. MSFT fell 8.69% on the week, its worst since March 2020.",
-        "src": "24/7 Wall St. (citing a report on OpenAI revenue)"
+        "date": "2026-12-09",
+        "headline": "Google Quantum AI signs multiyear deal to build and run a commercial quantum computer on site at MIT",
+        "why": "First external commercial quantum system for Google, with installation starting 2027. Financial terms and revenue contribution were not disclosed.",
+        "src": "Google Blog (as reported by ad-hoc-news.de, 2026-12-10)"
       }
     ],
     "AMZN": [
@@ -175,56 +171,44 @@
     ],
     "MU": [
       {
-        "date": "2026-12-07",
-        "headline": "Bernstein downgrades Micron to Market Perform; target cut to $760 from $1,300",
-        "why": "Bernstein expects DRAM and NAND prices to peak within 12 and 6 months. Shares fell about 9-10% on the day, per TIKR, IBTimes and Motley Fool.",
-        "src": "TIKR; IBTimes; Motley Fool"
+        "date": "2026-12-09",
+        "headline": "Micron's CHIPS Act buyback restriction expires, freeing its roughly $35B repurchase authorization; stock jumps about 11%",
+        "why": "The restriction no longer limits repurchases under the authorization, which stood at $35.16B as of the latest annual filing. Micron has not announced any specific purchase.",
+        "src": "24/7 Wall St.; Yahoo Finance"
       },
       {
-        "date": "2026-12-03",
-        "headline": "Goldman Sachs upgrades Micron to Buy from Neutral; target cut to $1,100 from $1,250",
-        "why": "Goldman cites DRAM supply tight through 2027 and flags new fab capacity as a pricing risk from 2028.",
-        "src": "Motley Fool; Defense World; TIKR"
+        "date": "2026-12-07",
+        "headline": "Bernstein downgrades Micron to Market Perform from Outperform, cuts price target to $760 from $1,300",
+        "why": "Bernstein expects DRAM and NAND prices to peak within 6-12 months and says Micron's 100% excess-cash payout is already priced in; Bernstein kept Outperform on SK Hynix and Samsung. Shares fell roughly 7-9% on the day, depending on the source.",
+        "src": "Benzinga; The Motley Fool"
       }
     ],
     "9988": [
       {
-        "date": "2026-11-19",
-        "headline": "Alibaba Sept-qtr revenue RMB271.5bn (+10%); AI Cloud & Compute revenue +53% to RMB60.97bn, external customers +64%",
-        "why": "Cloud growth is the core of the AI thesis; the release also gives non-GAAP net income of RMB19.9bn (+92%). One outlet reports adjusted EPS missed some estimates, and another reports free cash flow of -RMB34.5bn.",
-        "src": "Alibaba Group press release (Form 6-K, SEC)"
+        "date": "2026-12-09",
+        "headline": "Alibaba reportedly sets up enterprise AI unit merging Tongyi Office, DingTalk, Qoder and Lingyang teams",
+        "why": "A reorganisation of Alibaba's enterprise software and agent products into one unit. The report relies on unnamed sources, and I found no company filing or release confirming it.",
+        "src": "Yahoo Finance (citing Science and Technology Innovation Express)"
       },
       {
-        "date": "2026-11-19",
-        "headline": "Management reportedly sees next-year cloud growth of 30-45%, down from 53%, and reaffirmed 2030 targets",
-        "why": "A slower cloud growth range would sit below the current run-rate. The 2030 targets are US$100bn external cloud revenue and 20%+ EBITDA margin. This comes from earnings-call reporting, not the filing.",
-        "src": "FourWeekMBA (earnings call report)"
+        "date": "2026-12-08",
+        "headline": "Alibaba launches HappyWan video model: 45-second single-pass clips, 70 reference inputs, via Model Studio",
+        "why": "A product launch from Alibaba's multimodal generation lab, sold through Alibaba Cloud Model Studio and partners such as fal. Performance claims have not been independently tested, and sources conflict on resolution and pricing.",
+        "src": "TechNode"
       }
     ],
     "0700": [
       {
-        "date": "2026-10-12",
-        "headline": "Morgan Stanley cuts Tencent price target to HK$650 from HK$735, keeps Overweight",
-        "why": "Cites AI investment pressure cutting 2026-27 non-IFRS operating profit estimates by 6-7%, a read on near-term margin risk",
-        "src": "Morgan Stanley via Futu/BigGo Finance"
+        "date": "2026-12-09",
+        "headline": "Tencent to invest EUR 448m in Ubisoft; takes 29.6% of new Vantage Studios unit",
+        "why": "Deepens Tencent's stake in Ubisoft's key franchises (Assassin's Creed, Rainbow Six, Far Cry). EUR 350m goes into Vantage Studios and EUR 98m to the parent. Ubisoft says a second financing package is planned.",
+        "src": "AFP (via Free Malaysia Today); Bloomberg"
       },
       {
-        "date": "2026-10-12",
-        "headline": "Tencent launches ~$5B bond offering (USD and offshore yuan notes) mainly to fund AI capex",
-        "why": "Shows Tencent financing its AI buildout via debt rather than only cash flow, raising leverage to support capex",
-        "src": "Bloomberg"
-      },
-      {
-        "date": "2026-10-08",
-        "headline": "AI agent startup Manus raises $500M+ at ~$4B valuation with Tencent among investors",
-        "why": "Extends Tencent's strategic AI investment footprint following the collapse of Manus's Meta acquisition",
-        "src": "CNBC"
-      },
-      {
-        "date": "2026-10-06",
-        "headline": "DeepSeek nears $12B pre-IPO funding round backed by Tencent and CATL ahead of 2027 Shanghai listing",
-        "why": "Signals Tencent deepening its stake in a leading rival/partner AI model maker, adding to its AI investment portfolio exposure",
-        "src": "Bloomberg"
+        "date": "2026-12-08",
+        "headline": "BofA reiterates Buy and HK$700 target on Tencent, sees AI spending past peak",
+        "why": "BofA expects computing-power cash consumption to peak in Q3 2026 and free cash flow to improve from Q4 2026, which it says could signal an EPS bottom. The report says the shares rose 3.8% to HK$352 that day.",
+        "src": "Investing.com (via News Minimalist)"
       }
     ],
     "9618": [
@@ -233,6 +217,14 @@
         "headline": "JPMorgan raises JD.com price target to $42 from $38, keeps Overweight",
         "why": "Rare target increase after a Q3 print that missed consensus EPS and drew cuts from Bernstein and Barclays. The target applies to the US ADR (JD), not the HK line.",
         "src": "MarketBeat"
+      }
+    ],
+    "6181": [
+      {
+        "date": "2026-12-08",
+        "headline": "Morningstar cuts Laopu Gold fair value 26% on lower revenue forecasts amid gold slump and competition",
+        "why": "Morningstar says spot gold is down about 25% to below USD 3,800/oz in Jan-Nov 2026, and that Laopu expects no price hike, plans to revamp existing China stores and plans four overseas stores through 2027. The new fair value is paywalled.",
+        "src": "Morningstar (Jeff Zhang, company report)"
       }
     ]
   }
