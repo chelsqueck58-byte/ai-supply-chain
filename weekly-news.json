@@ -9,25 +9,25 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-11T02:31:24+08:00",
+  "generated": "2026-12-12T02:31:18+08:00",
   "refreshed": {
     "META": "2026-12-11",
     "INTC": "2026-12-10",
     "TSM": "2026-12-10",
-    "ASML": "2026-12-09",
-    "MU": "2026-12-11",
+    "ASML": "2026-12-12",
+    "MU": "2026-12-12",
     "0700": "2026-12-11",
     "3690": "2026-12-10",
-    "NVDA": "2026-12-10",
-    "AMZN": "2026-11-27",
+    "NVDA": "2026-12-12",
+    "AMZN": "2026-12-12",
     "AAPL": "2026-12-11",
-    "AMD": "2026-12-10",
-    "MSFT": "2026-12-11",
+    "AMD": "2026-12-12",
+    "MSFT": "2026-12-12",
     "GOOGL": "2026-12-11",
-    "AVGO": "2026-12-09",
+    "AVGO": "2026-12-12",
     "MRVL": "2026-12-10",
     "9988": "2026-12-11",
-    "9618": "2026-11-27",
+    "9618": "2026-12-12",
     "6181": "2026-12-11"
   },
   "tickers": {
@@ -59,28 +59,22 @@
     ],
     "NVDA": [
       {
+        "date": "2026-12-11",
+        "headline": "StoneX cuts NVDA price target to $200 from $270, keeps Buy rating",
+        "why": "A large target cut from a Buy-rated broker. A search summary cited by other trackers reports a wider wave of target cuts, but I could not date the UBS and Citi cuts, so they are left out.",
+        "src": "MarketBeat"
+      },
+      {
+        "date": "2026-12-10",
+        "headline": "Nvidia announces tighter controls against chip smuggling; Huang statement to House Intelligence Committee details export controls",
+        "why": "The export-compliance and congressional scrutiny adds to the regulatory overhang from the 10-Q disclosures. The 'Thursday' date comes from a search summary, and I could not open the article to confirm it.",
+        "src": "Yahoo Finance"
+      },
+      {
         "date": "2026-12-09",
-        "headline": "Report: Nvidia raised White House ballroom donation to $25M before H200 China exports were allowed",
-        "why": "A Democratic lawmaker said it has the hallmarks of quid pro quo. Huang denies any link. This adds political risk around the H200 China licences.",
-        "src": "Seoul Economic Daily"
-      },
-      {
-        "date": "2026-12-04",
-        "headline": "Nvidia misses 10-Q deadline, discloses material weaknesses in internal control over financial reporting",
-        "why": "First missed 10-Q deadline since 2006 per Business Today. Management's earlier ICFR-effective conclusion and PwC's report should no longer be relied on. Nvidia says no errors in published statements.",
+        "headline": "Nvidia files delayed 10-Q; SEC, DOJ and Commerce investigating matters tied to Megaspeed and others",
+        "why": "The filing reportedly also flags a material weakness in internal controls and says fines tied to Taiwan deliveries of controlled products 'could be material'. I could not open the filing itself, so those two points come from search-result summaries.",
         "src": "CNBC"
-      },
-      {
-        "date": "2026-12-04",
-        "headline": "Board-led probe covers Huang's relationships and possible export-control violations; ex-field-ops chief Ajay Puri named",
-        "why": "The 10-Q delay is tied to the probe, opened Nov 8 under outside counsel and still ongoing. Disclosed control failures include earlier Speak Up Hotline reports on a former executive that were not escalated.",
-        "src": "The Next Web"
-      },
-      {
-        "date": "2026-12-03",
-        "headline": "Huang testifies to Senate Banking; acknowledges Nvidia-chip systems were smuggled into China, denies knowing violations",
-        "why": "Senators from both parties criticized him. The hearing raises the odds of further export-control scrutiny and legislation on Nvidia's China exposure.",
-        "src": "OPB"
       }
     ],
     "AAPL": [
@@ -100,15 +94,9 @@
     "MSFT": [
       {
         "date": "2026-12-08",
-        "headline": "EU designates Microsoft Azure and AWS as DMA gatekeepers; six months to comply",
-        "why": "First cloud services designated under the DMA. Microsoft said the decision 'risks distorting competition' and, per Thurrott, has six months to make Azure compliant.",
-        "src": "Thurrott.com (citing European Commission, Bloomberg)"
-      },
-      {
-        "date": "2026-12-08",
-        "headline": "Microsoft's Brad Smith asks Congress for AI safety law letting government halt or delay dangerous frontier model releases",
-        "why": "Microsoft wants legislation passed in 1H 2027. It would put binding pre-release testing and delay powers on frontier AI developers, a category that includes its OpenAI partner and its own models. There is no bill text yet.",
-        "src": "GeekWire; Nextgov"
+        "headline": "EU designates Microsoft Azure and AWS as first cloud gatekeepers under the Digital Markets Act",
+        "why": "Azure gets DMA obligations, with six months to comply per the Commission. The designation rests on qualitative grounds, and Microsoft said it 'risks distorting competition'.",
+        "src": "European Commission press release (via The Next Web)"
       }
     ],
     "GOOGL": [
@@ -121,10 +109,50 @@
     ],
     "AMZN": [
       {
-        "date": "2026-11-25",
-        "headline": "CPSC says federal court rejected Amazon's challenge to orders covering 400,000+ hazardous products sold via Fulfillment by Amazon",
-        "why": "The ruling supports CPSC treating Amazon as a regulated entity for FBA listings. The release says the court ruled on Nov 24.",
-        "src": "PR Newswire (CPSC release)"
+        "date": "2026-12-08",
+        "headline": "Stifel initiates Amazon at Buy with $325 target, calls it a top pick",
+        "why": "Stifel forecasts AWS growth accelerating to 42% in 2027 from 37%. It says Amazon is funded to reach free cash flow breakeven even on its higher capex estimates.",
+        "src": "StreetInsider"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "TD Cowen raises AMZN target to $360 from $340, keeps Buy, names it top 2027 mega-cap internet pick",
+        "why": "Target is above the roughly $325 Street average; the note cites expectations of stronger cloud (AWS) growth.",
+        "src": "Stocktwits"
+      }
+    ],
+    "AMD": [
+      {
+        "date": "2026-12-08",
+        "headline": "AMD promotes Mark Papermaster to president and CTO; four executives named EVP",
+        "why": "Leadership reshuffle. Dan McNamara, Vamsi Boppana, Jack Huynh and Salil Raje were promoted to executive vice president.",
+        "src": "AMD Newsroom"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "AMD acquires Warsaw-based robotics simulation firm Robotec.ai; terms not disclosed",
+        "why": "Extends AMD's physical AI and robotics software push, building on an existing Robotec.ai collaboration from October 2025. No deal value was disclosed, so the financial impact is unknown.",
+        "src": "Unite.ai (AMD newsroom release also published)"
+      }
+    ],
+    "AVGO": [
+      {
+        "date": "2026-12-09",
+        "headline": "Broadcom Q4 FY26 revenue $35.4B (+97% y/y), non-GAAP EPS $3.91, ahead of consensus $34.88B",
+        "why": "AI semiconductor revenue was $22.3B (+245% y/y). FY26 revenue was a record $106.5B (+67%), and free cash flow was $13.3B (38% of revenue).",
+        "src": "CNBC; Broadcom 8-K (Dec 2026)"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Broadcom guides Q1 FY27 revenue to ~$38.7B vs $37.2B consensus; raises FY27 AI revenue outlook to $125B from $115B",
+        "why": "The guide is above the LSEG average estimate. Gross margin is guided to about 71% in Q1, down from 73% in Q4, on higher AI mix with more memory content.",
+        "src": "CNBC; Investing.com earnings call transcript"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Broadcom authorizes up to $20B buyback through end of 2027 and raises quarterly dividend to $0.72",
+        "why": "A capital return step-up alongside the earnings beat. Shares rose about 4% in extended trading, per the report.",
+        "src": "CNBC"
       }
     ],
     "INTC": [
@@ -145,42 +173,30 @@
     ],
     "ASML": [
       {
-        "date": "2026-12-08",
-        "headline": "Senator Gallego says MATCH Act may miss the defense bill and slip to 2027",
-        "why": "A delay would postpone the China export risk. He said the bill is too broad and needs amendments, so passage this year is not certain.",
-        "src": "IO+ (citing Politico Europe)"
+        "date": "2026-12-09",
+        "headline": "ASML warns planned US curbs on China chip-tool sales could backfire and provoke Chinese retaliation",
+        "why": "Bloomberg says ASML told Dutch parliament the measures could erode Europe's tech edge. NL Times reports Congress is preparing to pass the MATCH Act, which would add restrictions on China sales.",
+        "src": "Bloomberg; NL Times"
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-07",
         "headline": "New Street Research upgrades ASML to Buy from Neutral",
-        "why": "Notable sell-side upgrade while the shares trade well below their 1-year high ($1,999.96). The report was published Monday 12/7 and MarketBeat's write-up is dated 12/8. The date is set to 12/8 because the report is only visible in that write-up.",
-        "src": "MarketBeat via Defense World"
-      },
-      {
-        "date": "2026-12-04",
-        "headline": "Deutsche Bank cuts ASML price target to EUR 1,750 from EUR 2,150, keeps Buy",
-        "why": "Cites AI investment returns and financing concerns, and flags possible semiconductor sector consolidation. Secondary-source report.",
-        "src": "ad-hoc-news.de"
-      },
-      {
-        "date": "2026-12-03",
-        "headline": "Dutch lawmakers urge US Congress to stop MATCH Act bill curbing ASML China exports",
-        "why": "Bill could tighten curbs on ASML's China sales and service; Reuters, cited by ad-hoc-news, puts China at about 20% of revenue.",
-        "src": "Bloomberg"
+        "why": "A large broker upgrade. Shares fell on Dec 9 and Dec 10 afterward, per MarketBeat, so the market didn't follow the call that week.",
+        "src": "Quantisnow (New Street report); MarketBeat"
       }
     ],
     "MU": [
       {
         "date": "2026-12-09",
-        "headline": "Micron's CHIPS Act buyback restriction expires, freeing its roughly $35B repurchase authorization; stock jumps about 11%",
-        "why": "The restriction no longer limits repurchases under the authorization, which stood at $35.16B as of the latest annual filing. Micron has not announced any specific purchase.",
-        "src": "24/7 Wall St.; Yahoo Finance"
+        "headline": "Micron's two-year CHIPS Act buyback restriction expires; $35.16B repurchase authorization takes effect",
+        "why": "Per the Motley Fool, citing the 10-K, the board's authorization rose from $2.16B to $35.16B effective Dec 9. Shares rose roughly 5-11% that day, depending on source. Coverage says no buyback was announced that day, and CHIPS conditions still limit repurchases in later years.",
+        "src": "Motley Fool (citing Micron FY2026 10-K); Unusual Whales"
       },
       {
         "date": "2026-12-07",
         "headline": "Bernstein downgrades Micron to Market Perform from Outperform, cuts price target to $760 from $1,300",
-        "why": "Bernstein expects DRAM and NAND prices to peak within 6-12 months and says Micron's 100% excess-cash payout is already priced in; Bernstein kept Outperform on SK Hynix and Samsung. Shares fell roughly 7-9% on the day, depending on the source.",
-        "src": "Benzinga; The Motley Fool"
+        "why": "Bernstein argues memory pricing may be peaking and that conventional DRAM exposure could become a disadvantage versus HBM into 2027. It kept Outperform on Samsung and SK Hynix. Micron fell about 7% that day, per IBTimes.",
+        "src": "IBTimes"
       }
     ],
     "9988": [
@@ -209,14 +225,6 @@
         "headline": "BofA reiterates Buy and HK$700 target on Tencent, sees AI spending past peak",
         "why": "BofA expects computing-power cash consumption to peak in Q3 2026 and free cash flow to improve from Q4 2026, which it says could signal an EPS bottom. The report says the shares rose 3.8% to HK$352 that day.",
         "src": "Investing.com (via News Minimalist)"
-      }
-    ],
-    "9618": [
-      {
-        "date": "2026-11-24",
-        "headline": "JPMorgan raises JD.com price target to $42 from $38, keeps Overweight",
-        "why": "Rare target increase after a Q3 print that missed consensus EPS and drew cuts from Bernstein and Barclays. The target applies to the US ADR (JD), not the HK line.",
-        "src": "MarketBeat"
       }
     ],
     "6181": [
