@@ -9,23 +9,23 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-12T02:31:18+08:00",
+  "generated": "2026-12-13T02:30:58+08:00",
   "refreshed": {
-    "META": "2026-12-11",
-    "INTC": "2026-12-10",
-    "TSM": "2026-12-10",
+    "META": "2026-12-13",
+    "INTC": "2026-12-13",
+    "TSM": "2026-12-13",
     "ASML": "2026-12-12",
-    "MU": "2026-12-12",
+    "MU": "2026-12-13",
     "0700": "2026-12-11",
-    "3690": "2026-12-10",
+    "3690": "2026-12-13",
     "NVDA": "2026-12-12",
     "AMZN": "2026-12-12",
     "AAPL": "2026-12-11",
-    "AMD": "2026-12-12",
-    "MSFT": "2026-12-12",
+    "AMD": "2026-12-13",
+    "MSFT": "2026-12-13",
     "GOOGL": "2026-12-11",
     "AVGO": "2026-12-12",
-    "MRVL": "2026-12-10",
+    "MRVL": "2026-12-13",
     "9988": "2026-12-11",
     "9618": "2026-12-12",
     "6181": "2026-12-11"
@@ -33,27 +33,27 @@
   "tickers": {
     "META": [
       {
+        "date": "2026-12-11",
+        "headline": "JPMorgan names Meta a top internet pick for 2027; shares jump about 5.9%",
+        "why": "The stock closed the week at $687.34, up about 9.85% on the week, as reports said the Muse AI agent topped Apple's free app charts across the EU.",
+        "src": "Stocktwits"
+      },
+      {
         "date": "2026-12-10",
-        "headline": "EU top court rejects Meta's appeals over Commission demands for internal documents in two Facebook antitrust probes",
-        "why": "The ruling is final and cannot be appealed. The Commission can compel broad document disclosure, so both EU antitrust probes can continue.",
-        "src": "Reuters (via Business Recorder / Free Malaysia Today)"
+        "headline": "EU top court rejects Meta's challenge to Commission information demands in two antitrust probes",
+        "why": "The ruling is final and cannot be appealed. It relates to the case behind the 2024 EUR798m fine and confirms the Commission's investigative powers.",
+        "src": "The Star (Malaysia)"
       },
       {
         "date": "2026-12-09",
-        "headline": "Meta loses EU General Court challenge over order limiting use of personal data for Facebook and Instagram ad targeting",
-        "why": "The court sided with regulators on a privacy order restricting Meta's use of certain personal data for behavioral ad targeting in the EU, a revenue-relevant constraint.",
-        "src": "Bloomberg"
-      },
-      {
-        "date": "2026-12-09",
-        "headline": "UK CMA opens investigation into Meta's limits on rival AI assistants using WhatsApp, says it is minded to impose measures",
-        "why": "Possible mandated WhatsApp access for third-party AI assistants could affect Meta's control over distribution of its own AI products.",
-        "src": "Bloomberg"
+        "headline": "UK CMA opens Competition Act probe into Meta over blocking rival AI agents on WhatsApp",
+        "why": "CMA is minded to impose interim measures restoring prior terms for rival agents; it says the European Commission has imposed interim measures over similar concerns. No infringement finding yet.",
+        "src": "UK CMA (gov.uk)"
       },
       {
         "date": "2026-12-08",
-        "headline": "Stifel initiates Meta at Buy with $765 price target",
-        "why": "New sell-side coverage with a Buy and a target above the roughly $651 close on Dec 9. One aggregator dates it Dec 7, so the exact day is unconfirmed, but both dates fall in the window.",
+        "headline": "Stifel initiates coverage of META at Buy with $765 price target",
+        "why": "Stifel's target implies about 17.6% upside from roughly $650, per the source. It adds to a mostly bullish analyst skew, with targets clustered around $720 to $885.",
         "src": "GuruFocus"
       }
     ],
@@ -93,10 +93,16 @@
     ],
     "MSFT": [
       {
+        "date": "2026-12-09",
+        "headline": "MSFT falls about 4% after Cleveland Research note on weak Copilot and Microsoft 365 monetization",
+        "why": "The note questioned near-term Copilot and E7 upside, which cuts against the AI-monetization case. Outlets disagree on how large the drop was relative to past sessions.",
+        "src": "Crypto Briefing; Stock-World.de; StockAnalysis"
+      },
+      {
         "date": "2026-12-08",
-        "headline": "EU designates Microsoft Azure and AWS as first cloud gatekeepers under the Digital Markets Act",
-        "why": "Azure gets DMA obligations, with six months to comply per the Commission. The designation rests on qualitative grounds, and Microsoft said it 'risks distorting competition'.",
-        "src": "European Commission press release (via The Next Web)"
+        "headline": "EU Commission designates Microsoft Azure and AWS as cloud gatekeepers under the Digital Markets Act",
+        "why": "First DMA cloud designation. Azure faces interoperability, self-preferencing and lock-in obligations, with a six-month compliance window reported to end around June 2027. Microsoft objected that Google Cloud was left out.",
+        "src": "European Commission (via Thurrott, Techzine)"
       }
     ],
     "GOOGL": [
@@ -124,15 +130,9 @@
     "AMD": [
       {
         "date": "2026-12-08",
-        "headline": "AMD promotes Mark Papermaster to president and CTO; four executives named EVP",
-        "why": "Leadership reshuffle. Dan McNamara, Vamsi Boppana, Jack Huynh and Salil Raje were promoted to executive vice president.",
-        "src": "AMD Newsroom"
-      },
-      {
-        "date": "2026-12-07",
-        "headline": "AMD acquires Warsaw-based robotics simulation firm Robotec.ai; terms not disclosed",
-        "why": "Extends AMD's physical AI and robotics software push, building on an existing Robotec.ai collaboration from October 2025. No deal value was disclosed, so the financial impact is unknown.",
-        "src": "Unite.ai (AMD newsroom release also published)"
+        "headline": "AMD names Mark Papermaster president; Norrod and Wang to retire, Jeff Wittich joins to run Data Center GPU",
+        "why": "Broad exec reshuffle: McNamara takes data center operations in January, Boppana heads the AI group, and Fei-Fei Li joins as chief scientist. The Data Center Solutions and Instinct GPU leadership both change as AMD pushes AI.",
+        "src": "AMD press release (ir.amd.com)"
       }
     ],
     "AVGO": [
@@ -157,18 +157,24 @@
     ],
     "INTC": [
       {
-        "date": "2026-12-08",
-        "headline": "Intel guides PC market down ~10% in 2027 after ~12% in 2026; says server CPU supply stays tight through 2027",
-        "why": "Management expects shipments below market consumption in 1H27 and says even doubled Granite Rapids capacity won't meet ~30% server unit growth, so the PC drag and supply cap on server upside are both in play.",
-        "src": "MarketBeat (event coverage, 2026-12-08); Yahoo Finance"
+        "date": "2026-12-10",
+        "headline": "Citi cuts Intel price target to $90 from $100, keeps Buy; shares fell 7.4% that day",
+        "why": "The target cut came with a sharp share drop. MarketBeat's average rating is Hold with a consensus target near $95.60.",
+        "src": "Defense World / MarketBeat"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Intel CFO Zinsner at Barclays: CPU demand rose through 2026, challenge 'still on the supply side'",
+        "why": "Server CPU supply, not demand, is the stated constraint. One report says constraints ease in 2H27, though it doesn't say which event that timing came from.",
+        "src": "TIKR"
       }
     ],
     "TSM": [
       {
-        "date": "2026-12-04",
-        "headline": "TSMC commits another US$100B to Arizona at fifth-fab groundbreaking attended by Trump",
-        "why": "TechCrunch and BNN Bloomberg report the added US$100B at the Arizona groundbreaking; total US commitment is reported as $365B by one outlet and $265B for Arizona by TSMC (via AFP), so the cumulative figure is unsettled.",
-        "src": "TechCrunch / BNN Bloomberg"
+        "date": "2026-12-10",
+        "headline": "TSMC November revenue NT$561.9B, up 63.5% y/y and down 4.3% m/m from October's record NT$586.9B",
+        "why": "Jan-Nov revenue is NT$5,047.5B, up 45.3% y/y. Analysts cited by Focus Taiwan say Oct+Nov put TSMC on track for its Q4 guidance of US$52.3-54.3B. TSMC gave no outlook and will report Q4 results in January.",
+        "src": "TSMC Form 6-K (SEC) / Focus Taiwan"
       }
     ],
     "ASML": [
@@ -187,16 +193,30 @@
     ],
     "MU": [
       {
-        "date": "2026-12-09",
-        "headline": "Micron's two-year CHIPS Act buyback restriction expires; $35.16B repurchase authorization takes effect",
-        "why": "Per the Motley Fool, citing the 10-K, the board's authorization rose from $2.16B to $35.16B effective Dec 9. Shares rose roughly 5-11% that day, depending on source. Coverage says no buyback was announced that day, and CHIPS conditions still limit repurchases in later years.",
-        "src": "Motley Fool (citing Micron FY2026 10-K); Unusual Whales"
+        "date": "2026-12-11",
+        "headline": "Micron reported shipping first qualified samples of automotive-grade LPDDR6; stock up about 6.6%",
+        "why": "Reports cite about 80% more bandwidth than LPDDR5X for automotive AI. I could not find a Micron press release for this, so the detail rests on secondary outlets.",
+        "src": "GuruFocus / Motley Fool"
       },
       {
         "date": "2026-12-07",
         "headline": "Bernstein downgrades Micron to Market Perform from Outperform, cuts price target to $760 from $1,300",
-        "why": "Bernstein argues memory pricing may be peaking and that conventional DRAM exposure could become a disadvantage versus HBM into 2027. It kept Outperform on Samsung and SK Hynix. Micron fell about 7% that day, per IBTimes.",
-        "src": "IBTimes"
+        "why": "Analyst Mark Li expects NAND and DRAM prices to peak within roughly 6-12 months and normalize in 2028. Shares fell about 6-9% on the day, depending on the outlet, ahead of the Dec 17 fiscal Q1 report.",
+        "src": "IBTimes / Motley Fool"
+      }
+    ],
+    "MRVL": [
+      {
+        "date": "2026-12-09",
+        "headline": "At Barclays conference, Murphy calls $11B Lumentum synergy target conservative, says custom silicon to double in 2027 and triple in 2028",
+        "why": "Management gave specific forward targets for custom silicon and the Lumentum deal. Hurlston said $35 of CY2030 EPS standalone could reach $40 with Lumentum.",
+        "src": "Investing.com (Barclays Global Technology Conference transcript)"
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "Marvell launches active electrical cable (AEC) line for 800G and 1.6T AI links, sampling now, general availability Q1 2027",
+        "why": "This extends MRVL's copper connectivity franchise into complete cables built on its Alaska A DSPs. Partners include Amphenol and Molex.",
+        "src": "Marvell press release (investor.marvell.com)"
       }
     ],
     "9988": [
@@ -225,6 +245,14 @@
         "headline": "BofA reiterates Buy and HK$700 target on Tencent, sees AI spending past peak",
         "why": "BofA expects computing-power cash consumption to peak in Q3 2026 and free cash flow to improve from Q4 2026, which it says could signal an EPS bottom. The report says the shares rose 3.8% to HK$352 that day.",
         "src": "Investing.com (via News Minimalist)"
+      }
+    ],
+    "3690": [
+      {
+        "date": "2026-12-09",
+        "headline": "Haitong Intl cuts Meituan TP to HK$108→95, keeps Overweight; trims 2027 EPS to RMB3.24 from RMB3.70",
+        "why": "The broker cites tighter consumer-finance regulation and continued new-business investment as drags on 2027 earnings. It says food-delivery unit economics improved in Sep-Oct and management expects clear improvement in Q4.",
+        "src": "AASTOCKS (via Futu News)"
       }
     ],
     "6181": [
