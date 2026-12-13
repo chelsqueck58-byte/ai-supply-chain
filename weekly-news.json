@@ -9,21 +9,21 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-13T02:30:58+08:00",
+  "generated": "2026-12-14T02:31:18+08:00",
   "refreshed": {
     "META": "2026-12-13",
-    "INTC": "2026-12-13",
-    "TSM": "2026-12-13",
-    "ASML": "2026-12-12",
+    "INTC": "2026-12-14",
+    "TSM": "2026-12-14",
+    "ASML": "2026-12-14",
     "MU": "2026-12-13",
     "0700": "2026-12-11",
     "3690": "2026-12-13",
-    "NVDA": "2026-12-12",
+    "NVDA": "2026-12-14",
     "AMZN": "2026-12-12",
-    "AAPL": "2026-12-11",
-    "AMD": "2026-12-13",
-    "MSFT": "2026-12-13",
-    "GOOGL": "2026-12-11",
+    "AAPL": "2026-12-14",
+    "AMD": "2026-12-14",
+    "MSFT": "2026-12-14",
+    "GOOGL": "2026-12-14",
     "AVGO": "2026-12-12",
     "MRVL": "2026-12-13",
     "9988": "2026-12-11",
@@ -60,57 +60,63 @@
     "NVDA": [
       {
         "date": "2026-12-11",
-        "headline": "StoneX cuts NVDA price target to $200 from $270, keeps Buy rating",
-        "why": "A large target cut from a Buy-rated broker. A search summary cited by other trackers reports a wider wave of target cuts, but I could not date the UBS and Citi cuts, so they are left out.",
-        "src": "MarketBeat"
+        "headline": "Nvidia to rent, not sell, Vera Rubin systems to regional cloud providers, per reports of Huang's House Intelligence Committee testimony",
+        "why": "Nvidia would keep ownership and track the hardware, with the stated aim of curbing China diversion. Timing, scope and financial impact are unconfirmed, and reports differ on whether it broke Dec 10 or Dec 11.",
+        "src": "TrendForce"
       },
       {
-        "date": "2026-12-10",
-        "headline": "Nvidia announces tighter controls against chip smuggling; Huang statement to House Intelligence Committee details export controls",
-        "why": "The export-compliance and congressional scrutiny adds to the regulatory overhang from the 10-Q disclosures. The 'Thursday' date comes from a search summary, and I could not open the article to confirm it.",
-        "src": "Yahoo Finance"
+        "date": "2026-12-11",
+        "headline": "Ex-Commerce Secretary Raimondo says Commerce let Nvidia export H200s to China in exchange for a 25% revenue cut",
+        "why": "Adds to congressional scrutiny of the H200 China approvals, even though Nvidia has already stopped shipping H200s to China. This is a single secondary source and the claim is Raimondo's allegation.",
+        "src": "Chip Dispatch"
       },
       {
         "date": "2026-12-09",
-        "headline": "Nvidia files delayed 10-Q; SEC, DOJ and Commerce investigating matters tied to Megaspeed and others",
-        "why": "The filing reportedly also flags a material weakness in internal controls and says fines tied to Taiwan deliveries of controlled products 'could be material'. I could not open the filing itself, so those two points come from search-result summaries.",
-        "src": "CNBC"
+        "headline": "Nvidia files delayed 10-Q disclosing material weaknesses in internal controls tied to senior management's undisclosed relationships",
+        "why": "Per reporting, the weaknesses stem from the board's Huang investigation, and Nvidia says they did not cause a misstatement of prior financials. The late-filing notice also flagged reviews of Taiwan shipments and of disclosures after congressional hearings.",
+        "src": "CNBC / SEC Form 10-Q"
       }
     ],
     "AAPL": [
       {
         "date": "2026-12-09",
-        "headline": "Apple argues at EU General Court that the €1.84bn Spotify-related antitrust fine should be annulled",
-        "why": "The five-judge panel (case T-260/24) has not ruled yet. The fine is about $2bn, and the outcome bears on App Store anti-steering rules in the EEA.",
-        "src": "Reuters (via MacTech / Yahoo Finance)"
+        "headline": "Apple argues before EU General Court that the €1.84B App Store music-streaming antitrust fine should be annulled or cut",
+        "why": "Hearing in case T-260/24 ran Dec 9-10 and the court has not ruled; the outcome sets precedent for App Store steering rules in the EU.",
+        "src": "MacDailyNews / 9to5Mac / The Next Web"
       },
       {
         "date": "2026-12-07",
-        "headline": "Morgan Stanley raises AAPL price target to $373 from $350, keeps Overweight",
-        "why": "The new target is about 7.8% above the roughly $346 recent trading level and above the ~$349 consensus target cited by S&P Global.",
-        "src": "MacDailyNews (citing Morgan Stanley's Erik Woodring)"
+        "headline": "Morgan Stanley (Erik Woodring) raises AAPL price target to $373 from $350, keeps Overweight",
+        "why": "A large-broker target increase. It sits above the roughly $342-349 consensus targets cited by aggregators.",
+        "src": "price-target.com (Morgan Stanley note)"
       }
     ],
     "MSFT": [
       {
-        "date": "2026-12-09",
-        "headline": "MSFT falls about 4% after Cleveland Research note on weak Copilot and Microsoft 365 monetization",
-        "why": "The note questioned near-term Copilot and E7 upside, which cuts against the AI-monetization case. Outlets disagree on how large the drop was relative to past sessions.",
-        "src": "Crypto Briefing; Stock-World.de; StockAnalysis"
+        "date": "2026-12-08",
+        "headline": "EU Commission designates Microsoft Azure a DMA cloud gatekeeper, alongside AWS",
+        "why": "Azure gets six months to comply with DMA obligations, including interoperability and data portability. Microsoft says the decision risks distorting competition.",
+        "src": "European Commission press release; The Register"
       },
       {
-        "date": "2026-12-08",
-        "headline": "EU Commission designates Microsoft Azure and AWS as cloud gatekeepers under the Digital Markets Act",
-        "why": "First DMA cloud designation. Azure faces interoperability, self-preferencing and lock-in obligations, with a six-month compliance window reported to end around June 2027. Microsoft objected that Google Cloud was left out.",
-        "src": "European Commission (via Thurrott, Techzine)"
+        "date": "2026-12-07",
+        "headline": "Nadella publishes AI essay, 'The Two Frontiers of Intelligence', after MSFT's worst week since March 2020",
+        "why": "Coverage ties the roughly 8.7% prior-week drop to a WSJ report of OpenAI revenue shortfalls. Analysts are split on whether Nadella's cost-aware AI routing hedges Microsoft's OpenAI exposure.",
+        "src": "24/7 Wall St.; Yahoo Finance"
       }
     ],
     "GOOGL": [
       {
+        "date": "2026-12-11",
+        "headline": "Piper Sandler cuts GOOGL target to $342 from $345 (Overweight), citing ad-buyer survey; sees 2027 Search revenue growth of only 1%",
+        "why": "Piper calls AI a 'structural disruption risk' for Search and says ad buyers are shifting budget away from search, so the Search growth outlook is the debate for the stock.",
+        "src": "The Motley Fool (citing StreetInsider)"
+      },
+      {
         "date": "2026-12-09",
-        "headline": "Google Quantum AI signs multiyear deal to build and run a commercial quantum computer on site at MIT",
-        "why": "First external commercial quantum system for Google, with installation starting 2027. Financial terms and revenue contribution were not disclosed.",
-        "src": "Google Blog (as reported by ad-hoc-news.de, 2026-12-10)"
+        "headline": "Google begins global rollout of 'Gemini agent' and 'minis' to Workspace business plans",
+        "why": "Enterprise agent monetization push: Business Standard/Plus get the agent first, existing Business and Enterprise customers over the coming weeks, with Microsoft 365 and Salesforce integrations.",
+        "src": "9to5Google"
       }
     ],
     "AMZN": [
@@ -129,10 +135,22 @@
     ],
     "AMD": [
       {
+        "date": "2026-12-10",
+        "headline": "Citigroup cuts AMD price target to $720 from $800, keeps Buy rating",
+        "why": "Large-broker target cut of about 10% with the rating unchanged. Several outlets headlined it as a downgrade, but no rating was lowered.",
+        "src": "GuruFocus"
+      },
+      {
         "date": "2026-12-08",
-        "headline": "AMD names Mark Papermaster president; Norrod and Wang to retire, Jeff Wittich joins to run Data Center GPU",
-        "why": "Broad exec reshuffle: McNamara takes data center operations in January, Boppana heads the AI group, and Fei-Fei Li joins as chief scientist. The Data Center Solutions and Instinct GPU leadership both change as AMD pushes AI.",
+        "headline": "AMD promotes Papermaster to president and CTO; four executives named EVPs, Norrod and Wang to retire in 2027",
+        "why": "Leadership reshuffle in the data center and AI groups (Boppana leads AI, McNamara takes over Norrod's operational role in January) as AMD scales its AI GPU business.",
         "src": "AMD press release (ir.amd.com)"
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "AMD acquires Warsaw-based Robotec.ai, a robotics and autonomous-vehicle simulation software company",
+        "why": "Extends AMD's physical AI and robotics work, following the World Labs acquisition that closed Nov. 16. Price was not disclosed, so the financial impact is unclear.",
+        "src": "AMD Newsroom"
       }
     ],
     "AVGO": [
@@ -158,37 +176,31 @@
     "INTC": [
       {
         "date": "2026-12-10",
-        "headline": "Citi cuts Intel price target to $90 from $100, keeps Buy; shares fell 7.4% that day",
-        "why": "The target cut came with a sharp share drop. MarketBeat's average rating is Hold with a consensus target near $95.60.",
-        "src": "Defense World / MarketBeat"
-      },
-      {
-        "date": "2026-12-09",
-        "headline": "Intel CFO Zinsner at Barclays: CPU demand rose through 2026, challenge 'still on the supply side'",
-        "why": "Server CPU supply, not demand, is the stated constraint. One report says constraints ease in 2H27, though it doesn't say which event that timing came from.",
+        "headline": "Citi's Atif Malik cuts Intel price target to $90 from $100, keeps Buy rating",
+        "why": "Large-bank target cut after a sharp weekly drop; $90 is about 69% above the $53.28 close, and TIKR says the Street average target is $89, down from $118 in early October.",
         "src": "TIKR"
       }
     ],
     "TSM": [
       {
         "date": "2026-12-10",
-        "headline": "TSMC November revenue NT$561.9B, up 63.5% y/y and down 4.3% m/m from October's record NT$586.9B",
-        "why": "Jan-Nov revenue is NT$5,047.5B, up 45.3% y/y. Analysts cited by Focus Taiwan say Oct+Nov put TSMC on track for its Q4 guidance of US$52.3-54.3B. TSMC gave no outlook and will report Q4 results in January.",
-        "src": "TSMC Form 6-K (SEC) / Focus Taiwan"
+        "headline": "TSMC November revenue NT$561.9B, up 63.5% YoY, down 4.3% MoM; Jan-Nov up 45.3%",
+        "why": "Oct+Nov revenue totals NT$1,148.8B against Q4 guidance of US$52.3-54.3B. TSMC gave no updated guidance with the release.",
+        "src": "TSMC November 2026 Revenue Report (pr.tsmc.com); Form 6-K (SEC)"
       }
     ],
     "ASML": [
       {
         "date": "2026-12-09",
-        "headline": "ASML warns planned US curbs on China chip-tool sales could backfire and provoke Chinese retaliation",
-        "why": "Bloomberg says ASML told Dutch parliament the measures could erode Europe's tech edge. NL Times reports Congress is preparing to pass the MATCH Act, which would add restrictions on China sales.",
-        "src": "Bloomberg; NL Times"
+        "headline": "ASML warns tighter US export curbs (MATCH Act) could hit the wider chip industry and provoke Chinese retaliation",
+        "why": "Bloomberg and Reuters-sourced reports say an ASML executive told Dutch lawmakers the curbs could have unintended consequences; Bernstein and Morningstar estimates cited in coverage put the China revenue at risk at roughly 16% and $5-7B.",
+        "src": "Bloomberg"
       },
       {
         "date": "2026-12-07",
         "headline": "New Street Research upgrades ASML to Buy from Neutral",
-        "why": "A large broker upgrade. Shares fell on Dec 9 and Dec 10 afterward, per MarketBeat, so the market didn't follow the call that week.",
-        "src": "Quantisnow (New Street report); MarketBeat"
+        "why": "Secondary coverage cites a EUR 1,899 target and an expected surge in wafer fab equipment spending; the upgrade came as the stock was pulling back on export-control worries.",
+        "src": "MarketBeat via Defense World"
       }
     ],
     "MU": [
