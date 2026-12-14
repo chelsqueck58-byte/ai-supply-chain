@@ -9,52 +9,46 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-14T02:31:18+08:00",
+  "generated": "2026-12-15T02:31:05+08:00",
   "refreshed": {
-    "META": "2026-12-13",
+    "META": "2026-12-15",
     "INTC": "2026-12-14",
     "TSM": "2026-12-14",
-    "ASML": "2026-12-14",
-    "MU": "2026-12-13",
-    "0700": "2026-12-11",
-    "3690": "2026-12-13",
+    "ASML": "2026-12-15",
+    "MU": "2026-12-15",
+    "0700": "2026-12-15",
+    "3690": "2026-12-15",
     "NVDA": "2026-12-14",
     "AMZN": "2026-12-12",
     "AAPL": "2026-12-14",
-    "AMD": "2026-12-14",
+    "AMD": "2026-12-15",
     "MSFT": "2026-12-14",
     "GOOGL": "2026-12-14",
-    "AVGO": "2026-12-12",
+    "AVGO": "2026-12-15",
     "MRVL": "2026-12-13",
-    "9988": "2026-12-11",
+    "9988": "2026-12-15",
     "9618": "2026-12-12",
     "6181": "2026-12-11"
   },
   "tickers": {
     "META": [
       {
-        "date": "2026-12-11",
-        "headline": "JPMorgan names Meta a top internet pick for 2027; shares jump about 5.9%",
-        "why": "The stock closed the week at $687.34, up about 9.85% on the week, as reports said the Muse AI agent topped Apple's free app charts across the EU.",
-        "src": "Stocktwits"
+        "date": "2026-12-14",
+        "headline": "Wells Fargo cuts META price target to $900 from $995, keeps Overweight",
+        "why": "A large target cut from a bullish analyst, though the new target is still far above the roughly $687 close. Sources conflict on timing, with one listing the $995 target as reiterated on Dec 1.",
+        "src": "MarketBeat / GuruFocus"
       },
       {
         "date": "2026-12-10",
-        "headline": "EU top court rejects Meta's challenge to Commission information demands in two antitrust probes",
-        "why": "The ruling is final and cannot be appealed. It relates to the case behind the 2024 EUR798m fine and confirms the Commission's investigative powers.",
-        "src": "The Star (Malaysia)"
+        "headline": "EU top court rejects Meta's challenge to Commission information demands in Facebook Marketplace and Facebook Data antitrust probes",
+        "why": "The ruling is final and confirms the Commission's powers to demand data. It does not find an antitrust violation, so the substantive probes continue.",
+        "src": "Reuters (via Global Banking & Finance)"
       },
       {
         "date": "2026-12-09",
-        "headline": "UK CMA opens Competition Act probe into Meta over blocking rival AI agents on WhatsApp",
-        "why": "CMA is minded to impose interim measures restoring prior terms for rival agents; it says the European Commission has imposed interim measures over similar concerns. No infringement finding yet.",
-        "src": "UK CMA (gov.uk)"
-      },
-      {
-        "date": "2026-12-08",
-        "headline": "Stifel initiates coverage of META at Buy with $765 price target",
-        "why": "Stifel's target implies about 17.6% upside from roughly $650, per the source. It adds to a mostly bullish analyst skew, with targets clustered around $720 to $885.",
-        "src": "GuruFocus"
+        "headline": "UK CMA opens abuse-of-dominance probe into Meta's ban on rival AI assistants on WhatsApp; proposes interim measures",
+        "why": "Could force WhatsApp open to third-party AI agents, which weakens Meta AI and Muse distribution there. The EU has already ordered similar access.",
+        "src": "UK CMA (gov.uk) / Euronews"
       }
     ],
     "NVDA": [
@@ -135,42 +129,48 @@
     ],
     "AMD": [
       {
+        "date": "2026-12-14",
+        "headline": "BofA's Vivek Arya cuts AMD price target to $550 from $700, keeps Buy",
+        "why": "A 21% target cut from a major bank that still rates AMD Buy. It follows the Citi cut four days earlier.",
+        "src": "MarketBeat"
+      },
+      {
         "date": "2026-12-10",
-        "headline": "Citigroup cuts AMD price target to $720 from $800, keeps Buy rating",
-        "why": "Large-broker target cut of about 10% with the rating unchanged. Several outlets headlined it as a downgrade, but no rating was lowered.",
-        "src": "GuruFocus"
+        "headline": "Citigroup cuts AMD price target to $720 from $800, keeps Buy; shares fall 6.9% to $407.45 that day",
+        "why": "The cut came amid broad semiconductor selling. MarketBeat attributes that selling to AI-spending worries and proposed US chip-export measures targeting China, and does not tie the drop to the Citi note alone.",
+        "src": "MarketBeat"
       },
       {
         "date": "2026-12-08",
-        "headline": "AMD promotes Papermaster to president and CTO; four executives named EVPs, Norrod and Wang to retire in 2027",
-        "why": "Leadership reshuffle in the data center and AI groups (Boppana leads AI, McNamara takes over Norrod's operational role in January) as AMD scales its AI GPU business.",
-        "src": "AMD press release (ir.amd.com)"
-      },
-      {
-        "date": "2026-12-08",
-        "headline": "AMD acquires Warsaw-based Robotec.ai, a robotics and autonomous-vehicle simulation software company",
-        "why": "Extends AMD's physical AI and robotics work, following the World Labs acquisition that closed Nov. 16. Price was not disclosed, so the financial impact is unclear.",
-        "src": "AMD Newsroom"
+        "headline": "AMD promotes Papermaster to president and CTO, names Fei-Fei Li chief scientist; Norrod and Wang to retire in 2027",
+        "why": "Reshuffles AMD's data center, AI, client and embedded leadership. Norrod (data center) retires Sep 2027 and Wang (GPU engineering) Mar 2027, with McNamara taking over data center operations in January.",
+        "src": "AMD Newsroom (press release)"
       }
     ],
     "AVGO": [
       {
-        "date": "2026-12-09",
-        "headline": "Broadcom Q4 FY26 revenue $35.4B (+97% y/y), non-GAAP EPS $3.91, ahead of consensus $34.88B",
-        "why": "AI semiconductor revenue was $22.3B (+245% y/y). FY26 revenue was a record $106.5B (+67%), and free cash flow was $13.3B (38% of revenue).",
-        "src": "CNBC; Broadcom 8-K (Dec 2026)"
+        "date": "2026-12-10",
+        "headline": "Baird raises Broadcom price target to $690 from $630, keeps Outperform, after the AI outlook raise",
+        "why": "Baird's $690 is the highest target in the post-earnings reports I found. Others cut targets (e.g. Morgan Stanley to $470, RBC to $350), so sell-side reaction was split.",
+        "src": "Investing.com"
       },
       {
         "date": "2026-12-09",
-        "headline": "Broadcom guides Q1 FY27 revenue to ~$38.7B vs $37.2B consensus; raises FY27 AI revenue outlook to $125B from $115B",
-        "why": "The guide is above the LSEG average estimate. Gross margin is guided to about 71% in Q1, down from 73% in Q4, on higher AI mix with more memory content.",
-        "src": "CNBC; Investing.com earnings call transcript"
+        "headline": "Broadcom Q4 FY26: revenue $35.4B (+97% y/y), non-GAAP EPS $3.91, AI semiconductor revenue $22.3B (+245%)",
+        "why": "Beat LSEG consensus of $34.88B revenue and $3.81 EPS, and the ~$21.3B AI estimate (StreetAccount). FY26 revenue was a record $106.5B (+67%). Stock rose about 4% after hours.",
+        "src": "Broadcom 8-K Ex. 99.1 (SEC); CNBC"
       },
       {
         "date": "2026-12-09",
-        "headline": "Broadcom authorizes up to $20B buyback through end of 2027 and raises quarterly dividend to $0.72",
-        "why": "A capital return step-up alongside the earnings beat. Shares rose about 4% in extended trading, per the report.",
-        "src": "CNBC"
+        "headline": "Broadcom guides Q1 FY27 revenue to ~$38.7B and raises FY27 AI revenue outlook to $125B from $115B",
+        "why": "Q1 guide implies roughly 100% y/y growth, with about $26B from AI semis. Management also flagged significant supply prepayments in 2027-28 that could weigh on cash flow.",
+        "src": "CNBC; Yahoo Finance (earnings call summary)"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Broadcom lifts quarterly dividend 11% to $0.72 and authorizes up to $20B of buybacks through end-2027",
+        "why": "Capital return alongside $13.3B Q4 free cash flow (38% of revenue). It is offset by the flagged supply prepayments.",
+        "src": "Broadcom 8-K Ex. 99.1 (SEC); CNBC"
       }
     ],
     "INTC": [
@@ -191,30 +191,30 @@
     ],
     "ASML": [
       {
-        "date": "2026-12-09",
-        "headline": "ASML warns tighter US export curbs (MATCH Act) could hit the wider chip industry and provoke Chinese retaliation",
-        "why": "Bloomberg and Reuters-sourced reports say an ASML executive told Dutch lawmakers the curbs could have unintended consequences; Bernstein and Morningstar estimates cited in coverage put the China revenue at risk at roughly 16% and $5-7B.",
-        "src": "Bloomberg"
+        "date": "2026-12-14",
+        "headline": "BofA lowers ASML price target to EUR 2,039, keeps Buy, citing a weaker 2028 equipment spending outlook",
+        "why": "A large-broker cut to the long-dated wafer fab equipment outlook, though the Buy rating is unchanged. Reports differ on the prior target (EUR 2,507 vs EUR 2,557).",
+        "src": "price-target.com"
       },
       {
-        "date": "2026-12-07",
-        "headline": "New Street Research upgrades ASML to Buy from Neutral",
-        "why": "Secondary coverage cites a EUR 1,899 target and an expected surge in wafer fab equipment spending; the upgrade came as the stock was pulling back on export-control worries.",
-        "src": "MarketBeat via Defense World"
+        "date": "2026-12-09",
+        "headline": "ASML warns planned US export curbs on China sales risk Chinese retaliation and knock-on effects across the chip industry",
+        "why": "The proposed US legislation (the MATCH Act) would cover more DUV tools and tighten servicing of machines already in China, so it bears directly on ASML's China revenue.",
+        "src": "Bloomberg"
       }
     ],
     "MU": [
       {
-        "date": "2026-12-11",
-        "headline": "Micron reported shipping first qualified samples of automotive-grade LPDDR6; stock up about 6.6%",
-        "why": "Reports cite about 80% more bandwidth than LPDDR5X for automotive AI. I could not find a Micron press release for this, so the detail rests on secondary outlets.",
-        "src": "GuruFocus / Motley Fool"
+        "date": "2026-12-10",
+        "headline": "Micron says it is first to ship qualified samples of automotive-grade LPDDR6 memory",
+        "why": "Built on the 1-gamma node, with about 80% more bandwidth than comparable LPDDR5X in automotive configurations. These are development samples to select partners for ADAS, robotaxi and cockpit platforms, not production parts.",
+        "src": "Micron investor relations press release"
       },
       {
-        "date": "2026-12-07",
-        "headline": "Bernstein downgrades Micron to Market Perform from Outperform, cuts price target to $760 from $1,300",
-        "why": "Analyst Mark Li expects NAND and DRAM prices to peak within roughly 6-12 months and normalize in 2028. Shares fell about 6-9% on the day, depending on the outlet, ahead of the Dec 17 fiscal Q1 report.",
-        "src": "IBTimes / Motley Fool"
+        "date": "2026-12-09",
+        "headline": "Micron's $35.16B buyback authorization becomes effective as CHIPS Act repurchase limits lift",
+        "why": "Micron's FY2026 10-K ties repurchases to CHIPS Act funding terms and market conditions, and sets no obligation to buy. FinanceBuzz separately reported the stock up 11.1% that day, and does not say the lifting caused the move.",
+        "src": "Micron FY2026 Form 10-K (SEC); FinanceBuzz"
       }
     ],
     "MRVL": [
@@ -234,37 +234,35 @@
     "9988": [
       {
         "date": "2026-12-09",
-        "headline": "Alibaba reportedly sets up enterprise AI unit merging Tongyi Office, DingTalk, Qoder and Lingyang teams",
-        "why": "A reorganisation of Alibaba's enterprise software and agent products into one unit. The report relies on unnamed sources, and I found no company filing or release confirming it.",
-        "src": "Yahoo Finance (citing Science and Technology Innovation Express)"
+        "headline": "Alibaba reported to fold Qwen Office, DingTalk, Qoder and Lingyang into new Enterprise AI division under Alibaba Token Hub",
+        "why": "Reorganization of the enterprise software and AI units. Caixin's report (also carried by Yahoo Finance, citing unidentified sources) is not an official announcement.",
+        "src": "Caixin Global"
       },
       {
         "date": "2026-12-08",
-        "headline": "Alibaba launches HappyWan video model: 45-second single-pass clips, 70 reference inputs, via Model Studio",
-        "why": "A product launch from Alibaba's multimodal generation lab, sold through Alibaba Cloud Model Studio and partners such as fal. Performance claims have not been independently tested, and sources conflict on resolution and pricing.",
-        "src": "TechNode"
+        "headline": "Alibaba launches HappyWan AI video model, generating 45-second clips in one pass",
+        "why": "A product launch in AI video generation. SCMP says it is a 50% improvement on Wan 3.0, which is a vendor-framed benchmark, and reports no revenue effect.",
+        "src": "South China Morning Post"
       }
     ],
     "0700": [
       {
-        "date": "2026-12-09",
-        "headline": "Tencent to invest EUR 448m in Ubisoft; takes 29.6% of new Vantage Studios unit",
-        "why": "Deepens Tencent's stake in Ubisoft's key franchises (Assassin's Creed, Rainbow Six, Far Cry). EUR 350m goes into Vantage Studios and EUR 98m to the parent. Ubisoft says a second financing package is planned.",
-        "src": "AFP (via Free Malaysia Today); Bloomberg"
+        "date": "2026-12-14",
+        "headline": "Industrial Securities keeps Buy on Tencent with HK$600 target",
+        "why": "Cites steady game gross billings and faster commercialization of WeChat Channels advertising. Smaller broker and secondary-source report, so lower weight.",
+        "src": "BigGo Finance"
       },
       {
-        "date": "2026-12-08",
-        "headline": "BofA reiterates Buy and HK$700 target on Tencent, sees AI spending past peak",
-        "why": "BofA expects computing-power cash consumption to peak in Q3 2026 and free cash flow to improve from Q4 2026, which it says could signal an EPS bottom. The report says the shares rose 3.8% to HK$352 that day.",
-        "src": "Investing.com (via News Minimalist)"
-      }
-    ],
-    "3690": [
+        "date": "2026-12-11",
+        "headline": "Morgan Stanley adjusts Tencent target price to HK$450",
+        "why": "A large broker's target moved. Sources conflict, since TipRanks shows Morgan Stanley at Buy with a HK$650 target, so check the original note. Direction of the change is not stated in the snippet.",
+        "src": "Ad Hoc News (citing MT Newswires)"
+      },
       {
         "date": "2026-12-09",
-        "headline": "Haitong Intl cuts Meituan TP to HK$108→95, keeps Overweight; trims 2027 EPS to RMB3.24 from RMB3.70",
-        "why": "The broker cites tighter consumer-finance regulation and continued new-business investment as drags on 2027 earnings. It says food-delivery unit economics improved in Sep-Oct and management expects clear improvement in Q4.",
-        "src": "AASTOCKS (via Futu News)"
+        "headline": "Tencent to invest €448M in Ubisoft's Vantage Studios, which holds Assassin's Creed, Far Cry and Rainbow Six",
+        "why": "Adds a stake in a major Western game IP unit. Bloomberg's headline links the money to Ubisoft debt repayment, and Ubisoft shares jumped on the news.",
+        "src": "Bloomberg"
       }
     ],
     "6181": [
