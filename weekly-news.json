@@ -9,46 +9,46 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-15T02:31:05+08:00",
+  "generated": "2026-12-17T02:31:20+08:00",
   "refreshed": {
-    "META": "2026-12-15",
+    "META": "2026-12-17",
     "INTC": "2026-12-14",
     "TSM": "2026-12-14",
-    "ASML": "2026-12-15",
-    "MU": "2026-12-15",
+    "ASML": "2026-12-17",
+    "MU": "2026-12-17",
     "0700": "2026-12-15",
     "3690": "2026-12-15",
     "NVDA": "2026-12-14",
-    "AMZN": "2026-12-12",
+    "AMZN": "2026-12-17",
     "AAPL": "2026-12-14",
-    "AMD": "2026-12-15",
+    "AMD": "2026-12-17",
     "MSFT": "2026-12-14",
     "GOOGL": "2026-12-14",
-    "AVGO": "2026-12-15",
+    "AVGO": "2026-12-17",
     "MRVL": "2026-12-13",
     "9988": "2026-12-15",
-    "9618": "2026-12-12",
-    "6181": "2026-12-11"
+    "9618": "2026-12-17",
+    "6181": "2026-12-17"
   },
   "tickers": {
     "META": [
       {
         "date": "2026-12-14",
-        "headline": "Wells Fargo cuts META price target to $900 from $995, keeps Overweight",
-        "why": "A large target cut from a bullish analyst, though the new target is still far above the roughly $687 close. Sources conflict on timing, with one listing the $995 target as reiterated on Dec 1.",
-        "src": "MarketBeat / GuruFocus"
+        "headline": "Wells Fargo lowers Meta price target to $900 from $995, keeps Overweight",
+        "why": "A large target cut from a major broker, though the rating is unchanged. Per the search summary of MarketBeat's report; I could not open the page to confirm the figures.",
+        "src": "MarketBeat"
+      },
+      {
+        "date": "2026-12-14",
+        "headline": "Facebook, Instagram, WhatsApp and Muse hit by global outage; services recovered the same day",
+        "why": "Tens of thousands of users were affected, per Downdetector. Meta has said the issues are resolved. The cause was not immediately clear, and the sources give no financial impact.",
+        "src": "ABC News (Australia)"
       },
       {
         "date": "2026-12-10",
-        "headline": "EU top court rejects Meta's challenge to Commission information demands in Facebook Marketplace and Facebook Data antitrust probes",
-        "why": "The ruling is final and confirms the Commission's powers to demand data. It does not find an antitrust violation, so the substantive probes continue.",
-        "src": "Reuters (via Global Banking & Finance)"
-      },
-      {
-        "date": "2026-12-09",
-        "headline": "UK CMA opens abuse-of-dominance probe into Meta's ban on rival AI assistants on WhatsApp; proposes interim measures",
-        "why": "Could force WhatsApp open to third-party AI agents, which weakens Meta AI and Muse distribution there. The EU has already ordered similar access.",
-        "src": "UK CMA (gov.uk) / Euronews"
+        "headline": "EU Court of Justice rejects Meta's challenge to antitrust information requests in two EU investigations",
+        "why": "The ruling is final and cannot be appealed. The requests relate to the Facebook Marketplace case, which led to a EUR 798m fine in 2024.",
+        "src": "Finviz (EU Court of Justice ruling report)"
       }
     ],
     "NVDA": [
@@ -115,62 +115,32 @@
     ],
     "AMZN": [
       {
-        "date": "2026-12-08",
-        "headline": "Stifel initiates Amazon at Buy with $325 target, calls it a top pick",
-        "why": "Stifel forecasts AWS growth accelerating to 42% in 2027 from 37%. It says Amazon is funded to reach free cash flow breakeven even on its higher capex estimates.",
-        "src": "StreetInsider"
-      },
-      {
-        "date": "2026-12-07",
-        "headline": "TD Cowen raises AMZN target to $360 from $340, keeps Buy, names it top 2027 mega-cap internet pick",
-        "why": "Target is above the roughly $325 Street average; the note cites expectations of stronger cloud (AWS) growth.",
-        "src": "Stocktwits"
+        "date": "2026-12-11",
+        "headline": "Texas PUC approves AWS 1.2GW behind-the-meter power deal at Vistra's Comanche Peak nuclear plant",
+        "why": "Secures power for AWS's roughly 1,200 MW Texas data center campus, with conditions including full curtailment within 30 minutes of an ERCOT emergency instruction.",
+        "src": "Energy News Beat / Runtime Wire (secondary reports of PUCT Docket 59399)"
       }
     ],
     "AMD": [
       {
-        "date": "2026-12-14",
-        "headline": "BofA's Vivek Arya cuts AMD price target to $550 from $700, keeps Buy",
-        "why": "A 21% target cut from a major bank that still rates AMD Buy. It follows the Citi cut four days earlier.",
-        "src": "MarketBeat"
+        "date": "2026-12-16",
+        "headline": "Report says Trump administration would allow expanded AI chip sales to China; AMD shares rose about 6% in early trading",
+        "why": "Reported, not confirmed policy. Per the source, MI350X-class accelerators stay barred, and MI325X and MI300 can ship under case-by-case licences.",
+        "src": "GuruFocus"
       },
       {
-        "date": "2026-12-10",
-        "headline": "Citigroup cuts AMD price target to $720 from $800, keeps Buy; shares fall 6.9% to $407.45 that day",
-        "why": "The cut came amid broad semiconductor selling. MarketBeat attributes that selling to AI-spending worries and proposed US chip-export measures targeting China, and does not tie the drop to the Citi note alone.",
-        "src": "MarketBeat"
-      },
-      {
-        "date": "2026-12-08",
-        "headline": "AMD promotes Papermaster to president and CTO, names Fei-Fei Li chief scientist; Norrod and Wang to retire in 2027",
-        "why": "Reshuffles AMD's data center, AI, client and embedded leadership. Norrod (data center) retires Sep 2027 and Wang (GPU engineering) Mar 2027, with McNamara taking over data center operations in January.",
-        "src": "AMD Newsroom (press release)"
+        "date": "2026-12-15",
+        "headline": "Bank of America cuts AMD price target to $550 from $700, keeps Buy",
+        "why": "A $150 target cut from a Buy-rated bank. Shares rose 2.1% to $417.06 that day, per the source.",
+        "src": "Kalkine"
       }
     ],
     "AVGO": [
       {
         "date": "2026-12-10",
-        "headline": "Baird raises Broadcom price target to $690 from $630, keeps Outperform, after the AI outlook raise",
-        "why": "Baird's $690 is the highest target in the post-earnings reports I found. Others cut targets (e.g. Morgan Stanley to $470, RBC to $350), so sell-side reaction was split.",
-        "src": "Investing.com"
-      },
-      {
-        "date": "2026-12-09",
-        "headline": "Broadcom Q4 FY26: revenue $35.4B (+97% y/y), non-GAAP EPS $3.91, AI semiconductor revenue $22.3B (+245%)",
-        "why": "Beat LSEG consensus of $34.88B revenue and $3.81 EPS, and the ~$21.3B AI estimate (StreetAccount). FY26 revenue was a record $106.5B (+67%). Stock rose about 4% after hours.",
-        "src": "Broadcom 8-K Ex. 99.1 (SEC); CNBC"
-      },
-      {
-        "date": "2026-12-09",
-        "headline": "Broadcom guides Q1 FY27 revenue to ~$38.7B and raises FY27 AI revenue outlook to $125B from $115B",
-        "why": "Q1 guide implies roughly 100% y/y growth, with about $26B from AI semis. Management also flagged significant supply prepayments in 2027-28 that could weigh on cash flow.",
-        "src": "CNBC; Yahoo Finance (earnings call summary)"
-      },
-      {
-        "date": "2026-12-09",
-        "headline": "Broadcom lifts quarterly dividend 11% to $0.72 and authorizes up to $20B of buybacks through end-2027",
-        "why": "Capital return alongside $13.3B Q4 free cash flow (38% of revenue). It is offset by the flagged supply prepayments.",
-        "src": "Broadcom 8-K Ex. 99.1 (SEC); CNBC"
+        "headline": "JPMorgan raises Broadcom price target to $600 from $580, keeps Overweight and names AVGO top semiconductor pick",
+        "why": "A large-bank target raise the day after the fiscal Q4 beat and the raised FY27 AI revenue outlook of $125B (from $115B).",
+        "src": "Stocktwits"
       }
     ],
     "INTC": [
@@ -191,30 +161,24 @@
     ],
     "ASML": [
       {
-        "date": "2026-12-14",
-        "headline": "BofA lowers ASML price target to EUR 2,039, keeps Buy, citing a weaker 2028 equipment spending outlook",
-        "why": "A large-broker cut to the long-dated wafer fab equipment outlook, though the Buy rating is unchanged. Reports differ on the prior target (EUR 2,507 vs EUR 2,557).",
-        "src": "price-target.com"
+        "date": "2026-12-16",
+        "headline": "BofA cuts ASML target to EUR 2,039 from EUR 2,507 (Buy kept); UBS cuts to EUR 1,800 from EUR 2,400 (Buy kept)",
+        "why": "Two large brokers cut targets while keeping Buy ratings. The report cites BofA's lower wafer front-end equipment outlook and about 13% lower 2028 revenue estimates. I found no second source for these moves, and the exact note dates aren't confirmed.",
+        "src": "Blockchain.News"
       },
       {
-        "date": "2026-12-09",
-        "headline": "ASML warns planned US export curbs on China sales risk Chinese retaliation and knock-on effects across the chip industry",
-        "why": "The proposed US legislation (the MATCH Act) would cover more DUV tools and tighten servicing of machines already in China, so it bears directly on ASML's China revenue.",
+        "date": "2026-12-14",
+        "headline": "China lifts sanctions on German company Sindlhauser Materials, which Bloomberg places in ASML's supply chain",
+        "why": "Beijing removing a firm in ASML's supply chain from its sanctions list is a possible sign of easing China-EU tension. China is ASML's largest end-market risk. Bloomberg's headline gives no direct ASML impact.",
         "src": "Bloomberg"
       }
     ],
     "MU": [
       {
         "date": "2026-12-10",
-        "headline": "Micron says it is first to ship qualified samples of automotive-grade LPDDR6 memory",
-        "why": "Built on the 1-gamma node, with about 80% more bandwidth than comparable LPDDR5X in automotive configurations. These are development samples to select partners for ADAS, robotaxi and cockpit platforms, not production parts.",
-        "src": "Micron investor relations press release"
-      },
-      {
-        "date": "2026-12-09",
-        "headline": "Micron's $35.16B buyback authorization becomes effective as CHIPS Act repurchase limits lift",
-        "why": "Micron's FY2026 10-K ties repurchases to CHIPS Act funding terms and market conditions, and sets no obligation to buy. FinanceBuzz separately reported the stock up 11.1% that day, and does not say the lifting caused the move.",
-        "src": "Micron FY2026 Form 10-K (SEC); FinanceBuzz"
+        "headline": "Micron begins shipping first qualified automotive-grade LPDDR6 samples on its 1-gamma DRAM node",
+        "why": "Micron says it is first to ship qualified automotive LPDDR6 samples, with about 80% more bandwidth than comparable LPDDR5X (vendor claim). The samples are for ADAS, robotaxi and in-vehicle AI platforms, and no production timeline has been given.",
+        "src": "Micron press release (via EE Journal)"
       }
     ],
     "MRVL": [
@@ -265,12 +229,12 @@
         "src": "Bloomberg"
       }
     ],
-    "6181": [
+    "9618": [
       {
-        "date": "2026-12-08",
-        "headline": "Morningstar cuts Laopu Gold fair value 26% on lower revenue forecasts amid gold slump and competition",
-        "why": "Morningstar says spot gold is down about 25% to below USD 3,800/oz in Jan-Nov 2026, and that Laopu expects no price hike, plans to revamp existing China stores and plans four overseas stores through 2027. The new fair value is paywalled.",
-        "src": "Morningstar (Jeff Zhang, company report)"
+        "date": "2026-12-15",
+        "headline": "JD.com launches delisting acquisition offer for Ceconomy at EUR 4.60 per share in cash",
+        "why": "Follows JD's takeover offer for the MediaMarkt/Saturn owner (59.8% secured earlier). Per the release, the acceptance period starts Dec 15 and the offer has no conditions or minimum acceptance.",
+        "src": "GlobeNewswire (JD.com press release)"
       }
     ]
   }
