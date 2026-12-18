@@ -9,23 +9,23 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-17T02:31:20+08:00",
+  "generated": "2026-12-19T02:31:09+08:00",
   "refreshed": {
-    "META": "2026-12-17",
+    "META": "2026-12-19",
     "INTC": "2026-12-14",
     "TSM": "2026-12-14",
-    "ASML": "2026-12-17",
-    "MU": "2026-12-17",
+    "ASML": "2026-12-19",
+    "MU": "2026-12-19",
     "0700": "2026-12-15",
     "3690": "2026-12-15",
-    "NVDA": "2026-12-14",
+    "NVDA": "2026-12-19",
     "AMZN": "2026-12-17",
-    "AAPL": "2026-12-14",
-    "AMD": "2026-12-17",
+    "AAPL": "2026-12-19",
+    "AMD": "2026-12-19",
     "MSFT": "2026-12-14",
     "GOOGL": "2026-12-14",
-    "AVGO": "2026-12-17",
-    "MRVL": "2026-12-13",
+    "AVGO": "2026-12-19",
+    "MRVL": "2026-12-19",
     "9988": "2026-12-15",
     "9618": "2026-12-17",
     "6181": "2026-12-17"
@@ -33,56 +33,68 @@
   "tickers": {
     "META": [
       {
-        "date": "2026-12-14",
-        "headline": "Wells Fargo lowers Meta price target to $900 from $995, keeps Overweight",
-        "why": "A large target cut from a major broker, though the rating is unchanged. Per the search summary of MarketBeat's report; I could not open the page to confirm the figures.",
-        "src": "MarketBeat"
+        "date": "2026-12-16",
+        "headline": "Meta launches Muse Image 2 and Muse Video 2, available in Muse and the Meta Model API",
+        "why": "Meta calls them its most capable image and video models and says they are coming to Instagram, Edits and WhatsApp; Runway lists them as live.",
+        "src": "Meta Newsroom (about.fb.com)"
+      },
+      {
+        "date": "2026-12-16",
+        "headline": "Four US states sue Meta, OpenAI, Anthropic, Google, SpaceX and Chinese AI firms over high-risk AI safety",
+        "why": "The suit, filed in federal court in Rhode Island, seeks an injunction requiring independent safety oversight before high-risk models are released, plus 10% of compute for safety research. It seeks no monetary damages.",
+        "src": "NPR / OPB"
+      },
+      {
+        "date": "2026-12-15",
+        "headline": "France's competition authority fines Meta €275M for restricting independent ad-verification firms",
+        "why": "The regulator found abuse of dominance in French social-media advertising (Meta about 60% share); Meta said it is disappointed and will weigh its options.",
+        "src": "Tech • Business • Economy Portal (techeconomy.ng)"
       },
       {
         "date": "2026-12-14",
-        "headline": "Facebook, Instagram, WhatsApp and Muse hit by global outage; services recovered the same day",
-        "why": "Tens of thousands of users were affected, per Downdetector. Meta has said the issues are resolved. The cause was not immediately clear, and the sources give no financial impact.",
-        "src": "ABC News (Australia)"
-      },
-      {
-        "date": "2026-12-10",
-        "headline": "EU Court of Justice rejects Meta's challenge to antitrust information requests in two EU investigations",
-        "why": "The ruling is final and cannot be appealed. The requests relate to the Facebook Marketplace case, which led to a EUR 798m fine in 2024.",
-        "src": "Finviz (EU Court of Justice ruling report)"
+        "headline": "Wells Fargo cuts META price target to $900 from $995, keeps Overweight; shares fall 4.1%",
+        "why": "The cut came after weekend outages hit Instagram, Facebook, WhatsApp and some ad tools; the shares had closed at $687.34 the prior session.",
+        "src": "Benzinga"
       }
     ],
     "NVDA": [
       {
-        "date": "2026-12-11",
-        "headline": "Nvidia to rent, not sell, Vera Rubin systems to regional cloud providers, per reports of Huang's House Intelligence Committee testimony",
-        "why": "Nvidia would keep ownership and track the hardware, with the stated aim of curbing China diversion. Timing, scope and financial impact are unconfirmed, and reports differ on whether it broke Dec 10 or Dec 11.",
-        "src": "TrendForce"
+        "date": "2026-12-16",
+        "headline": "Anthropic in early talks to raise about $17B from Goldman, Apollo and Blackstone to buy Nvidia chips",
+        "why": "Would reportedly be the first deal under Nvidia's $500B financing initiative; talks are early and terms may change, and the report prompts 'circular financing' questions.",
+        "src": "Bloomberg"
       },
       {
-        "date": "2026-12-11",
-        "headline": "Ex-Commerce Secretary Raimondo says Commerce let Nvidia export H200s to China in exchange for a 25% revenue cut",
-        "why": "Adds to congressional scrutiny of the H200 China approvals, even though Nvidia has already stopped shipping H200s to China. This is a single secondary source and the claim is Raimondo's allegation.",
-        "src": "Chip Dispatch"
+        "date": "2026-12-15",
+        "headline": "Nvidia reportedly halts China shipments of four export-compliant AI chips incl. L20 and RTX Pro 6000D",
+        "why": "Reuters sources say the products are legal to sell in China; reports link the halt to cancelled RTX Pro 5500 orders (ByteDance, Alibaba and Tencent reportedly ordered over $35B at list price), and Nvidia has not commented.",
+        "src": "Reuters (via SCMP, Decrypt)"
       },
       {
-        "date": "2026-12-09",
-        "headline": "Nvidia files delayed 10-Q disclosing material weaknesses in internal controls tied to senior management's undisclosed relationships",
-        "why": "Per reporting, the weaknesses stem from the board's Huang investigation, and Nvidia says they did not cause a misstatement of prior financials. The late-filing notice also flagged reviews of Taiwan shipments and of disclosures after congressional hearings.",
-        "src": "CNBC / SEC Form 10-Q"
+        "date": "2026-12-15",
+        "headline": "Bank of America cuts NVDA price target to $180 from $280",
+        "why": "A large target cut from a major bank; StockAnalysis also lists Wells Fargo $250 to $200 (Dec 17) and Evercore ISI $184 to $151 with a Hold (Dec 14).",
+        "src": "StockAnalysis (analyst ratings page)"
       }
     ],
     "AAPL": [
       {
-        "date": "2026-12-09",
-        "headline": "Apple argues before EU General Court that the €1.84B App Store music-streaming antitrust fine should be annulled or cut",
-        "why": "Hearing in case T-260/24 ran Dec 9-10 and the court has not ruled; the outcome sets precedent for App Store steering rules in the EU.",
-        "src": "MacDailyNews / 9to5Mac / The Next Web"
+        "date": "2026-12-16",
+        "headline": "Apple commits $8.5B to buy modem memory from Micron's Virginia fab, with production from 2028",
+        "why": "Expands Apple's US manufacturing commitments and supply for its in-house 5G modems. Memory for consumer products is still constrained.",
+        "src": "Apple Newsroom / 9to5Mac"
       },
       {
-        "date": "2026-12-07",
-        "headline": "Morgan Stanley (Erik Woodring) raises AAPL price target to $373 from $350, keeps Overweight",
-        "why": "A large-broker target increase. It sits above the roughly $342-349 consensus targets cited by aggregators.",
-        "src": "price-target.com (Morgan Stanley note)"
+        "date": "2026-12-14",
+        "headline": "US Supreme Court declines Apple's appeal of the Apple Watch import ban in the Masimo ITC case",
+        "why": "The ban on the original blood-oxygen design stays in place. Apple says current US blood-oxygen availability is unaffected, and the $634M Masimo verdict is still on appeal.",
+        "src": "Reuters (via The Daily Record)"
+      },
+      {
+        "date": "2026-12-14",
+        "headline": "Citi raises Apple target to $400 from $365, Buy, citing 2027 outperformance",
+        "why": "Moves the multiple to 35x FY28 EPS. Citi's iPhone unit forecasts are unchanged and its supply checks show shorter iPhone 18 Pro delivery times.",
+        "src": "Stocktwits / Investing.com"
       }
     ],
     "MSFT": [
@@ -124,23 +136,23 @@
     "AMD": [
       {
         "date": "2026-12-16",
-        "headline": "Report says Trump administration would allow expanded AI chip sales to China; AMD shares rose about 6% in early trading",
-        "why": "Reported, not confirmed policy. Per the source, MI350X-class accelerators stay barred, and MI325X and MI300 can ship under case-by-case licences.",
-        "src": "GuruFocus"
+        "headline": "AMD shares jump after Chinese state media says Trump told Xi the US is willing to export more chips",
+        "why": "Greater China is about 22% of AMD revenue; a US official said export policy hasn't changed, and the readout named no chips, so the rally rests on an unconfirmed statement.",
+        "src": "Unusual Whales / Yahoo Finance"
       },
       {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "headline": "Bank of America cuts AMD price target to $550 from $700, keeps Buy",
-        "why": "A $150 target cut from a Buy-rated bank. Shares rose 2.1% to $417.06 that day, per the source.",
-        "src": "Kalkine"
+        "why": "A large target cut from a bullish house; the stock fell about 2.8% that day, and MarketBeat's consensus target is about $634.",
+        "src": "MarketBeat"
       }
     ],
     "AVGO": [
       {
-        "date": "2026-12-10",
-        "headline": "JPMorgan raises Broadcom price target to $600 from $580, keeps Overweight and names AVGO top semiconductor pick",
-        "why": "A large-bank target raise the day after the fiscal Q4 beat and the raised FY27 AI revenue outlook of $125B (from $115B).",
-        "src": "Stocktwits"
+        "date": "2026-12-16",
+        "headline": "Reuters: SpaceX developing in-house AI chip with Broadcom, TSMC-fabbed, production targeted as early as mid-2028",
+        "why": "A possible new custom-silicon (XPU) customer, though Reuters cites two unnamed sources, says the design may not be ready for fabrication until 2029, and reports no confirmation from Broadcom or SpaceX.",
+        "src": "Reuters"
       }
     ],
     "INTC": [
@@ -161,38 +173,44 @@
     ],
     "ASML": [
       {
-        "date": "2026-12-16",
-        "headline": "BofA cuts ASML target to EUR 2,039 from EUR 2,507 (Buy kept); UBS cuts to EUR 1,800 from EUR 2,400 (Buy kept)",
-        "why": "Two large brokers cut targets while keeping Buy ratings. The report cites BofA's lower wafer front-end equipment outlook and about 13% lower 2028 revenue estimates. I found no second source for these moves, and the exact note dates aren't confirmed.",
-        "src": "Blockchain.News"
+        "date": "2026-12-15",
+        "headline": "House Rules Committee advances NDAA containing MATCH Act, which targets ASML's older lithography machines",
+        "why": "The bill would curb chip-equipment sales to China. ASML and Lam Research shares fell on the news. The House rejected the first rule on Dec 10 and Trump has signaled a possible veto, so passage is uncertain.",
+        "src": "24/7 Wall St."
       },
       {
-        "date": "2026-12-14",
-        "headline": "China lifts sanctions on German company Sindlhauser Materials, which Bloomberg places in ASML's supply chain",
-        "why": "Beijing removing a firm in ASML's supply chain from its sanctions list is a possible sign of easing China-EU tension. China is ASML's largest end-market risk. Bloomberg's headline gives no direct ASML impact.",
-        "src": "Bloomberg"
+        "date": "2026-12-15",
+        "headline": "BofA cuts ASML price target to EUR2,039 from EUR2,507, keeps Buy",
+        "why": "BofA cited a lower wafer front-end equipment outlook. The Buy rating is unchanged, but the target cut is large (about 19%) from a major broker.",
+        "src": "Motley Fool"
       }
     ],
     "MU": [
       {
-        "date": "2026-12-10",
-        "headline": "Micron begins shipping first qualified automotive-grade LPDDR6 samples on its 1-gamma DRAM node",
-        "why": "Micron says it is first to ship qualified automotive LPDDR6 samples, with about 80% more bandwidth than comparable LPDDR5X (vendor claim). The samples are for ADAS, robotaxi and in-vehicle AI platforms, and no production timeline has been given.",
-        "src": "Micron press release (via EE Journal)"
+        "date": "2026-12-17",
+        "headline": "Micron reports record fiscal Q1 2027: revenue $63.61B, non-GAAP EPS $39.93; guides fiscal Q2 revenue to $68.0B ±$1.5B",
+        "why": "Revenue and EPS beat the high end of Micron's guidance, and Q2 guidance implies another record quarter; shares reportedly fell after hours on startup costs and a modest capex cut.",
+        "src": "Micron press release via GlobeNewswire; CNBC"
+      },
+      {
+        "date": "2026-12-17",
+        "headline": "Micron board adds $36B to buyback authorization; declares $0.15 dividend payable Jan 13, 2027",
+        "why": "The 10-Q puts remaining authorization at $52.04B as of Dec 17. It also says Micron repurchased 25M shares for $19.12B from Dec 9 to Dec 17.",
+        "src": "Micron Form 10-Q (SEC filing)"
+      },
+      {
+        "date": "2026-12-16",
+        "headline": "Micron and Apple expand partnership: LPDDR5X for Apple modems to be built on 1-alpha process at Micron's Virginia fab",
+        "why": "Micron says this is the first U.S. production of LPDDR5X, which adds a marquee customer to its U.S. manufacturing build-out.",
+        "src": "Micron press release via GlobeNewswire"
       }
     ],
     "MRVL": [
       {
-        "date": "2026-12-09",
-        "headline": "At Barclays conference, Murphy calls $11B Lumentum synergy target conservative, says custom silicon to double in 2027 and triple in 2028",
-        "why": "Management gave specific forward targets for custom silicon and the Lumentum deal. Hurlston said $35 of CY2030 EPS standalone could reach $40 with Lumentum.",
-        "src": "Investing.com (Barclays Global Technology Conference transcript)"
-      },
-      {
-        "date": "2026-12-08",
-        "headline": "Marvell launches active electrical cable (AEC) line for 800G and 1.6T AI links, sampling now, general availability Q1 2027",
-        "why": "This extends MRVL's copper connectivity franchise into complete cables built on its Alaska A DSPs. Partners include Amphenol and Molex.",
-        "src": "Marvell press release (investor.marvell.com)"
+        "date": "2026-12-14",
+        "headline": "BofA upgrades Marvell to Buy and raises its price target to $200 from $180",
+        "why": "BofA's Vivek Arya calls MRVL a differentiated way to invest in AI infrastructure. BofA had called the Lumentum deal's roughly $11B of synergies aggressive on Dec 2 and cut the stock to Neutral in November.",
+        "src": "TradingView News (GuruFocus); Motley Fool; TipRanks"
       }
     ],
     "9988": [
