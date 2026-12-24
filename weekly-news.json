@@ -9,23 +9,23 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-20T02:31:03+08:00",
+  "generated": "2026-12-25T02:31:32+08:00",
   "refreshed": {
-    "META": "2026-12-20",
+    "META": "2026-12-25",
     "INTC": "2026-12-20",
     "TSM": "2026-12-20",
-    "ASML": "2026-12-19",
-    "MU": "2026-12-19",
+    "ASML": "2026-12-25",
+    "MU": "2026-12-25",
     "0700": "2026-12-15",
     "3690": "2026-12-15",
-    "NVDA": "2026-12-20",
+    "NVDA": "2026-12-25",
     "AMZN": "2026-12-20",
     "AAPL": "2026-12-19",
     "AMD": "2026-12-20",
-    "MSFT": "2026-12-20",
-    "GOOGL": "2026-12-20",
-    "AVGO": "2026-12-19",
-    "MRVL": "2026-12-19",
+    "MSFT": "2026-12-25",
+    "GOOGL": "2026-12-25",
+    "AVGO": "2026-12-25",
+    "MRVL": "2026-12-25",
     "9988": "2026-12-15",
     "9618": "2026-12-17",
     "6181": "2026-12-17"
@@ -33,36 +33,24 @@
   "tickers": {
     "META": [
       {
-        "date": "2026-12-16",
-        "headline": "Louisiana PSC votes 4-1 to approve seven Entergy gas plants to power Meta's Hyperion data center",
-        "why": "Secures roughly 5.2-5.3 GW of dedicated power for Meta's largest data center project, on a 2030-31 in-service timeline; reported cost figures range from $12.9B to $16B.",
-        "src": "WWNO / Louisiana Illuminator / Utility Dive"
-      },
-      {
-        "date": "2026-12-14",
-        "headline": "Wells Fargo cuts META price target to $900 from $995",
-        "why": "A large-bank target cut. MarketBeat reports the shares fell 4.1% on the day from a $687.34 prior close, but does not say the cut caused the drop.",
-        "src": "MarketBeat"
+        "date": "2026-12-22",
+        "headline": "India's competition watchdog to examine complaint that WhatsApp blocks rival AI agents",
+        "why": "Reuters, citing documents, reports the CCI will examine abuse-of-dominance claims over Meta's WhatsApp AI-agent restrictions. The complainant, Together We Fight Society, filed Dec 19 and wants an interim order lifting the restrictions. Reuters notes UK scrutiny of the same policy.",
+        "src": "Reuters (via The Star, Dawn, Khaleej Times)"
       }
     ],
     "NVDA": [
       {
-        "date": "2026-12-17",
-        "headline": "Lutnick tells Senate Banking he expects indictments in Megaspeed chip diversion; senators press on Nvidia chips reaching China",
-        "why": "Adds to export-control and smuggling scrutiny. Committee letters request that Nvidia's board and general counsel appear, which extends the regulatory overhang.",
-        "src": "Roll Call"
+        "date": "2026-12-23",
+        "headline": "NYT reports SpaceX on track to buy about $250B of Nvidia chips in 2027; unconfirmed, sources unnamed",
+        "why": "If accurate, it would make SpaceX Nvidia's largest customer at over a third of projected 2027 sales. SpaceX, Musk and Tesla did not respond to NYT's requests for comment.",
+        "src": "The New York Times (via Seeking Alpha)"
       },
       {
-        "date": "2026-12-16",
-        "headline": "Bessent: US won't sell China AI chips more advanced than Nvidia's H200; cap to rise with newer generations",
-        "why": "Sets the ceiling on NVDA's China addressable market. H200 shipments there are already halted per the delayed 10-Q, so the practical upside is limited.",
-        "src": "Reuters (via Business Today / Crypto Briefing)"
-      },
-      {
-        "date": "2026-12-16",
-        "headline": "Bloomberg: Anthropic in early talks to borrow about $17B from Goldman, Apollo and Blackstone to buy Nvidia chips",
-        "why": "Would be the first deal under Nvidia's $500B financing partnership and would show debt-funded demand for its chips. Talks are early and terms could change.",
-        "src": "Bloomberg (via The Next Web)"
+        "date": "2026-12-22",
+        "headline": "S&P Global cuts Nvidia's long-term credit rating one notch to AA- from AA, outlook negative",
+        "why": "S&P cited governance and internal-control concerns and questions over export-law compliance; Moody's reaffirmed Aa1, and S&P's negative outlook leaves room for another cut.",
+        "src": "The National (citing S&P Global)"
       }
     ],
     "AAPL": [
@@ -88,29 +76,35 @@
     "MSFT": [
       {
         "date": "2026-12-18",
-        "headline": "Citi trims MSFT price target to $650 from $680, keeps Buy",
-        "why": "Citi cited modest risk to Microsoft 365 growth, competition from AI labs, outage impacts and the mix of OpenAI revenue. This is a secondary-source report; I did not find Citi's note.",
-        "src": "Blockchain.News"
+        "headline": "Citi cuts MSFT price target to $650 from $680, keeps Buy rating",
+        "why": "Per Citi's note, the cut reflects near-term Microsoft 365 growth risk, while Citi stays positive on longer-term cloud and cybersecurity.",
+        "src": "TIKR / Defense World (Citi note)"
       },
       {
-        "date": "2026-12-15",
-        "headline": "Microsoft stock hits lowest since July after a second outage in two days",
-        "why": "Reported Azure and service reliability problems; an earlier report puts an Azure Storage outage at Dec 13-14. The reliability concern is being cited in analyst commentary on Azure and AI win rates.",
-        "src": "24/7 Wall St"
+        "date": "2026-12-18",
+        "headline": "Microsoft pulls forward its quantum-safe migration deadline for Windows, Office and other products to end-2027 from 2029",
+        "why": "The accelerated timeline implies a faster engineering and security workload across core products. The source is a Microsoft Security Blog post, reported via GuruFocus.",
+        "src": "Microsoft Security Blog (via GuruFocus)"
       }
     ],
     "GOOGL": [
       {
-        "date": "2026-12-16",
-        "headline": "Google to pay record $1B to settle FTC charges over Gemini and AI search being turned on for under-13s without parental consent",
-        "why": "Largest COPPA penalty on record. Terms include data deletion and parent and school opt-outs from AI features, including AI Overviews. A judge still has to approve the order. Google did not admit wrongdoing.",
-        "src": "FTC; WJLA/CNN Newsource"
+        "date": "2026-12-22",
+        "headline": "Italy's AGCM opens consumer-protection probe into Google over Gemini AI subscription usage limits",
+        "why": "The regulator says usage limits were not clearly disclosed and that a new compute-based limit system was introduced without notice or a right to withdraw. It is the first use of Italy's digital-service-change rule, so it could set precedent for AI plan changes.",
+        "src": "Key4biz"
       },
       {
-        "date": "2026-12-16",
-        "headline": "Google launches Gemini Titanium, its first dedicated frontier cyber model, restricted to vetted partners",
-        "why": "Extends the Gemini line into security. Access is limited to vetted partners, and Google has no plans for mainstream release. The performance claims are Google's own and I found no independent verification.",
-        "src": "Google blog; TechCrunch"
+        "date": "2026-12-18",
+        "headline": "Google launches Gemini Helium, a low-cost model priced at $1.50/M input and $7.50/M output tokens",
+        "why": "24/7 Wall St. reports Google priced it 25% below comparable OpenAI and Anthropic models. An independent index tied it with Claude Opus 5.5 at about 32% of the cost per task, but Anthropic released Opus 5.6 days later and scored higher.",
+        "src": "24/7 Wall St."
+      },
+      {
+        "date": "2026-12-18",
+        "headline": "Pentagon notice: Google Public Sector awarded ~$396M US Army cloud contract, cumulative value $442.7M",
+        "why": "Adds to Google Cloud's government pipeline, with work through Dec 2028. The amount is a contract ceiling, and funding is set per order, so revenue is not guaranteed.",
+        "src": "Pentagon contracts notice, reported by Yahoo Finance/AL.com"
       }
     ],
     "AMZN": [
@@ -149,10 +143,28 @@
     ],
     "AVGO": [
       {
-        "date": "2026-12-16",
-        "headline": "Reuters: SpaceX developing in-house AI chip with Broadcom, TSMC-fabbed, production targeted as early as mid-2028",
-        "why": "A possible new custom-silicon (XPU) customer, though Reuters cites two unnamed sources, says the design may not be ready for fabrication until 2029, and reports no confirmation from Broadcom or SpaceX.",
-        "src": "Reuters"
+        "date": "2026-12-24",
+        "headline": "Broadcom reportedly testing panel-level packaging for next-gen XPUs on a Samsung line, with a possible second line",
+        "why": "The move could reduce Broadcom's reliance on TSMC for packaging. Wedbush sees it as securing capacity and gaining negotiating leverage. It is a report, not a company announcement.",
+        "src": "GuruFocus (summarizing Seoul Economic Daily report and Wedbush view)"
+      },
+      {
+        "date": "2026-12-23",
+        "headline": "Form 4: CEO Hock Tan sold 43,836 shares for about $17.2M; three other executives also sold the same evening",
+        "why": "It is Tan's first sale on OpenInsider since Jan 2026. He still holds 842,638 shares, and the filing gives no reason for the sales.",
+        "src": "SEC Form 4, via 24/7 Wall St."
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Morgan Stanley sees 'positive indications' for OpenAI's Jalapeño chip built with Broadcom; stock edged higher",
+        "why": "The note says proof points are building ahead of a ramp late next year, which supports the custom-XPU growth path. Morgan Stanley's Moore has Broadcom as top semi pick, $505 target (set Nov 30).",
+        "src": "TheStreet (citing Morgan Stanley note via Seeking Alpha)"
+      },
+      {
+        "date": "2026-12-20",
+        "headline": "FT reports Broadcom agreed to backstop most of the financing OpenAI needs for its Jalapeño custom chip, tens of billions of dollars",
+        "why": "If the report is right, Broadcom takes on contingent credit exposure to OpenAI. Neither company confirmed it, and the size and terms were not disclosed.",
+        "src": "Financial Times, as relayed by 24/7 Wall St. and Crypto Briefing"
       }
     ],
     "INTC": [
@@ -185,44 +197,24 @@
     ],
     "ASML": [
       {
-        "date": "2026-12-15",
-        "headline": "House Rules Committee advances NDAA containing MATCH Act, which targets ASML's older lithography machines",
-        "why": "The bill would curb chip-equipment sales to China. ASML and Lam Research shares fell on the news. The House rejected the first rule on Dec 10 and Trump has signaled a possible veto, so passage is uncertain.",
-        "src": "24/7 Wall St."
+        "date": "2026-12-22",
+        "headline": "ASML statement on MATCH Act: says US China chip-tool curbs could worsen chip shortages and weaken servicing of machines in China",
+        "why": "ASML keeps its 30% capacity growth target for 2027 and may raise its 2028 target. Shares fell about 3% in Amsterdam; China is about 20% of 2026 sales, and analysts quoted by Reuters estimate about half of that could be affected.",
+        "src": "ASML investor relations statement (via StockAnalysis, citing Reuters)"
       },
       {
-        "date": "2026-12-15",
-        "headline": "BofA cuts ASML price target to EUR2,039 from EUR2,507, keeps Buy",
-        "why": "BofA cited a lower wafer front-end equipment outlook. The Buy rating is unchanged, but the target cut is large (about 19%) from a major broker.",
-        "src": "Motley Fool"
+        "date": "2026-12-21",
+        "headline": "House passes 331-0 the chip export control package that includes the MATCH Act; it goes to Trump after the Senate vote",
+        "why": "The Senate text requires licenses (normally denied) for immersion DUV sales to China and for servicing installed machines there. The bill awaits Trump's decision.",
+        "src": "CNBC (via StockAnalysis)"
       }
     ],
     "MU": [
       {
-        "date": "2026-12-17",
-        "headline": "Micron reports record fiscal Q1 2027: revenue $63.61B, non-GAAP EPS $39.93; guides fiscal Q2 revenue to $68.0B ±$1.5B",
-        "why": "Revenue and EPS beat the high end of Micron's guidance, and Q2 guidance implies another record quarter; shares reportedly fell after hours on startup costs and a modest capex cut.",
-        "src": "Micron press release via GlobeNewswire; CNBC"
-      },
-      {
-        "date": "2026-12-17",
-        "headline": "Micron board adds $36B to buyback authorization; declares $0.15 dividend payable Jan 13, 2027",
-        "why": "The 10-Q puts remaining authorization at $52.04B as of Dec 17. It also says Micron repurchased 25M shares for $19.12B from Dec 9 to Dec 17.",
-        "src": "Micron Form 10-Q (SEC filing)"
-      },
-      {
-        "date": "2026-12-16",
-        "headline": "Micron and Apple expand partnership: LPDDR5X for Apple modems to be built on 1-alpha process at Micron's Virginia fab",
-        "why": "Micron says this is the first U.S. production of LPDDR5X, which adds a marquee customer to its U.S. manufacturing build-out.",
-        "src": "Micron press release via GlobeNewswire"
-      }
-    ],
-    "MRVL": [
-      {
-        "date": "2026-12-14",
-        "headline": "BofA upgrades Marvell to Buy and raises its price target to $200 from $180",
-        "why": "BofA's Vivek Arya calls MRVL a differentiated way to invest in AI infrastructure. BofA had called the Lumentum deal's roughly $11B of synergies aggressive on Dec 2 and cut the stock to Neutral in November.",
-        "src": "TradingView News (GuruFocus); Motley Fool; TipRanks"
+        "date": "2026-12-18",
+        "headline": "BofA raises Micron price target to $1,100 from $950, keeps Buy, names MU a top pick for 2027",
+        "why": "BofA cites AI-driven HBM growth and higher multiples, raising sales estimates 2% and pro-forma EPS 5%. It also stress-tests a 2028 bear case of HBM prices -25% and non-HBM prices -50%.",
+        "src": "NAI 500 (reporting BofA Global Research note)"
       }
     ],
     "9988": [
