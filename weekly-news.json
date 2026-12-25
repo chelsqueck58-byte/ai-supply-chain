@@ -9,26 +9,26 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-25T02:31:32+08:00",
+  "generated": "2026-12-26T02:31:26+08:00",
   "refreshed": {
     "META": "2026-12-25",
     "INTC": "2026-12-20",
     "TSM": "2026-12-20",
     "ASML": "2026-12-25",
     "MU": "2026-12-25",
-    "0700": "2026-12-15",
-    "3690": "2026-12-15",
+    "0700": "2026-12-26",
+    "3690": "2026-12-26",
     "NVDA": "2026-12-25",
-    "AMZN": "2026-12-20",
-    "AAPL": "2026-12-19",
-    "AMD": "2026-12-20",
+    "AMZN": "2026-12-26",
+    "AAPL": "2026-12-26",
+    "AMD": "2026-12-26",
     "MSFT": "2026-12-25",
     "GOOGL": "2026-12-25",
     "AVGO": "2026-12-25",
     "MRVL": "2026-12-25",
-    "9988": "2026-12-15",
-    "9618": "2026-12-17",
-    "6181": "2026-12-17"
+    "9988": "2026-12-26",
+    "9618": "2026-12-26",
+    "6181": "2026-12-26"
   },
   "tickers": {
     "META": [
@@ -55,22 +55,16 @@
     ],
     "AAPL": [
       {
-        "date": "2026-12-16",
-        "headline": "Apple commits $8.5B to buy modem memory from Micron's Virginia fab, with production from 2028",
-        "why": "Expands Apple's US manufacturing commitments and supply for its in-house 5G modems. Memory for consumer products is still constrained.",
-        "src": "Apple Newsroom / 9to5Mac"
+        "date": "2026-12-22",
+        "headline": "South Korean regulators order Apple to publicly acknowledge App Store violations in Korea",
+        "why": "Further regulatory pressure on App Store practices, which feed Services, Apple's highest-margin segment.",
+        "src": "9to5Mac"
       },
       {
-        "date": "2026-12-14",
-        "headline": "US Supreme Court declines Apple's appeal of the Apple Watch import ban in the Masimo ITC case",
-        "why": "The ban on the original blood-oxygen design stays in place. Apple says current US blood-oxygen availability is unaffected, and the $634M Masimo verdict is still on appeal.",
-        "src": "Reuters (via The Daily Record)"
-      },
-      {
-        "date": "2026-12-14",
-        "headline": "Citi raises Apple target to $400 from $365, Buy, citing 2027 outperformance",
-        "why": "Moves the multiple to 35x FY28 EPS. Citi's iPhone unit forecasts are unchanged and its supply checks show shorter iPhone 18 Pro delivery times.",
-        "src": "Stocktwits / Investing.com"
+        "date": "2026-12-22",
+        "headline": "Apple asks federal court to pause discovery in OpenAI's trade-secret countersuit",
+        "why": "Escalation of the legal fight with OpenAI. Litigation cost and disclosure risk sit alongside Apple's Siri AI push.",
+        "src": "MacDailyNews"
       }
     ],
     "MSFT": [
@@ -109,36 +103,18 @@
     ],
     "AMZN": [
       {
-        "date": "2026-12-16",
-        "headline": "STMicroelectronics signs second multibillion-dollar laser chip supply deal with AWS, issuing AWS warrants for up to 13.6M shares",
-        "why": "Secures indium phosphide laser supply for AWS AI data-centre optical interconnects. The warrants vest in tranches tied to AWS purchases, adding to the February 2026 warrants.",
-        "src": "STMicroelectronics press release / Nasdaq"
+        "date": "2026-12-21",
+        "headline": "Amazon signs 20-year deal for all 1,872 MW of Vistra's Beaver Valley nuclear output, and will fund a 12-unit X-energy SMR study",
+        "why": "Locks in long-dated carbon-free power for AI data centers from Jan 1, 2027, ramping to full volume by Jan 1, 2029. The 960 MW SMR build is only a feasibility effort, and pricing was not disclosed.",
+        "src": "Vistra Corp. Form 8-K (Dec 21, 2026)"
       }
     ],
     "AMD": [
       {
-        "date": "2026-12-18",
-        "headline": "AMD announces Lux, the first dedicated AI supercomputer supporting the US DOE Genesis Mission",
-        "why": "A US government AI infrastructure win that adds to AMD's data center AI credentials.",
-        "src": "AMD Newsroom"
-      },
-      {
-        "date": "2026-12-17",
-        "headline": "Reports say US may allow more chip sales to China; AMD shares rose 11.6% on Dec 17",
-        "why": "A China opening for AMD data center GPUs is far from settled given congressional scrutiny, so the export-policy outcome is a swing factor for AMD's addressable market.",
-        "src": "Motley Fool"
-      },
-      {
-        "date": "2026-12-15",
-        "headline": "Lisa Su planned sale of about 40,000 AMD shares disclosed, reported as a 10b5-1 plan",
-        "why": "Insider selling by the CEO draws attention, but the pre-arranged 10b5-1 structure limits what it signals about her view of the stock.",
-        "src": "24/7 Wall St."
-      },
-      {
-        "date": "2026-12-14",
-        "headline": "BofA cuts AMD price target to $550 from $700, keeps Buy rating",
-        "why": "A large target cut from a major bank during a drawdown that had AMD about 36% below its record high.",
-        "src": "price-target.com"
+        "date": "2026-12-23",
+        "headline": "Mizuho raises AMD price target to $620 from $610, keeps Outperform",
+        "why": "Incremental target raise from a Buy-rated analyst; the MarketBeat report puts consensus at Moderate Buy with an average target of about $636.",
+        "src": "MarketBeat"
       }
     ],
     "AVGO": [
@@ -217,46 +193,36 @@
         "src": "NAI 500 (reporting BofA Global Research note)"
       }
     ],
-    "9988": [
-      {
-        "date": "2026-12-09",
-        "headline": "Alibaba reported to fold Qwen Office, DingTalk, Qoder and Lingyang into new Enterprise AI division under Alibaba Token Hub",
-        "why": "Reorganization of the enterprise software and AI units. Caixin's report (also carried by Yahoo Finance, citing unidentified sources) is not an official announcement.",
-        "src": "Caixin Global"
-      },
-      {
-        "date": "2026-12-08",
-        "headline": "Alibaba launches HappyWan AI video model, generating 45-second clips in one pass",
-        "why": "A product launch in AI video generation. SCMP says it is a 50% improvement on Wan 3.0, which is a vendor-framed benchmark, and reports no revenue effect.",
-        "src": "South China Morning Post"
-      }
-    ],
     "0700": [
       {
-        "date": "2026-12-14",
-        "headline": "Industrial Securities keeps Buy on Tencent with HK$600 target",
-        "why": "Cites steady game gross billings and faster commercialization of WeChat Channels advertising. Smaller broker and secondary-source report, so lower weight.",
-        "src": "BigGo Finance"
-      },
+        "date": "2026-12-22",
+        "headline": "Reuters: Tencent, ByteDance, Alibaba reportedly committed to 2M+ Intel Crescent Island AI chips; no firm orders",
+        "why": "Reuters, citing three unnamed sources, reports nonbinding commitments worth over $20B. Tencent did not comment. The report says Nvidia has suspended shipments of several China-compliant AI chips. Reuters says the effect of the chip-export bill Congress passed on Dec 21 on Crescent Island shipments is unclear. Intel targets mass production in Q2 2027.",
+        "src": "Reuters (read via ad-hoc-news.de and SCMP; Reuters article not read directly)"
+      }
+    ],
+    "3690": [
       {
-        "date": "2026-12-11",
-        "headline": "Morgan Stanley adjusts Tencent target price to HK$450",
-        "why": "A large broker's target moved. Sources conflict, since TipRanks shows Morgan Stanley at Buy with a HK$650 target, so check the original note. Direction of the change is not stated in the snippet.",
-        "src": "Ad Hoc News (citing MT Newswires)"
-      },
-      {
-        "date": "2026-12-09",
-        "headline": "Tencent to invest €448M in Ubisoft's Vantage Studios, which holds Assassin's Creed, Far Cry and Rainbow Six",
-        "why": "Adds a stake in a major Western game IP unit. Bloomberg's headline links the money to Ubisoft debt repayment, and Ubisoft shares jumped on the news.",
-        "src": "Bloomberg"
+        "date": "2026-12-21",
+        "headline": "Meituan launches upgraded standalone 'Xiaomei' AI assistant app with 'AI wallet', free to all users",
+        "why": "Meituan's personal-agent push: one app handles ordering, booking and payment across delivery, groceries, in-store dining, taxis and travel. The AI wallet has a 500 RMB balance cap per the Huxiu coverage. The sources give no usage or monetisation figures, and the app was in invite-only testing from Sept 2025.",
+        "src": "Sina Finance (finance.sina.com.cn, 2026-12-21); iFeng Tech"
       }
     ],
     "9618": [
       {
-        "date": "2026-12-15",
-        "headline": "JD.com launches delisting acquisition offer for Ceconomy at EUR 4.60 per share in cash",
-        "why": "Follows JD's takeover offer for the MediaMarkt/Saturn owner (59.8% secured earlier). Per the release, the acceptance period starts Dec 15 and the offer has no conditions or minimum acceptance.",
-        "src": "GlobeNewswire (JD.com press release)"
+        "date": "2026-12-23",
+        "headline": "JD.com to inject capital into struggling robot vacuum maker Dreame; amount undisclosed",
+        "why": "JD's statement says Dreame is in difficulty and ties it to suppliers, jobs and local state-backed investors. No size was given, and an unverified single-source report puts it near CNY2bn, so the capital at risk and Dreame's balance-sheet exposure are unclear.",
+        "src": "Reuters (via The Star / TradingView)"
+      }
+    ],
+    "6181": [
+      {
+        "date": "2026-12-23",
+        "headline": "UBS keeps Buy on Laopu Gold but cuts target price from HK$600 to HK$350",
+        "why": "UBS cut 2026-28 EPS forecasts by 21%/49%/48% on weaker same-store sales and gross margin assumptions, and expects same-store sales to keep falling in Q1 2027 against a high base; it sees Q2 2027 as a possible turning point.",
+        "src": "Ming Pao (24 Dec 2026), citing the UBS report"
       }
     ]
   }
