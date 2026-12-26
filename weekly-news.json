@@ -9,22 +9,22 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-26T02:31:26+08:00",
+  "generated": "2026-12-27T02:31:01+08:00",
   "refreshed": {
-    "META": "2026-12-25",
-    "INTC": "2026-12-20",
-    "TSM": "2026-12-20",
-    "ASML": "2026-12-25",
+    "META": "2026-12-27",
+    "INTC": "2026-12-27",
+    "TSM": "2026-12-27",
+    "ASML": "2026-12-27",
     "MU": "2026-12-25",
     "0700": "2026-12-26",
     "3690": "2026-12-26",
-    "NVDA": "2026-12-25",
+    "NVDA": "2026-12-27",
     "AMZN": "2026-12-26",
     "AAPL": "2026-12-26",
     "AMD": "2026-12-26",
-    "MSFT": "2026-12-25",
-    "GOOGL": "2026-12-25",
-    "AVGO": "2026-12-25",
+    "MSFT": "2026-12-27",
+    "GOOGL": "2026-12-27",
+    "AVGO": "2026-12-27",
     "MRVL": "2026-12-25",
     "9988": "2026-12-26",
     "9618": "2026-12-26",
@@ -33,24 +33,36 @@
   "tickers": {
     "META": [
       {
+        "date": "2026-12-24",
+        "headline": "Amsterdam court bars Meta from selling its smart glasses in the Netherlands and restricts processing of wearers' recordings",
+        "why": "Interim ruling is immediate and Netherlands-only. Meta says it will appeal. A second order bars Meta Ireland from processing recordings of Dutch residents, including for AI training, without a GDPR legal basis. Reported penalties are EUR 100k/day (reports differ on the cap) from 2027-01-18.",
+        "src": "AP / CNN (as carried by NY1, KESQ); StockAnalysis"
+      },
+      {
         "date": "2026-12-22",
-        "headline": "India's competition watchdog to examine complaint that WhatsApp blocks rival AI agents",
-        "why": "Reuters, citing documents, reports the CCI will examine abuse-of-dominance claims over Meta's WhatsApp AI-agent restrictions. The complainant, Together We Fight Society, filed Dec 19 and wants an interim order lifting the restrictions. Reuters notes UK scrutiny of the same policy.",
-        "src": "Reuters (via The Star, Dawn, Khaleej Times)"
+        "headline": "India's CCI to examine complaint that Meta blocks rival AI agents on WhatsApp while promoting its own Muse assistant",
+        "why": "Adds India, where WhatsApp has 500M+ users, to the UK, EU and Brazil scrutiny of Meta's WhatsApp Business API limits on third-party AI chatbots. Review is at the examination stage, and a nonprofit has asked for interim relief.",
+        "src": "Khaleej Times / Dawn (wire report, 2026-12-22); Business Today"
       }
     ],
     "NVDA": [
       {
         "date": "2026-12-23",
-        "headline": "NYT reports SpaceX on track to buy about $250B of Nvidia chips in 2027; unconfirmed, sources unnamed",
-        "why": "If accurate, it would make SpaceX Nvidia's largest customer at over a third of projected 2027 sales. SpaceX, Musk and Tesla did not respond to NYT's requests for comment.",
-        "src": "The New York Times (via Seeking Alpha)"
+        "headline": "NYT: SpaceX plans about $250B of Nvidia chip purchases in 2027, with Nvidia reportedly giving it discounts and priority access",
+        "why": "Roughly a third of consensus 2027 revenue would sit with one customer; neither company has confirmed the figure and funding is unclear, so it is a customer-concentration risk.",
+        "src": "The New York Times (via 247WallSt, Let's Data Science)"
       },
       {
-        "date": "2026-12-22",
-        "headline": "S&P Global cuts Nvidia's long-term credit rating one notch to AA- from AA, outlook negative",
-        "why": "S&P cited governance and internal-control concerns and questions over export-law compliance; Moody's reaffirmed Aa1, and S&P's negative outlook leaves room for another cut.",
-        "src": "The National (citing S&P Global)"
+        "date": "2026-12-23",
+        "headline": "Huang says Nvidia will keep ownership of some Vera Rubin systems and rent them out under a revenue share; terms still reported as tentative",
+        "why": "Moves Nvidia from outright GPU sales toward recurring revenue, with Nvidia taking the risks of rental-rate declines and hardware obsolescence; Bloomberg reports the split as roughly the first $5 per GPU-hour to Nvidia.",
+        "src": "Bloomberg / TrendForce"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Congress clears chip export bill: House 331-0 after Senate UC; it would bar licences for Nvidia's top chips to China",
+        "why": "Bill covers Blackwell-class chips and the cloud-rental loophole and awaits Trump's signature; it raises the odds of China-restricted sales and of a tougher compliance regime for Nvidia.",
+        "src": "Axios"
       }
     ],
     "AAPL": [
@@ -65,40 +77,6 @@
         "headline": "Apple asks federal court to pause discovery in OpenAI's trade-secret countersuit",
         "why": "Escalation of the legal fight with OpenAI. Litigation cost and disclosure risk sit alongside Apple's Siri AI push.",
         "src": "MacDailyNews"
-      }
-    ],
-    "MSFT": [
-      {
-        "date": "2026-12-18",
-        "headline": "Citi cuts MSFT price target to $650 from $680, keeps Buy rating",
-        "why": "Per Citi's note, the cut reflects near-term Microsoft 365 growth risk, while Citi stays positive on longer-term cloud and cybersecurity.",
-        "src": "TIKR / Defense World (Citi note)"
-      },
-      {
-        "date": "2026-12-18",
-        "headline": "Microsoft pulls forward its quantum-safe migration deadline for Windows, Office and other products to end-2027 from 2029",
-        "why": "The accelerated timeline implies a faster engineering and security workload across core products. The source is a Microsoft Security Blog post, reported via GuruFocus.",
-        "src": "Microsoft Security Blog (via GuruFocus)"
-      }
-    ],
-    "GOOGL": [
-      {
-        "date": "2026-12-22",
-        "headline": "Italy's AGCM opens consumer-protection probe into Google over Gemini AI subscription usage limits",
-        "why": "The regulator says usage limits were not clearly disclosed and that a new compute-based limit system was introduced without notice or a right to withdraw. It is the first use of Italy's digital-service-change rule, so it could set precedent for AI plan changes.",
-        "src": "Key4biz"
-      },
-      {
-        "date": "2026-12-18",
-        "headline": "Google launches Gemini Helium, a low-cost model priced at $1.50/M input and $7.50/M output tokens",
-        "why": "24/7 Wall St. reports Google priced it 25% below comparable OpenAI and Anthropic models. An independent index tied it with Claude Opus 5.5 at about 32% of the cost per task, but Anthropic released Opus 5.6 days later and scored higher.",
-        "src": "24/7 Wall St."
-      },
-      {
-        "date": "2026-12-18",
-        "headline": "Pentagon notice: Google Public Sector awarded ~$396M US Army cloud contract, cumulative value $442.7M",
-        "why": "Adds to Google Cloud's government pipeline, with work through Dec 2028. The amount is a contract ceiling, and funding is set per order, so revenue is not guaranteed.",
-        "src": "Pentagon contracts notice, reported by Yahoo Finance/AL.com"
       }
     ],
     "AMZN": [
@@ -119,70 +97,38 @@
     ],
     "AVGO": [
       {
-        "date": "2026-12-24",
-        "headline": "Broadcom reportedly testing panel-level packaging for next-gen XPUs on a Samsung line, with a possible second line",
-        "why": "The move could reduce Broadcom's reliance on TSMC for packaging. Wedbush sees it as securing capacity and gaining negotiating leverage. It is a report, not a company announcement.",
-        "src": "GuruFocus (summarizing Seoul Economic Daily report and Wedbush view)"
-      },
-      {
         "date": "2026-12-23",
-        "headline": "Form 4: CEO Hock Tan sold 43,836 shares for about $17.2M; three other executives also sold the same evening",
-        "why": "It is Tan's first sale on OpenInsider since Jan 2026. He still holds 842,638 shares, and the filing gives no reason for the sales.",
-        "src": "SEC Form 4, via 24/7 Wall St."
-      },
-      {
-        "date": "2026-12-21",
-        "headline": "Morgan Stanley sees 'positive indications' for OpenAI's Jalapeño chip built with Broadcom; stock edged higher",
-        "why": "The note says proof points are building ahead of a ramp late next year, which supports the custom-XPU growth path. Morgan Stanley's Moore has Broadcom as top semi pick, $505 target (set Nov 30).",
-        "src": "TheStreet (citing Morgan Stanley note via Seeking Alpha)"
-      },
-      {
-        "date": "2026-12-20",
-        "headline": "FT reports Broadcom agreed to backstop most of the financing OpenAI needs for its Jalapeño custom chip, tens of billions of dollars",
-        "why": "If the report is right, Broadcom takes on contingent credit exposure to OpenAI. Neither company confirmed it, and the size and terms were not disclosed.",
-        "src": "Financial Times, as relayed by 24/7 Wall St. and Crypto Briefing"
-      }
-    ],
-    "INTC": [
-      {
-        "date": "2026-12-16",
-        "headline": "Cantor Fitzgerald cuts Intel price target to $60 and keeps Neutral; stock closed near $54",
-        "why": "Another sell-side target cut in the same week. Sources disagree on the prior target ($90 versus $150), so only the new $60 figure is reliable.",
-        "src": "24/7 Wall St.; TIKR"
-      },
-      {
-        "date": "2026-12-15",
-        "headline": "Nikkei reports Intel is co-developing custom bonding tools with Toray Engineering to scale EMIB packaging",
-        "why": "The report says substrate and bonding capacity is a bottleneck for Intel's EMIB packaging ramp. It rests on unnamed sources and gives no tool count or cost.",
-        "src": "Nikkei Asia (via TrendForce)"
-      },
-      {
-        "date": "2026-12-14",
-        "headline": "BofA's Vivek Arya cuts Intel price target to $60 from $80; shares fell about 5% that day",
-        "why": "Large-bank target cut on the day it was issued. MarketBeat reported the stock down 5.1% after a downgrade headline, but the rating detail is not confirmed.",
-        "src": "MarketBeat; TIKR"
+        "headline": "Broadcom CEO Hock Tan reports sales of 43,836 AVGO shares (~$17.2M) via Form 4",
+        "why": "The Form 4 shows two open-market sales (Dec 21 and Dec 23) at about $392.66 on average, of shares from a 2024 award. It is the first sale OpenInsider lists for him since Jan 6, 2026.",
+        "src": "SEC Form 4 (as reported by 24/7 Wall St)"
       }
     ],
     "TSM": [
       {
-        "date": "2026-12-15",
-        "headline": "TSMC picks Brazos County, Texas for a $22.6B 2nm fab campus; Gov. Abbott announces state grants",
-        "why": "Adds a second US site on top of Arizona, using 2nm. The announcement gave no schedule or fab count. State support includes a $230M TSIF grant and a $31.5M TEF grant. Brazos County commissioners will consider an economic development agreement in January.",
-        "src": "Community Impact; TSMC press release"
+        "date": "2026-12-21",
+        "headline": "US House passes 331-0 chip export-control bill (AI Overwatch, Chip Security, MATCH Acts); it now goes to Trump",
+        "why": "The bill covers AI chip tracking and chipmaking-equipment curbs. TrendForce cites Commercial Times saying Chinese orders may be disrupted but US cloud demand could keep TSMC's utilization up. Trump has not said whether he'll sign it.",
+        "src": "TrendForce News (citing Reuters)"
       }
     ],
     "ASML": [
       {
+        "date": "2026-12-24",
+        "headline": "Trump tells NBC he will sign the export controls bill: 'I'm not going to do a veto'",
+        "why": "The bill had passed Congress unanimously, so ASML now faces the China curbs becoming law. Trump called it a bill that 'can cause lots of problems' but said he will sign it as soon as it is sent to him.",
+        "src": "NBC News"
+      },
+      {
         "date": "2026-12-22",
-        "headline": "ASML statement on MATCH Act: says US China chip-tool curbs could worsen chip shortages and weaken servicing of machines in China",
-        "why": "ASML keeps its 30% capacity growth target for 2027 and may raise its 2028 target. Shares fell about 3% in Amsterdam; China is about 20% of 2026 sales, and analysts quoted by Reuters estimate about half of that could be affected.",
-        "src": "ASML investor relations statement (via StockAnalysis, citing Reuters)"
+        "headline": "ASML says US MATCH Act could worsen chip shortages and weaken its ability to service machines in China",
+        "why": "The bill would require licenses for DUV sales and servicing in China, which ASML expects to be about 20% of 2026 sales. ASML keeps its 30% capacity growth target for 2027 and may raise its 2028 target.",
+        "src": "ASML press release (ASML Statement on MATCH Act), reported by StockAnalysis/Reuters"
       },
       {
         "date": "2026-12-21",
-        "headline": "House passes 331-0 the chip export control package that includes the MATCH Act; it goes to Trump after the Senate vote",
-        "why": "The Senate text requires licenses (normally denied) for immersion DUV sales to China and for servicing installed machines there. The bill awaits Trump's decision.",
-        "src": "CNBC (via StockAnalysis)"
+        "headline": "House passes chip export-control package 331-0, a day after the Senate; bill goes to Trump",
+        "why": "The package includes the MATCH Act. It would require licenses for immersion DUV sales to China and for servicing installed machines there. The US would have 150 days to certify whether allies like the Netherlands have matching controls.",
+        "src": "CNBC; ABC News (as cited by StockAnalysis)"
       }
     ],
     "MU": [
