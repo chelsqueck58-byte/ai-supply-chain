@@ -9,24 +9,24 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-27T02:31:01+08:00",
+  "generated": "2026-12-28T02:32:15+08:00",
   "refreshed": {
     "META": "2026-12-27",
     "INTC": "2026-12-27",
     "TSM": "2026-12-27",
     "ASML": "2026-12-27",
-    "MU": "2026-12-25",
-    "0700": "2026-12-26",
-    "3690": "2026-12-26",
+    "MU": "2026-12-28",
+    "0700": "2026-12-28",
+    "3690": "2026-12-28",
     "NVDA": "2026-12-27",
-    "AMZN": "2026-12-26",
-    "AAPL": "2026-12-26",
-    "AMD": "2026-12-26",
+    "AMZN": "2026-12-28",
+    "AAPL": "2026-12-28",
+    "AMD": "2026-12-28",
     "MSFT": "2026-12-27",
     "GOOGL": "2026-12-27",
     "AVGO": "2026-12-27",
-    "MRVL": "2026-12-25",
-    "9988": "2026-12-26",
+    "MRVL": "2026-12-28",
+    "9988": "2026-12-28",
     "9618": "2026-12-26",
     "6181": "2026-12-26"
   },
@@ -67,32 +67,50 @@
     ],
     "AAPL": [
       {
-        "date": "2026-12-22",
-        "headline": "South Korean regulators order Apple to publicly acknowledge App Store violations in Korea",
-        "why": "Further regulatory pressure on App Store practices, which feed Services, Apple's highest-margin segment.",
-        "src": "9to5Mac"
+        "date": "2026-12-23",
+        "headline": "Apple's $250M Siri AI settlement now expected to get final court approval in February 2027",
+        "why": "Claim deadline passed Dec 21 and preliminary approval was granted July 17. The headline says final approval moves to February 2027. The amount is immaterial against Apple's cash flow.",
+        "src": "MacDailyNews"
       },
       {
         "date": "2026-12-22",
-        "headline": "Apple asks federal court to pause discovery in OpenAI's trade-secret countersuit",
-        "why": "Escalation of the legal fight with OpenAI. Litigation cost and disclosure risk sit alongside Apple's Siri AI push.",
-        "src": "MacDailyNews"
+        "headline": "Apple posts government-mandated notice on its South Korean App Store site saying its practices broke local telecom law",
+        "why": "Enforcement follow-through on the Korean regulator's October fine (reported at about $15.5M) over blocking alternative developer payment systems. The sum is small, but it adds to App Store payment-rule pressure.",
+        "src": "AppleInsider"
       }
     ],
     "AMZN": [
       {
         "date": "2026-12-21",
-        "headline": "Amazon signs 20-year deal for all 1,872 MW of Vistra's Beaver Valley nuclear output, and will fund a 12-unit X-energy SMR study",
-        "why": "Locks in long-dated carbon-free power for AI data centers from Jan 1, 2027, ramping to full volume by Jan 1, 2029. The 960 MW SMR build is only a feasibility effort, and pricing was not disclosed.",
-        "src": "Vistra Corp. Form 8-K (Dec 21, 2026)"
+        "headline": "Amazon signs 20-year PPA for Vistra's Beaver Valley nuclear plant (~1,872 MW) and backs a 960 MW SMR study",
+        "why": "Locks in long-dated carbon-free power for AWS data centers. Supply starts 1 Jan 2027 and reaches full volume by Jan 2029. Pricing is undisclosed, and the new-build SMR piece is a funded feasibility study, not committed supply.",
+        "src": "Vistra SEC filing / Vistra release (via Power Magazine, NEI Magazine)"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Amazon lets outside AI agent Instinct recommend its products, its first such deal, with checkout kept on Amazon",
+        "why": "Reverses its earlier blocking of outside AI shopping agents. Amazon keeps checkout and says it wants a fair fee for product-data access.",
+        "src": "TechCrunch"
       }
     ],
     "AMD": [
       {
-        "date": "2026-12-23",
-        "headline": "Mizuho raises AMD price target to $620 from $610, keeps Outperform",
-        "why": "Incremental target raise from a Buy-rated analyst; the MarketBeat report puts consensus at Moderate Buy with an average target of about $636.",
-        "src": "MarketBeat"
+        "date": "2026-12-25",
+        "headline": "Kaplan Fox announces securities-law investigation into AMD, citing the Nov 19 Hunterbrook report on China-linked server sales",
+        "why": "This is a plaintiffs-firm solicitation, not a filed suit or a regulator action. The press release recounts Hunterbrook's allegation that firms tied to Entity List-blacklisted IEIT sell AMD-based servers. It says AMD fell 7.7% on Nov 19. The allegations are unproven.",
+        "src": "ACCESS Newswire (Kaplan Fox & Kilsheimer press release)"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "House passes 331-0 the chip export control package (AI OVERWATCH, MATCH and Chip Security Acts), sending it to the President",
+        "why": "The bill gives Congress more say over chip sales to China and requires safeguards against diversion on advanced chips sold abroad. GuruFocus said it could complicate shipments to third countries, which it labeled its own inference. AMD said earlier that China data center GPU revenue was immaterial.",
+        "src": "Yahoo Finance (via Gotrade, GuruFocus)"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "AMD says EPYC 9006 SP8 server CPUs are in production, with partner platforms shipping in 1H 2027",
+        "why": "The lead 128-core SKU is production-ready, which AMD says keeps the EPYC 9006 rollout on schedule. AMD claims about 1.5x performance per server dollar against Intel's Xeon 6980P, using its own benchmarks.",
+        "src": "AMD (company blog)"
       }
     ],
     "AVGO": [
@@ -133,26 +151,64 @@
     ],
     "MU": [
       {
-        "date": "2026-12-18",
-        "headline": "BofA raises Micron price target to $1,100 from $950, keeps Buy, names MU a top pick for 2027",
-        "why": "BofA cites AI-driven HBM growth and higher multiples, raising sales estimates 2% and pro-forma EPS 5%. It also stress-tests a 2028 bear case of HBM prices -25% and non-HBM prices -50%.",
-        "src": "NAI 500 (reporting BofA Global Research note)"
+        "date": "2026-12-22",
+        "headline": "Congress passes AI chip export-control bill (House vote 331-0); MU shares fell about 3-4% the same day",
+        "why": "Micron said on its Dec 17 call that export controls and weak China demand could shrink its addressable market by single-digit percentages in 2027-28; China/HK was $14.6B of FY26 revenue. The bill was reported as awaiting Trump's signature.",
+        "src": "Yahoo Finance; Benzinga"
+      },
+      {
+        "date": "2026-12-22",
+        "headline": "Argus cuts Micron price target by $300 to $1,200 from $1,500",
+        "why": "A post-earnings target cut after the Dec 17 FQ1 report. Other post-earnings moves were mixed: BofA raised to $1,100 and Morgan Stanley cut to $1,000.",
+        "src": "Invezz"
+      }
+    ],
+    "MRVL": [
+      {
+        "date": "2026-12-23",
+        "headline": "Rosenblatt flags China as the key risk to the Lumentum deal, expects a long review then approval, 55-60% odds of closing",
+        "why": "Puts a number on regulatory risk for the pending $115B all-stock deal and says Beijing could retaliate against the US export bill by slowing indium phosphide substrate approvals.",
+        "src": "Stocktwits (Rosenblatt note, Dec 23)"
+      },
+      {
+        "date": "2026-12-22",
+        "headline": "Congress passes chip export-control bill (House vote 331-0); MRVL falls roughly 8-10% intraday",
+        "why": "The bill tightens limits on Chinese use of US AI chips and awaits the president's signature; the outlets cited report MRVL down about 7.6% to 9.6%, with commentary tying the drop to data center networking demand concerns.",
+        "src": "247WallSt / TIKR"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "FTC issues second request to Marvell and Lumentum over the proposed all-stock Lumentum acquisition",
+        "why": "Extends US antitrust review of the ~$115B deal, which also needs Chinese antitrust sign-off, with closing expected in 1H 2028 and a $3.2B break fee if regulators block it.",
+        "src": "Marvell merger filing, as reported by Stocktwits"
       }
     ],
     "0700": [
       {
-        "date": "2026-12-22",
-        "headline": "Reuters: Tencent, ByteDance, Alibaba reportedly committed to 2M+ Intel Crescent Island AI chips; no firm orders",
-        "why": "Reuters, citing three unnamed sources, reports nonbinding commitments worth over $20B. Tencent did not comment. The report says Nvidia has suspended shipments of several China-compliant AI chips. Reuters says the effect of the chip-export bill Congress passed on Dec 21 on Crescent Island shipments is unclear. Intel targets mass production in Q2 2027.",
-        "src": "Reuters (read via ad-hoc-news.de and SCMP; Reuters article not read directly)"
+        "date": "2026-12-25",
+        "headline": "Tencent restructures Hunyuan AI team; YouTu Lab folded into cloud unit; Tencent denies reports of 40% cuts",
+        "why": "Reported aim is to tie AI research more closely to commercial products. SCMP's source said far fewer than 40% of Hunyuan staff were affected, and Tencent declined to comment.",
+        "src": "EqualOcean / SCMP"
+      },
+      {
+        "date": "2026-12-24",
+        "headline": "Tencent releases open weights for Hy4.1 flash, a 220B-parameter MoE text-and-image model, plus an INT4 checkpoint",
+        "why": "Reports describe about 12B active parameters and a 1M-token context, released under the Tencent Hy License. The 74.9% OSWorld 2.1 score is vendor-reported and not independently verified.",
+        "src": "Pandaily / Forklog"
+      },
+      {
+        "date": "2026-12-24",
+        "headline": "Tencent shuts down QClaw, its OpenClaw-based consumer AI agent, nine months after beta; users moved to WorkBuddy",
+        "why": "Product consolidation into the cloud product department, where WorkBuddy targets enterprise automation. Signals a narrower AI agent line-up.",
+        "src": "TechNode"
       }
     ],
     "3690": [
       {
         "date": "2026-12-21",
-        "headline": "Meituan launches upgraded standalone 'Xiaomei' AI assistant app with 'AI wallet', free to all users",
-        "why": "Meituan's personal-agent push: one app handles ordering, booking and payment across delivery, groceries, in-store dining, taxis and travel. The AI wallet has a 500 RMB balance cap per the Huxiu coverage. The sources give no usage or monetisation figures, and the app was in invite-only testing from Sept 2025.",
-        "src": "Sina Finance (finance.sina.com.cn, 2026-12-21); iFeng Tech"
+        "headline": "Meituan launches standalone 'Xiaomei' AI personal-agent app with an AI wallet for placing orders",
+        "why": "Reported to link 20+ local-services lines, with a separate top-up wallet capped at RMB500; this is a push into AI-driven transaction entry, and no usage or monetisation figures were reported.",
+        "src": "Sina Finance / iFeng Tech / BlockBeats (media reports; no Meituan primary release found)"
       }
     ],
     "9618": [
