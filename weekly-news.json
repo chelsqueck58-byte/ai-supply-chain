@@ -9,60 +9,66 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-28T02:32:15+08:00",
+  "generated": "2026-12-29T02:31:20+08:00",
   "refreshed": {
-    "META": "2026-12-27",
-    "INTC": "2026-12-27",
+    "META": "2026-12-29",
+    "INTC": "2026-12-29",
     "TSM": "2026-12-27",
     "ASML": "2026-12-27",
     "MU": "2026-12-28",
     "0700": "2026-12-28",
     "3690": "2026-12-28",
-    "NVDA": "2026-12-27",
+    "NVDA": "2026-12-29",
     "AMZN": "2026-12-28",
     "AAPL": "2026-12-28",
     "AMD": "2026-12-28",
-    "MSFT": "2026-12-27",
-    "GOOGL": "2026-12-27",
-    "AVGO": "2026-12-27",
+    "MSFT": "2026-12-29",
+    "GOOGL": "2026-12-29",
+    "AVGO": "2026-12-29",
     "MRVL": "2026-12-28",
     "9988": "2026-12-28",
-    "9618": "2026-12-26",
-    "6181": "2026-12-26"
+    "9618": "2026-12-29",
+    "6181": "2026-12-29"
   },
   "tickers": {
     "META": [
       {
         "date": "2026-12-24",
-        "headline": "Amsterdam court bars Meta from selling its smart glasses in the Netherlands and restricts processing of wearers' recordings",
-        "why": "Interim ruling is immediate and Netherlands-only. Meta says it will appeal. A second order bars Meta Ireland from processing recordings of Dutch residents, including for AI training, without a GDPR legal basis. Reported penalties are EUR 100k/day (reports differ on the cap) from 2027-01-18.",
-        "src": "AP / CNN (as carried by NY1, KESQ); StockAnalysis"
+        "headline": "Amsterdam court orders Meta to halt sales of its camera smart glasses in the Netherlands in an interim ruling",
+        "why": "The order also bars Meta Platforms Ireland from processing recordings traceable to Dutch residents, including for AI training, without a valid GDPR basis. Reports differ on the penalty size, and Meta says it will appeal.",
+        "src": "AP (via CP24/ABC7)"
       },
       {
         "date": "2026-12-22",
-        "headline": "India's CCI to examine complaint that Meta blocks rival AI agents on WhatsApp while promoting its own Muse assistant",
-        "why": "Adds India, where WhatsApp has 500M+ users, to the UK, EU and Brazil scrutiny of Meta's WhatsApp Business API limits on third-party AI chatbots. Review is at the examination stage, and a nonprofit has asked for interim relief.",
-        "src": "Khaleej Times / Dawn (wire report, 2026-12-22); Business Today"
+        "headline": "KeyBanc trims META price target to $880 from $905, keeps Overweight, citing higher expected Muse AI agent costs",
+        "why": "Per secondary reports, the cut followed Muse per-user cost estimates rising about sevenfold and came with lower 2027 and 2028 EPS estimates. This is the one sizeable analyst move found in the window.",
+        "src": "Benzinga / TheFly (via TIKR)"
       }
     ],
     "NVDA": [
       {
-        "date": "2026-12-23",
-        "headline": "NYT: SpaceX plans about $250B of Nvidia chip purchases in 2027, with Nvidia reportedly giving it discounts and priority access",
-        "why": "Roughly a third of consensus 2027 revenue would sit with one customer; neither company has confirmed the figure and funding is unclear, so it is a customer-concentration risk.",
-        "src": "The New York Times (via 247WallSt, Let's Data Science)"
+        "date": "2026-12-27",
+        "headline": "Trump says he won't sign the chip export bill but will let it become law without his signature; effective Jan 1",
+        "why": "The Export Controls Modernization Act of 2026 tightens controls on advanced AI chips to China. Trump had said on Dec 24 he would sign it.",
+        "src": "Reuters"
       },
       {
         "date": "2026-12-23",
-        "headline": "Huang says Nvidia will keep ownership of some Vera Rubin systems and rent them out under a revenue share; terms still reported as tentative",
-        "why": "Moves Nvidia from outright GPU sales toward recurring revenue, with Nvidia taking the risks of rental-rate declines and hardware obsolescence; Bloomberg reports the split as roughly the first $5 per GPU-hour to Nvidia.",
-        "src": "Bloomberg / TrendForce"
+        "headline": "NYT reports SpaceX is on track to buy about $250B of Nvidia chips in 2027; neither company has confirmed",
+        "why": "The figure is roughly a third of consensus 2027 sales, per Yahoo Finance. It is an unconfirmed single-source report and signals customer concentration.",
+        "src": "The New York Times (via Yahoo Finance)"
       },
       {
-        "date": "2026-12-21",
-        "headline": "Congress clears chip export bill: House 331-0 after Senate UC; it would bar licences for Nvidia's top chips to China",
-        "why": "Bill covers Blackwell-class chips and the cloud-rental loophole and awaits Trump's signature; it raises the odds of China-restricted sales and of a tougher compliance regime for Nvidia.",
-        "src": "Axios"
+        "date": "2026-12-22",
+        "headline": "S&P cuts Nvidia's long-term credit rating to AA- from AA, outlook negative",
+        "why": "S&P cited executive-oversight failures and export-control scrutiny. Bloomberg reports S&P said another downgrade is possible within two years.",
+        "src": "S&P Global Ratings / Reuters / CNBC"
+      },
+      {
+        "date": "2026-12-22",
+        "headline": "House passes AI chip export-control bill 331-0 ahead of Senate unanimous consent",
+        "why": "The bill cleared Congress with no opposing House votes. That bipartisan support is why Trump's refusal to sign it does not stop it becoming law.",
+        "src": "Reuters / AP"
       }
     ],
     "AAPL": [
@@ -113,12 +119,18 @@
         "src": "AMD (company blog)"
       }
     ],
-    "AVGO": [
+    "INTC": [
       {
-        "date": "2026-12-23",
-        "headline": "Broadcom CEO Hock Tan reports sales of 43,836 AVGO shares (~$17.2M) via Form 4",
-        "why": "The Form 4 shows two open-market sales (Dec 21 and Dec 23) at about $392.66 on average, of shares from a 2024 award. It is the first sale OpenInsider lists for him since Jan 6, 2026.",
-        "src": "SEC Form 4 (as reported by 24/7 Wall St)"
+        "date": "2026-12-27",
+        "headline": "Trump to let chip export bill become law Jan 1 without signing; tighter licensing of advanced chips to China",
+        "why": "Reported China demand for Crescent Island depends on export eligibility, and the sources don't say how the law applies to it. Intel fell 3.07% premarket on Dec 28 per Benzinga.",
+        "src": "Benzinga; Chip Dispatch (citing TrendForce)"
+      },
+      {
+        "date": "2026-12-22",
+        "headline": "Reuters: Intel has commitments for 2M+ Crescent Island AI chips from Chinese firms, worth $16-22B; not all firm orders",
+        "why": "Potential first large AI-accelerator win, but per Reuters one source says no firm orders and mass production isn't expected until 2Q27.",
+        "src": "Reuters (via IBTimes UK)"
       }
     ],
     "TSM": [
@@ -213,18 +225,18 @@
     ],
     "9618": [
       {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "headline": "JD.com to inject capital into struggling robot vacuum maker Dreame; amount undisclosed",
-        "why": "JD's statement says Dreame is in difficulty and ties it to suppliers, jobs and local state-backed investors. No size was given, and an unverified single-source report puts it near CNY2bn, so the capital at risk and Dreame's balance-sheet exposure are unclear.",
-        "src": "Reuters (via The Star / TradingView)"
+        "why": "Rescue of a troubled supplier-linked hardware brand; Chinese media put the sum near RMB 2B, which neither company has confirmed. Reuters also reports Dreame paused its IPO.",
+        "src": "Reuters (via SCMP / China Daily)"
       }
     ],
     "6181": [
       {
-        "date": "2026-12-23",
-        "headline": "UBS keeps Buy on Laopu Gold but cuts target price from HK$600 to HK$350",
-        "why": "UBS cut 2026-28 EPS forecasts by 21%/49%/48% on weaker same-store sales and gross margin assumptions, and expects same-store sales to keep falling in Q1 2027 against a high base; it sees Q2 2027 as a possible turning point.",
-        "src": "Ming Pao (24 Dec 2026), citing the UBS report"
+        "date": "2026-12-22",
+        "headline": "UBS cuts Laopu Gold target price to HK$350 from HK$600, keeps Buy; 2026-28 EPS forecasts cut 21%/49%/48%",
+        "why": "UBS expects steep same-store sales declines through Q1 2027, with a possible turn in Q2, and forecasts 2027 adjusted net profit down 25% before a 2028 rebound.",
+        "src": "BigGo Finance (citing UBS research)"
       }
     ]
   }
