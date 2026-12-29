@@ -9,24 +9,24 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-29T02:31:20+08:00",
+  "generated": "2026-12-30T02:31:13+08:00",
   "refreshed": {
     "META": "2026-12-29",
     "INTC": "2026-12-29",
-    "TSM": "2026-12-27",
-    "ASML": "2026-12-27",
-    "MU": "2026-12-28",
+    "TSM": "2026-12-30",
+    "ASML": "2026-12-30",
+    "MU": "2026-12-30",
     "0700": "2026-12-28",
     "3690": "2026-12-28",
     "NVDA": "2026-12-29",
-    "AMZN": "2026-12-28",
-    "AAPL": "2026-12-28",
-    "AMD": "2026-12-28",
+    "AMZN": "2026-12-30",
+    "AAPL": "2026-12-30",
+    "AMD": "2026-12-30",
     "MSFT": "2026-12-29",
     "GOOGL": "2026-12-29",
     "AVGO": "2026-12-29",
-    "MRVL": "2026-12-28",
-    "9988": "2026-12-28",
+    "MRVL": "2026-12-30",
+    "9988": "2026-12-30",
     "9618": "2026-12-29",
     "6181": "2026-12-29"
   },
@@ -71,52 +71,26 @@
         "src": "Reuters / AP"
       }
     ],
-    "AAPL": [
-      {
-        "date": "2026-12-23",
-        "headline": "Apple's $250M Siri AI settlement now expected to get final court approval in February 2027",
-        "why": "Claim deadline passed Dec 21 and preliminary approval was granted July 17. The headline says final approval moves to February 2027. The amount is immaterial against Apple's cash flow.",
-        "src": "MacDailyNews"
-      },
-      {
-        "date": "2026-12-22",
-        "headline": "Apple posts government-mandated notice on its South Korean App Store site saying its practices broke local telecom law",
-        "why": "Enforcement follow-through on the Korean regulator's October fine (reported at about $15.5M) over blocking alternative developer payment systems. The sum is small, but it adds to App Store payment-rule pressure.",
-        "src": "AppleInsider"
-      }
-    ],
     "AMZN": [
       {
-        "date": "2026-12-21",
-        "headline": "Amazon signs 20-year PPA for Vistra's Beaver Valley nuclear plant (~1,872 MW) and backs a 960 MW SMR study",
-        "why": "Locks in long-dated carbon-free power for AWS data centers. Supply starts 1 Jan 2027 and reaches full volume by Jan 2029. Pricing is undisclosed, and the new-build SMR piece is a funded feasibility study, not committed supply.",
-        "src": "Vistra SEC filing / Vistra release (via Power Magazine, NEI Magazine)"
-      },
-      {
-        "date": "2026-12-21",
-        "headline": "Amazon lets outside AI agent Instinct recommend its products, its first such deal, with checkout kept on Amazon",
-        "why": "Reverses its earlier blocking of outside AI shopping agents. Amazon keeps checkout and says it wants a fair fee for product-data access.",
-        "src": "TechCrunch"
+        "date": "2026-12-28",
+        "headline": "AWS launches Amazon Bedrock Managed Agents for OpenAI in preview, running OpenAI's Codex harness on Bedrock",
+        "why": "Extends the April AWS-OpenAI tie-up: customers build agents on OpenAI models with inference and session state kept on Bedrock, giving AWS another agentic-AI workload.",
+        "src": "PYMNTS (citing AWS blog post)"
       }
     ],
     "AMD": [
       {
-        "date": "2026-12-25",
-        "headline": "Kaplan Fox announces securities-law investigation into AMD, citing the Nov 19 Hunterbrook report on China-linked server sales",
-        "why": "This is a plaintiffs-firm solicitation, not a filed suit or a regulator action. The press release recounts Hunterbrook's allegation that firms tied to Entity List-blacklisted IEIT sell AMD-based servers. It says AMD fell 7.7% on Nov 19. The allegations are unproven.",
-        "src": "ACCESS Newswire (Kaplan Fox & Kilsheimer press release)"
+        "date": "2026-12-27",
+        "headline": "Trump says he won't sign the chip export control bill; it will become law without his signature",
+        "why": "The Export Controls Modernization Act adds congressional notification for chip approvals to China, bars Blackwell sales there and restricts chipmaking equipment exports. One outlet puts new restrictions from Jan 1, 2027, which adds uncertainty to AMD's China AI accelerator sales.",
+        "src": "Associated Press (via Washington Times)"
       },
       {
-        "date": "2026-12-21",
-        "headline": "House passes 331-0 the chip export control package (AI OVERWATCH, MATCH and Chip Security Acts), sending it to the President",
-        "why": "The bill gives Congress more say over chip sales to China and requires safeguards against diversion on advanced chips sold abroad. GuruFocus said it could complicate shipments to third countries, which it labeled its own inference. AMD said earlier that China data center GPU revenue was immaterial.",
-        "src": "Yahoo Finance (via Gotrade, GuruFocus)"
-      },
-      {
-        "date": "2026-12-21",
-        "headline": "AMD says EPYC 9006 SP8 server CPUs are in production, with partner platforms shipping in 1H 2027",
-        "why": "The lead 128-core SKU is production-ready, which AMD says keeps the EPYC 9006 rollout on schedule. AMD claims about 1.5x performance per server dollar against Intel's Xeon 6980P, using its own benchmarks.",
-        "src": "AMD (company blog)"
+        "date": "2026-12-23",
+        "headline": "Mizuho raises AMD price target to $620 from $610, keeps Outperform",
+        "why": "A modest target raise that came with a reported 2.5% move in the shares (to about $487.62). Dated from the MarketBeat URL; I did not open the article to confirm.",
+        "src": "MarketBeat"
       }
     ],
     "INTC": [
@@ -135,64 +109,46 @@
     ],
     "TSM": [
       {
-        "date": "2026-12-21",
-        "headline": "US House passes 331-0 chip export-control bill (AI Overwatch, Chip Security, MATCH Acts); it now goes to Trump",
-        "why": "The bill covers AI chip tracking and chipmaking-equipment curbs. TrendForce cites Commercial Times saying Chinese orders may be disrupted but US cloud demand could keep TSMC's utilization up. Trump has not said whether he'll sign it.",
-        "src": "TrendForce News (citing Reuters)"
+        "date": "2026-12-29",
+        "headline": "TSMC reportedly sets 5%-10% price increases on leading-edge nodes for 2027",
+        "why": "456X says the report is unconfirmed, citing tight 2nm-family capacity, including A16, and a customer queue past 2028. A price rise would lift 2027 revenue and margin if it holds, but 456X is a secondary newsletter, so check this against a primary source.",
+        "src": "456X Morning Narrative Brief (Substack)"
+      },
+      {
+        "date": "2026-12-23",
+        "headline": "TSMC Taiwan shares fall 3.7% to NT$2,065 after US House passes Export Controls Modernization Act of 2026",
+        "why": "FinanceFeeds says the bill tightens advanced AI chip export controls and that Trump has not committed to signing it. It says TSMC was about 46% of the Taiex's two-day loss.",
+        "src": "FinanceFeeds"
       }
     ],
     "ASML": [
       {
-        "date": "2026-12-24",
-        "headline": "Trump tells NBC he will sign the export controls bill: 'I'm not going to do a veto'",
-        "why": "The bill had passed Congress unanimously, so ASML now faces the China curbs becoming law. Trump called it a bill that 'can cause lots of problems' but said he will sign it as soon as it is sent to him.",
-        "src": "NBC News"
+        "date": "2026-12-28",
+        "headline": "Tom's Hardware: ASML says planned supply won't fully meet customer demand in 2027 or 2028",
+        "why": "The article's summary line says ASML's planned supply falls short of demand in both years. Its main subject is a report that Nvidia AI chips could take up to 9% of EUV capacity by Q2 2027.",
+        "src": "Tom's Hardware"
       },
       {
-        "date": "2026-12-22",
-        "headline": "ASML says US MATCH Act could worsen chip shortages and weaken its ability to service machines in China",
-        "why": "The bill would require licenses for DUV sales and servicing in China, which ASML expects to be about 20% of 2026 sales. ASML keeps its 30% capacity growth target for 2027 and may raise its 2028 target.",
-        "src": "ASML press release (ASML Statement on MATCH Act), reported by StockAnalysis/Reuters"
-      },
-      {
-        "date": "2026-12-21",
-        "headline": "House passes chip export-control package 331-0, a day after the Senate; bill goes to Trump",
-        "why": "The package includes the MATCH Act. It would require licenses for immersion DUV sales to China and for servicing installed machines there. The US would have 150 days to certify whether allies like the Netherlands have matching controls.",
-        "src": "CNBC; ABC News (as cited by StockAnalysis)"
+        "date": "2026-12-23",
+        "headline": "ASML plans lobbying push against US AI chip export bill (MATCH Act) that caught it in the crossfire",
+        "why": "CNBC reports ASML is pushing back on a bill that could limit its sales and servicing of certain machines in China, which cost up to $100 million each.",
+        "src": "CNBC"
       }
     ],
     "MU": [
       {
-        "date": "2026-12-22",
-        "headline": "Congress passes AI chip export-control bill (House vote 331-0); MU shares fell about 3-4% the same day",
-        "why": "Micron said on its Dec 17 call that export controls and weak China demand could shrink its addressable market by single-digit percentages in 2027-28; China/HK was $14.6B of FY26 revenue. The bill was reported as awaiting Trump's signature.",
-        "src": "Yahoo Finance; Benzinga"
-      },
-      {
-        "date": "2026-12-22",
-        "headline": "Argus cuts Micron price target by $300 to $1,200 from $1,500",
-        "why": "A post-earnings target cut after the Dec 17 FQ1 report. Other post-earnings moves were mixed: BofA raised to $1,100 and Morgan Stanley cut to $1,000.",
-        "src": "Invezz"
+        "date": "2026-12-27",
+        "headline": "Trump says he won't sign AI chip export bill but won't veto it; Export Controls Modernization Act becomes law, effective Jan 1",
+        "why": "Bars licenses for top AI chips to China and gives allies 150 days to match tool limits; China/HK were about 11% of MU FY26 revenue, and the law reportedly doesn't touch memory sales. MU fell about 2% on Dec 28.",
+        "src": "TIKR via Yahoo Finance"
       }
     ],
     "MRVL": [
       {
         "date": "2026-12-23",
-        "headline": "Rosenblatt flags China as the key risk to the Lumentum deal, expects a long review then approval, 55-60% odds of closing",
-        "why": "Puts a number on regulatory risk for the pending $115B all-stock deal and says Beijing could retaliate against the US export bill by slowing indium phosphide substrate approvals.",
-        "src": "Stocktwits (Rosenblatt note, Dec 23)"
-      },
-      {
-        "date": "2026-12-22",
-        "headline": "Congress passes chip export-control bill (House vote 331-0); MRVL falls roughly 8-10% intraday",
-        "why": "The bill tightens limits on Chinese use of US AI chips and awaits the president's signature; the outlets cited report MRVL down about 7.6% to 9.6%, with commentary tying the drop to data center networking demand concerns.",
-        "src": "247WallSt / TIKR"
-      },
-      {
-        "date": "2026-12-21",
-        "headline": "FTC issues second request to Marvell and Lumentum over the proposed all-stock Lumentum acquisition",
-        "why": "Extends US antitrust review of the ~$115B deal, which also needs Chinese antitrust sign-off, with closing expected in 1H 2028 and a $3.2B break fee if regulators block it.",
-        "src": "Marvell merger filing, as reported by Stocktwits"
+        "headline": "Rosenblatt puts odds of Marvell-Lumentum deal closing at 55-60%, expects lengthy China review delay",
+        "why": "The all-stock Lumentum deal still needs Chinese antitrust approval, and Rosenblatt expects slower Chinese approvals for indium phosphide substrates rather than an outright ban. Marvell owes a $3.2B break fee if regulators block the deal, per its 8-K as cited by TIKR.",
+        "src": "Stocktwits (citing TheFly)"
       }
     ],
     "0700": [
