@@ -9,22 +9,22 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-30T02:31:13+08:00",
+  "generated": "2026-12-31T02:31:10+08:00",
   "refreshed": {
-    "META": "2026-12-29",
-    "INTC": "2026-12-29",
+    "META": "2026-12-31",
+    "INTC": "2026-12-31",
     "TSM": "2026-12-30",
     "ASML": "2026-12-30",
     "MU": "2026-12-30",
-    "0700": "2026-12-28",
-    "3690": "2026-12-28",
-    "NVDA": "2026-12-29",
+    "0700": "2026-12-31",
+    "3690": "2026-12-31",
+    "NVDA": "2026-12-31",
     "AMZN": "2026-12-30",
     "AAPL": "2026-12-30",
     "AMD": "2026-12-30",
-    "MSFT": "2026-12-29",
-    "GOOGL": "2026-12-29",
-    "AVGO": "2026-12-29",
+    "MSFT": "2026-12-31",
+    "GOOGL": "2026-12-31",
+    "AVGO": "2026-12-31",
     "MRVL": "2026-12-30",
     "9988": "2026-12-30",
     "9618": "2026-12-29",
@@ -34,41 +34,23 @@
     "META": [
       {
         "date": "2026-12-24",
-        "headline": "Amsterdam court orders Meta to halt sales of its camera smart glasses in the Netherlands in an interim ruling",
-        "why": "The order also bars Meta Platforms Ireland from processing recordings traceable to Dutch residents, including for AI training, without a valid GDPR basis. Reports differ on the penalty size, and Meta says it will appeal.",
-        "src": "AP (via CP24/ABC7)"
-      },
-      {
-        "date": "2026-12-22",
-        "headline": "KeyBanc trims META price target to $880 from $905, keeps Overweight, citing higher expected Muse AI agent costs",
-        "why": "Per secondary reports, the cut followed Muse per-user cost estimates rising about sevenfold and came with lower 2027 and 2028 EPS estimates. This is the one sizeable analyst move found in the window.",
-        "src": "Benzinga / TheFly (via TIKR)"
+        "headline": "Amsterdam court orders Meta to halt smart glasses sales in the Netherlands and stop using Dutch residents' recordings for AI training",
+        "why": "Interim order is provisionally enforceable during appeal, with €100,000/day penalties from Jan 18 capped at €10M. It is a regulatory precedent for camera glasses, and Meta says it will appeal. The court dismissed claims against EssilorLuxottica.",
+        "src": "CP24 (Dec 24, 2026); TheNextWeb; Devdiscourse"
       }
     ],
-    "NVDA": [
+    "GOOGL": [
       {
-        "date": "2026-12-27",
-        "headline": "Trump says he won't sign the chip export bill but will let it become law without his signature; effective Jan 1",
-        "why": "The Export Controls Modernization Act of 2026 tightens controls on advanced AI chips to China. Trump had said on Dec 24 he would sign it.",
-        "src": "Reuters"
+        "date": "2026-12-30",
+        "headline": "Alphabet calls the Gemini code theft 'material' in an SEC filing; FBI is investigating, per FT",
+        "why": "A 'material' label raises the odds of cost, litigation or IP-loss exposure. The filing gives no cost estimate, and the weights question is still open.",
+        "src": "The Decoder (citing Financial Times)"
       },
       {
-        "date": "2026-12-23",
-        "headline": "NYT reports SpaceX is on track to buy about $250B of Nvidia chips in 2027; neither company has confirmed",
-        "why": "The figure is roughly a third of consensus 2027 sales, per Yahoo Finance. It is an unconfirmed single-source report and signals customer concentration.",
-        "src": "The New York Times (via Yahoo Finance)"
-      },
-      {
-        "date": "2026-12-22",
-        "headline": "S&P cuts Nvidia's long-term credit rating to AA- from AA, outlook negative",
-        "why": "S&P cited executive-oversight failures and export-control scrutiny. Bloomberg reports S&P said another downgrade is possible within two years.",
-        "src": "S&P Global Ratings / Reuters / CNBC"
-      },
-      {
-        "date": "2026-12-22",
-        "headline": "House passes AI chip export-control bill 331-0 ahead of Senate unanimous consent",
-        "why": "The bill cleared Congress with no opposing House votes. That bipartisan support is why Trump's refusal to sign it does not stop it becoming law.",
-        "src": "Reuters / AP"
+        "date": "2026-12-29",
+        "headline": "Google discloses theft of Gemini 4 Hydrogen and Carbon code from a cloud testing environment; breach occurred Dec 24-25",
+        "why": "Google says an attacker used an employee's credentials to copy code from two models and found no access to user, customer or training data. It does not say whether model weights were taken. Product operations are reported as normal.",
+        "src": "The Decoder (citing Google blog)"
       }
     ],
     "AMZN": [
@@ -93,18 +75,32 @@
         "src": "MarketBeat"
       }
     ],
-    "INTC": [
+    "AVGO": [
       {
-        "date": "2026-12-27",
-        "headline": "Trump to let chip export bill become law Jan 1 without signing; tighter licensing of advanced chips to China",
-        "why": "Reported China demand for Crescent Island depends on export eligibility, and the sources don't say how the law applies to it. Intel fell 3.07% premarket on Dec 28 per Benzinga.",
-        "src": "Benzinga; Chip Dispatch (citing TrendForce)"
+        "date": "2026-12-29",
+        "headline": "Oracle reportedly arranges up to $15.7B financing from Broadcom to buy OpenAI's custom Jalapeño AI chips",
+        "why": "The Information (via Benzinga) says Oracle may own the chips and lease them to OpenAI. Oracle and Broadcom each disclosed up to $15.7B loans earlier in December without naming the supplier or customer. The report says the deal would be the first of its kind involving OpenAI, and it adds to Broadcom's financing exposure.",
+        "src": "Benzinga, citing The Information"
       },
       {
-        "date": "2026-12-22",
-        "headline": "Reuters: Intel has commitments for 2M+ Crescent Island AI chips from Chinese firms, worth $16-22B; not all firm orders",
-        "why": "Potential first large AI-accelerator win, but per Reuters one source says no firm orders and mass production isn't expected until 2Q27.",
-        "src": "Reuters (via IBTimes UK)"
+        "date": "2026-12-28",
+        "headline": "Tigress Financial calls Broadcom's growth prospects 'transformational' in a Monday research note",
+        "why": "Tigress cites custom AI chip demand and VMware Cloud Foundation recurring revenue. The same FX Leaders article reports UBS keeping a Buy with a $425 target and an Erste Group upgrade to Buy, but gives no date for the Erste move. It also flags Anthropic-related financing guarantees capped at $43B.",
+        "src": "FX Leaders, citing Tigress Financial and MarketScreener"
+      }
+    ],
+    "INTC": [
+      {
+        "date": "2026-12-30",
+        "headline": "Intel CEO Lip-Bu Tan signals Intel may acquire a semiconductor startup to narrow its technology gap with rivals",
+        "why": "Tan made the remarks in a discussion with investor Gavin Baker and described interest in a young company of 141 employees. A small tuck-in deal for product capability, not a large transformation.",
+        "src": "GuruFocus News"
+      },
+      {
+        "date": "2026-12-30",
+        "headline": "Intel reportedly in talks to invest in RosaicLabs, a data-center CPU startup",
+        "why": "Talks reportedly centre on giving the startup access to some Intel technology. This is a report of talks, not a confirmed deal, and the article does not name the original source.",
+        "src": "GuruFocus News"
       }
     ],
     "TSM": [
@@ -153,30 +149,30 @@
     ],
     "0700": [
       {
-        "date": "2026-12-25",
-        "headline": "Tencent restructures Hunyuan AI team; YouTu Lab folded into cloud unit; Tencent denies reports of 40% cuts",
-        "why": "Reported aim is to tie AI research more closely to commercial products. SCMP's source said far fewer than 40% of Hunyuan staff were affected, and Tencent declined to comment.",
-        "src": "EqualOcean / SCMP"
-      },
-      {
-        "date": "2026-12-24",
-        "headline": "Tencent releases open weights for Hy4.1 flash, a 220B-parameter MoE text-and-image model, plus an INT4 checkpoint",
-        "why": "Reports describe about 12B active parameters and a 1M-token context, released under the Tencent Hy License. The 74.9% OSWorld 2.1 score is vendor-reported and not independently verified.",
-        "src": "Pandaily / Forklog"
-      },
-      {
-        "date": "2026-12-24",
-        "headline": "Tencent shuts down QClaw, its OpenClaw-based consumer AI agent, nine months after beta; users moved to WorkBuddy",
-        "why": "Product consolidation into the cloud product department, where WorkBuddy targets enterprise automation. Signals a narrower AI agent line-up.",
-        "src": "TechNode"
+        "date": "2026-12-29",
+        "headline": "Tencent seeks AI accelerator supply deal with Enflame through 2028",
+        "why": "Digitimes reports Tencent is trying to secure Chinese-made AI chips as tighter US export controls threaten its access to Nvidia products.",
+        "src": "Digitimes"
       }
     ],
     "3690": [
       {
-        "date": "2026-12-21",
-        "headline": "Meituan launches standalone 'Xiaomei' AI personal-agent app with an AI wallet for placing orders",
-        "why": "Reported to link 20+ local-services lines, with a separate top-up wallet capped at RMB500; this is a push into AI-driven transaction entry, and no usage or monetisation figures were reported.",
-        "src": "Sina Finance / iFeng Tech / BlockBeats (media reports; no Meituan primary release found)"
+        "date": "2026-12-30",
+        "headline": "SAMR issues ten rules on food delivery platform subsidies; Meituan says it will implement them",
+        "why": "Rules require at least 7 days' public notice of subsidy amounts and terms before a campaign starts. Meituan said it backs them and will review its own practices.",
+        "src": "Sina Finance / Longbridge"
+      },
+      {
+        "date": "2026-12-30",
+        "headline": "Beijing and Shanghai regulators fine Meituan and Taobao Instant Commerce RMB 2m each over restrictions on merchants",
+        "why": "The fine is small. The cited conduct includes enrolling merchants in Meituan's 'Pin Hao Fan' business without some merchants' authorization, which shows how closely regulators are watching Meituan's merchant practices.",
+        "src": "The Paper (澎湃新闻) / Tencent News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Beijing and Shanghai regulators jointly summon Meituan, Taobao Instant Commerce and JD.com Food Delivery",
+        "why": "The talks were held with the three major national food delivery platforms. They add to the regulatory pressure on delivery competition and merchant practices that Meituan faces.",
+        "src": "Longbridge / Caiwen News (财闻网)"
       }
     ],
     "9618": [
