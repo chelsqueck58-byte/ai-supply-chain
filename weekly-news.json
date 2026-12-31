@@ -9,26 +9,26 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2026-12-31T02:31:10+08:00",
+  "generated": "2027-01-01T02:31:39+08:00",
   "refreshed": {
     "META": "2026-12-31",
     "INTC": "2026-12-31",
-    "TSM": "2026-12-30",
-    "ASML": "2026-12-30",
-    "MU": "2026-12-30",
+    "TSM": "2027-01-01",
+    "ASML": "2027-01-01",
+    "MU": "2027-01-01",
     "0700": "2026-12-31",
     "3690": "2026-12-31",
     "NVDA": "2026-12-31",
-    "AMZN": "2026-12-30",
-    "AAPL": "2026-12-30",
-    "AMD": "2026-12-30",
+    "AMZN": "2027-01-01",
+    "AAPL": "2027-01-01",
+    "AMD": "2027-01-01",
     "MSFT": "2026-12-31",
     "GOOGL": "2026-12-31",
     "AVGO": "2026-12-31",
     "MRVL": "2026-12-30",
     "9988": "2026-12-30",
-    "9618": "2026-12-29",
-    "6181": "2026-12-29"
+    "9618": "2027-01-01",
+    "6181": "2027-01-01"
   },
   "tickers": {
     "META": [
@@ -53,26 +53,12 @@
         "src": "The Decoder (citing Google blog)"
       }
     ],
-    "AMZN": [
-      {
-        "date": "2026-12-28",
-        "headline": "AWS launches Amazon Bedrock Managed Agents for OpenAI in preview, running OpenAI's Codex harness on Bedrock",
-        "why": "Extends the April AWS-OpenAI tie-up: customers build agents on OpenAI models with inference and session state kept on Bedrock, giving AWS another agentic-AI workload.",
-        "src": "PYMNTS (citing AWS blog post)"
-      }
-    ],
     "AMD": [
       {
         "date": "2026-12-27",
-        "headline": "Trump says he won't sign the chip export control bill; it will become law without his signature",
-        "why": "The Export Controls Modernization Act adds congressional notification for chip approvals to China, bars Blackwell sales there and restricts chipmaking equipment exports. One outlet puts new restrictions from Jan 1, 2027, which adds uncertainty to AMD's China AI accelerator sales.",
-        "src": "Associated Press (via Washington Times)"
-      },
-      {
-        "date": "2026-12-23",
-        "headline": "Mizuho raises AMD price target to $620 from $610, keeps Outperform",
-        "why": "A modest target raise that came with a reported 2.5% move in the shares (to about $487.62). Dated from the MarketBeat URL; I did not open the article to confirm.",
-        "src": "MarketBeat"
+        "headline": "Trump says he won't sign China AI-chip export bill but will let it become law; effective Jan 1, 2027",
+        "why": "The Export Controls Modernization Act restricts China's access to advanced AI chips and adds shipment-tracking rules; Chip Dispatch reports AMD shares fell in the days around the bill's passage and Trump's decision.",
+        "src": "Chip Dispatch"
       }
     ],
     "AVGO": [
@@ -106,37 +92,17 @@
     "TSM": [
       {
         "date": "2026-12-29",
-        "headline": "TSMC reportedly sets 5%-10% price increases on leading-edge nodes for 2027",
-        "why": "456X says the report is unconfirmed, citing tight 2nm-family capacity, including A16, and a customer queue past 2028. A price rise would lift 2027 revenue and margin if it holds, but 456X is a secondary newsletter, so check this against a primary source.",
-        "src": "456X Morning Narrative Brief (Substack)"
-      },
-      {
-        "date": "2026-12-23",
-        "headline": "TSMC Taiwan shares fall 3.7% to NT$2,065 after US House passes Export Controls Modernization Act of 2026",
-        "why": "FinanceFeeds says the bill tightens advanced AI chip export controls and that Trump has not committed to signing it. It says TSMC was about 46% of the Taiex's two-day loss.",
-        "src": "FinanceFeeds"
+        "headline": "TSMC reportedly plans record ~$80B capex for 2027, per Commercial Times; company has not confirmed",
+        "why": "The reported figure is above the roughly $74B consensus and the $60-64B 2026 guidance. TSMC's Jan 14 earnings call is the first chance to confirm it.",
+        "src": "Fortune (citing Commercial Times)"
       }
     ],
     "ASML": [
       {
-        "date": "2026-12-28",
-        "headline": "Tom's Hardware: ASML says planned supply won't fully meet customer demand in 2027 or 2028",
-        "why": "The article's summary line says ASML's planned supply falls short of demand in both years. Its main subject is a report that Nvidia AI chips could take up to 9% of EUV capacity by Q2 2027.",
-        "src": "Tom's Hardware"
-      },
-      {
-        "date": "2026-12-23",
-        "headline": "ASML plans lobbying push against US AI chip export bill (MATCH Act) that caught it in the crossfire",
-        "why": "CNBC reports ASML is pushing back on a bill that could limit its sales and servicing of certain machines in China, which cost up to $100 million each.",
-        "src": "CNBC"
-      }
-    ],
-    "MU": [
-      {
-        "date": "2026-12-27",
-        "headline": "Trump says he won't sign AI chip export bill but won't veto it; Export Controls Modernization Act becomes law, effective Jan 1",
-        "why": "Bars licenses for top AI chips to China and gives allies 150 days to match tool limits; China/HK were about 11% of MU FY26 revenue, and the law reportedly doesn't touch memory sales. MU fell about 2% on Dec 28.",
-        "src": "TIKR via Yahoo Finance"
+        "date": "2026-12-30",
+        "headline": "SK Hynix discloses purchase of more than €6.5bn of ASML chipmaking equipment, delivered over two years",
+        "why": "NL Times says the DUV order follows SK Hynix's March EUV purchase, for about €14.4bn combined, and reports payment on delivery of each machine.",
+        "src": "NL Times (citing SK Hynix regulatory filing)"
       }
     ],
     "MRVL": [
@@ -177,18 +143,18 @@
     ],
     "9618": [
       {
-        "date": "2026-12-22",
-        "headline": "JD.com to inject capital into struggling robot vacuum maker Dreame; amount undisclosed",
-        "why": "Rescue of a troubled supplier-linked hardware brand; Chinese media put the sum near RMB 2B, which neither company has confirmed. Reuters also reports Dreame paused its IPO.",
-        "src": "Reuters (via SCMP / China Daily)"
+        "date": "2026-12-29",
+        "headline": "Beijing and Shanghai regulators summon JD, Meituan and Taobao over food delivery merchant practices; JD commits to 12 measures",
+        "why": "Beijing and Shanghai regulators fined Meituan and Taobao 2m yuan each and summoned JD Waimai without a fine. JD joined the 12-measure pledge, which covers forced pricing, default subsidy participation and exclusivity. JD has no stated penalty, but the compliance terms bind its delivery business.",
+        "src": "Wallstreetcn (via Longbridge)"
       }
     ],
     "6181": [
       {
-        "date": "2026-12-22",
-        "headline": "UBS cuts Laopu Gold target price to HK$350 from HK$600, keeps Buy; 2026-28 EPS forecasts cut 21%/49%/48%",
-        "why": "UBS expects steep same-store sales declines through Q1 2027, with a possible turn in Q2, and forecasts 2027 adjusted net profit down 25% before a 2028 rebound.",
-        "src": "BigGo Finance (citing UBS research)"
+        "date": "2026-12-28",
+        "headline": "Laopu Gold widens in-store discounts on new-iteration products from 5% to 10% off, per Zhitong Finance citing Kaiyuan Securities",
+        "why": "Zhitong reports Kaiyuan Securities estimates the lowest effective discount via purchasing agents at about 27% on some products. That bears on the company's pricing power and margins, though the report also says queuing has reappeared at key stores.",
+        "src": "Zhitong Finance (via Futu News)"
       }
     ]
   }
