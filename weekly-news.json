@@ -9,48 +9,86 @@
       "src": "publication or filing the item came from - required for anything asserted as fact"
     }
   },
-  "generated": "2027-01-01T02:31:39+08:00",
+  "generated": "2027-01-02T02:32:09+08:00",
   "refreshed": {
-    "META": "2026-12-31",
+    "META": "2027-01-02",
     "INTC": "2026-12-31",
     "TSM": "2027-01-01",
     "ASML": "2027-01-01",
-    "MU": "2027-01-01",
+    "MU": "2027-01-02",
     "0700": "2026-12-31",
     "3690": "2026-12-31",
-    "NVDA": "2026-12-31",
+    "NVDA": "2027-01-02",
     "AMZN": "2027-01-01",
     "AAPL": "2027-01-01",
     "AMD": "2027-01-01",
-    "MSFT": "2026-12-31",
-    "GOOGL": "2026-12-31",
-    "AVGO": "2026-12-31",
-    "MRVL": "2026-12-30",
-    "9988": "2026-12-30",
+    "MSFT": "2027-01-02",
+    "GOOGL": "2027-01-02",
+    "AVGO": "2027-01-02",
+    "MRVL": "2027-01-02",
+    "9988": "2027-01-02",
     "9618": "2027-01-01",
     "6181": "2027-01-01"
   },
   "tickers": {
     "META": [
       {
-        "date": "2026-12-24",
-        "headline": "Amsterdam court orders Meta to halt smart glasses sales in the Netherlands and stop using Dutch residents' recordings for AI training",
-        "why": "Interim order is provisionally enforceable during appeal, with €100,000/day penalties from Jan 18 capped at €10M. It is a regulatory precedent for camera glasses, and Meta says it will appeal. The court dismissed claims against EssilorLuxottica.",
-        "src": "CP24 (Dec 24, 2026); TheNextWeb; Devdiscourse"
+        "date": "2026-12-31",
+        "headline": "Meta agreed to pay Texas $150 million to resolve Cambridge Analytica privacy claims",
+        "why": "Paid in annual installments over eight years, first due January; Meta denied wrongdoing, and the deal moves it closer to settling with all states",
+        "src": "Bloomberg Law"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "WSJ: court filings reveal Meta's extensive use of pirated books for AI and its pivot to scanning physical copies",
+        "why": "Bears on AI copyright exposure; WSJ notes a June 2025 ruling against another company found using such books to feed AI legally dubious",
+        "src": "The Wall Street Journal"
+      }
+    ],
+    "NVDA": [
+      {
+        "date": "2026-12-29",
+        "headline": "Reuters: Nvidia customers more willing to weigh Google and AMD chips; some distributors see order cancellations",
+        "why": "One executive ties cancellations to leadership upheaval, China-diversion scrutiny and tighter financing; Meta also agreed to lease Google TPU capacity for 2027.",
+        "src": "Reuters"
+      },
+      {
+        "date": "2026-12-28",
+        "headline": "Singapore charges Megaspeed in probe tied to alleged diversion of Nvidia AI chips to China",
+        "why": "The two money-laundering-law charges concern H800 server sales; AFP reports Nvidia, Megaspeed and others face mounting probes over export-control circumvention.",
+        "src": "AFP via Malay Mail"
+      },
+      {
+        "date": "2026-12-27",
+        "headline": "Trump says he won't sign or veto the Export Controls Modernization Act, letting it become law",
+        "why": "Passed unanimously by Congress, it bars advanced AI chip sales such as Blackwell to China and requires location verification on exported chips.",
+        "src": "AP via PBS NewsHour; AP via Scripps News"
       }
     ],
     "GOOGL": [
       {
         "date": "2026-12-30",
-        "headline": "Alphabet calls the Gemini code theft 'material' in an SEC filing; FBI is investigating, per FT",
-        "why": "A 'material' label raises the odds of cost, litigation or IP-loss exposure. The filing gives no cost estimate, and the weights question is still open.",
-        "src": "The Decoder (citing Financial Times)"
+        "headline": "Federal judge rejects bid by Google, Meta and TikTok to block California's under-16 social media law",
+        "why": "The law restricts autoplay and personalized recommendations for under-16s, which bears on YouTube; Google told The New York Times it plans to appeal.",
+        "src": "The New York Times, as reported by Engadget"
       },
       {
         "date": "2026-12-29",
-        "headline": "Google discloses theft of Gemini 4 Hydrogen and Carbon code from a cloud testing environment; breach occurred Dec 24-25",
-        "why": "Google says an attacker used an employee's credentials to copy code from two models and found no access to user, customer or training data. It does not say whether model weights were taken. Product operations are reported as normal.",
-        "src": "The Decoder (citing Google blog)"
+        "headline": "Alphabet 8-K: intruder copied code from versions of two Gemini 4 models (Hydrogen and Carbon)",
+        "why": "Filed as a material cybersecurity incident (Dec 24-25 intrusion); Google reports no sign of model tampering or access to customer, user or training data, and says operations are normal.",
+        "src": "Alphabet Form 8-K (SEC)"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Reuters: Google expects 2027 AI chip output at contract chipmakers to roughly match Nvidia's",
+        "why": "Points to the scale of the TPU business as an external revenue line; based on two unnamed sources, Google declined to comment, and chip counts are not equivalent to computing power.",
+        "src": "Reuters, as reported by The Next Web"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Waymo cleared to run driverless cars in Philadelphia and Pittsburgh",
+        "why": "Regulatory clearance widens the potential operating footprint of Alphabet's robotaxi unit in Pennsylvania.",
+        "src": "The Next Web"
       }
     ],
     "AMD": [
@@ -63,16 +101,16 @@
     ],
     "AVGO": [
       {
-        "date": "2026-12-29",
-        "headline": "Oracle reportedly arranges up to $15.7B financing from Broadcom to buy OpenAI's custom Jalapeño AI chips",
-        "why": "The Information (via Benzinga) says Oracle may own the chips and lease them to OpenAI. Oracle and Broadcom each disclosed up to $15.7B loans earlier in December without naming the supplier or customer. The report says the deal would be the first of its kind involving OpenAI, and it adds to Broadcom's financing exposure.",
-        "src": "Benzinga, citing The Information"
+        "date": "2026-12-31",
+        "headline": "TrendForce: 1.6T optical DSP lead times exceed a year, up to two for some; Broadcom has also raised laser prices",
+        "why": "TrendForce says only Broadcom and Marvell can reliably fill these DSP orders, with advanced-node capacity tight. It reports 8-9% price rises on mid/high-end InP lasers, citing Broadcom and Lumentum increases and downstream customer feedback.",
+        "src": "TrendForce press release"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Tigress Financial calls Broadcom's growth prospects 'transformational' in a Monday research note",
-        "why": "Tigress cites custom AI chip demand and VMware Cloud Foundation recurring revenue. The same FX Leaders article reports UBS keeping a Buy with a $425 target and an Erste Group upgrade to Buy, but gives no date for the Erste move. It also flags Anthropic-related financing guarantees capped at $43B.",
-        "src": "FX Leaders, citing Tigress Financial and MarketScreener"
+        "date": "2026-12-29",
+        "headline": "Oracle arranged to borrow up to $15.7B from Broadcom to buy OpenAI's Jalapeño chips, The Information reports",
+        "why": "Broadcom would be financing a purchase of chips it co-developed, adding credit exposure. The loan terms were already in filings without the counterparty named; the Oracle link rests on The Information's sources. Fixed 5.5% rate, draws through March 2029.",
+        "src": "The Information; CNBC (2026-12-30)"
       }
     ],
     "INTC": [
@@ -105,12 +143,58 @@
         "src": "NL Times (citing SK Hynix regulatory filing)"
       }
     ],
+    "MU": [
+      {
+        "date": "2026-12-30",
+        "headline": "SK hynix plans to spend about $7B on ASML chipmaking equipment",
+        "why": "A direct memory competitor is committing large new equipment spend; Barron's frames it as one of the problems facing MU stock.",
+        "src": "Bloomberg; Barron's"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "TrendForce sees 1Q27 conventional DRAM contract prices up 3-8% QoQ and NAND down 3-8%",
+        "why": "Slower DRAM gains than the 10-15% projected for 4Q26, plus falling NAND, bear on MU pricing; TrendForce cites LTA price limits, US curbs and weak consumers.",
+        "src": "TrendForce press release, 29 Dec 2026 (via FinanceFeeds)"
+      },
+      {
+        "date": "2026-12-28",
+        "headline": "Pentagon removes Chinese DRAM maker CXMT from its list of Chinese military companies",
+        "why": "CXMT is a Chinese DRAM rival to MU; Seeking Alpha reported MU shares sliding on the news.",
+        "src": "Reuters; Seeking Alpha"
+      },
+      {
+        "date": "2026-12-27",
+        "headline": "Trump says he will let the Export Controls Modernization Act become law unsigned on 1 January",
+        "why": "It tightens AI chip export controls on China; Yahoo Finance reports it also limits chipmaking tool sales and that chip stocks fell on the news.",
+        "src": "CBS News; Yahoo Finance"
+      }
+    ],
     "MRVL": [
       {
-        "date": "2026-12-23",
-        "headline": "Rosenblatt puts odds of Marvell-Lumentum deal closing at 55-60%, expects lengthy China review delay",
-        "why": "The all-stock Lumentum deal still needs Chinese antitrust approval, and Rosenblatt expects slower Chinese approvals for indium phosphide substrates rather than an outright ban. Marvell owes a $3.2B break fee if regulators block the deal, per its 8-K as cited by TIKR.",
-        "src": "Stocktwits (citing TheFly)"
+        "date": "2026-12-27",
+        "headline": "Trump says he will let China chip export-control bill become law without his signature",
+        "why": "TIKR (Dec 28) flags China's vowed countermeasures as a risk to the Lumentum deal, which needs China's approval; a regulatory block could cost Marvell $3.2B.",
+        "src": "Reuters (Dec 27); TIKR via Yahoo Finance (Dec 28)"
+      }
+    ],
+    "9988": [
+      {
+        "date": "2026-12-30",
+        "headline": "Beijing and Shanghai fine Taobao Instant Commerce 2m yuan; SAMR issues 10 food delivery subsidy rules",
+        "why": "The fine is small; more relevant for 9988 are the orders to stop controlling merchant pricing and the rules barring prolonged large-scale subsidies and shifting subsidy costs to merchants and riders.",
+        "src": "Global Times"
+      },
+      {
+        "date": "2026-12-30",
+        "headline": "Alibaba launches Qwen-Audio-4 speech models, with part of post-training done on its own T-Head chips",
+        "why": "Adds paid API products on the Qwen platform and shows some in-house chip use in model development; the share of training run on those chips was not disclosed.",
+        "src": "MLQ.ai, citing IT Home and TechNode"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Saudi Arabia's Kingdom Holding discloses partial sale of its Alibaba stake, part of a $2.07bn sale across 12 companies",
+        "why": "A holder trimmed 9988 exposure as part of what it calls capital recycling; the Alibaba share count, proceeds and remaining stake were not disclosed.",
+        "src": "Kingdom Holding Saudi Exchange filing, via Press Insider"
       }
     ],
     "0700": [
